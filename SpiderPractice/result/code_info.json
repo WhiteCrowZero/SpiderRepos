@@ -1,0 +1,182 @@
+{
+    "total_lines": 1763,
+    "file_counts": 25,
+    "root_path": "D:\\ComputerScience\\Python\\python_for_middle\\爬虫学习\\初级入门",
+    "file_list": [
+        {
+            "file_name": "01_百度首页爬取.py",
+            "file_lines": 12,
+            "code_lines": 8,
+            "comment_lines": 1,
+            "blank_lines": 3
+        },
+        {
+            "file_name": "02_测试豆瓣爬取.py",
+            "file_lines": 19,
+            "code_lines": 14,
+            "comment_lines": 2,
+            "blank_lines": 3
+        },
+        {
+            "file_name": "03_get请求示例.py",
+            "file_lines": 32,
+            "code_lines": 16,
+            "comment_lines": 10,
+            "blank_lines": 6
+        },
+        {
+            "file_name": "04_post请求示例.py",
+            "file_lines": 18,
+            "code_lines": 12,
+            "comment_lines": 3,
+            "blank_lines": 3
+        },
+        {
+            "file_name": "05_requests入门.py",
+            "file_lines": 23,
+            "code_lines": 18,
+            "comment_lines": 1,
+            "blank_lines": 4
+        },
+        {
+            "file_name": "06_正则表达式.py",
+            "file_lines": 81,
+            "code_lines": 43,
+            "comment_lines": 32,
+            "blank_lines": 6
+        },
+        {
+            "file_name": "07_豆瓣电影排行榜top250.py",
+            "file_lines": 67,
+            "code_lines": 48,
+            "comment_lines": 12,
+            "blank_lines": 7
+        },
+        {
+            "file_name": "08_bs4入门爬取绿果网数据.py",
+            "file_lines": 67,
+            "code_lines": 52,
+            "comment_lines": 8,
+            "blank_lines": 7
+        },
+        {
+            "file_name": "09_爬取优美图库周冬雨写真.py",
+            "file_lines": 80,
+            "code_lines": 60,
+            "comment_lines": 8,
+            "blank_lines": 12
+        },
+        {
+            "file_name": "10_Xpath入门爬取猪八戒网信息.py",
+            "file_lines": 53,
+            "code_lines": 35,
+            "comment_lines": 11,
+            "blank_lines": 7
+        },
+        {
+            "file_name": "11_线程池爬虫.py",
+            "file_lines": 3,
+            "code_lines": 0,
+            "comment_lines": 0,
+            "blank_lines": 3
+        },
+        {
+            "file_name": "12_异步爬虫爬取《星辰变》小说.py",
+            "file_lines": 86,
+            "code_lines": 62,
+            "comment_lines": 8,
+            "blank_lines": 16
+        },
+        {
+            "file_name": "13_selenium入门爬取蛋挞云前端代码.py",
+            "file_lines": 69,
+            "code_lines": 31,
+            "comment_lines": 29,
+            "blank_lines": 9
+        },
+        {
+            "file_name": "爬取MissAV视频.py",
+            "file_lines": 278,
+            "code_lines": 55,
+            "comment_lines": 181,
+            "blank_lines": 42
+        },
+        {
+            "file_name": "爬取网易云音乐评论.py",
+            "file_lines": 161,
+            "code_lines": 69,
+            "comment_lines": 72,
+            "blank_lines": 20
+        },
+        {
+            "file_name": "items.py",
+            "file_lines": 15,
+            "code_lines": 7,
+            "comment_lines": 5,
+            "blank_lines": 3
+        },
+        {
+            "file_name": "middlewares.py",
+            "file_lines": 103,
+            "code_lines": 34,
+            "comment_lines": 45,
+            "blank_lines": 24
+        },
+        {
+            "file_name": "pipelines.py",
+            "file_lines": 77,
+            "code_lines": 31,
+            "comment_lines": 31,
+            "blank_lines": 15
+        },
+        {
+            "file_name": "settings.py",
+            "file_lines": 111,
+            "code_lines": 21,
+            "comment_lines": 71,
+            "blank_lines": 19
+        },
+        {
+            "file_name": "game.py",
+            "file_lines": 36,
+            "code_lines": 19,
+            "comment_lines": 12,
+            "blank_lines": 5
+        },
+        {
+            "file_name": "items.py",
+            "file_lines": 23,
+            "code_lines": 14,
+            "comment_lines": 5,
+            "blank_lines": 4
+        },
+        {
+            "file_name": "middlewares.py",
+            "file_lines": 139,
+            "code_lines": 78,
+            "comment_lines": 33,
+            "blank_lines": 28
+        },
+        {
+            "file_name": "pipelines.py",
+            "file_lines": 29,
+            "code_lines": 18,
+            "comment_lines": 5,
+            "blank_lines": 6
+        },
+        {
+            "file_name": "settings.py",
+            "file_lines": 96,
+            "code_lines": 14,
+            "comment_lines": 63,
+            "blank_lines": 19
+        },
+        {
+            "file_name": "teacher.py",
+            "file_lines": 85,
+            "code_lines": 66,
+            "comment_lines": 6,
+            "blank_lines": 13
+        }
+    ]
+}
