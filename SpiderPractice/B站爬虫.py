@@ -3,8 +3,8 @@
 """
 File Name   : B站爬虫.py
 Author      : wzw
-Date Created: 2025/1/16
-Description : Add your script's purpose here.
+Date Created: 2025/1/17
+Description : 模仿ACG助手，逐步实现其各个功能，比如字幕、弹幕、视频抓取等等，完成对B站全面分析抓取
 """
 
 """
@@ -172,5 +172,5 @@ def main(url):
 
 
 if __name__ == '__main__':
-    start_url = 'https://www.bilibili.com/video/BV1KM411f7fm'
+    start_url = 'https://www.bilibili.com/video/BV1uHqpYmEyq'
     main(start_url)
