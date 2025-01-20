@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-File Name   : 统计py代码数量.py
+File Name   : python_code_counter.py
 Author      : wzw
 Date Created: 2025/1/16
 Description : 统计一个文件/文件夹中所有.py文件的代码行数，并进行分类，包括注释、代码、空行
@@ -9,6 +9,7 @@ Description : 统计一个文件/文件夹中所有.py文件的代码行数，�
 
 import os
 import json
+import argparse
 
 
 def parse_py_file(file_path):
@@ -98,15 +99,67 @@ def count_lines(start_path, exclude_files=[]):
 
 def save_data(data, file_name="result/code_info.json"):
     """将统计结果保存到 JSON 文件"""
+    # 检查文件路径是否存在，如果不存在则创建
+    file_dir = os.path.dirname(file_name)
+    if not os.path.exists(file_dir):
+        os.makedirs(file_dir)
+
     # 写入 JSON 文件
     with open(file_name, "w", encoding="utf-8") as file:
         json.dump(data, file, ensure_ascii=False, indent=4)
-
     print(f"数据已成功保存到文件：{file_name}")
 
 
+def main():
+    """
+    通过命令行参数控制
+
+    查看帮助：
+    python count_python_lines.py --help
+    使用命令：
+    python count_python_lines.py --path . --exclude test.py --output result/code_info.json --show True
+    表示 统计当前文件 排除test.py文件 结果输出到result/code_info.json文件 并在控制台中输出详细信息
+    """
+    parser = argparse.ArgumentParser(description="统计 Python 文件的代码行数、注释行数和空行数")
+    parser.add_argument(
+        '--path',
+        type=str,
+        default='.',
+        help='要统计的目录或文件路径 (默认: 当前目录)'
+    )
+    parser.add_argument(
+        '--exclude',
+        nargs='*',
+        default=[],
+        help='要排除的文件列表 (默认: 空)'
+    )
+    parser.add_argument(
+        '--output',
+        type=str,
+        default='result/code_info.json',
+        help='保存统计结果的文件路径，保存文件格式必须为json (默认: result/code_info.json)'
+    )
+    parser.add_argument(
+        '--show',
+        type=bool,
+        default=False,
+        help='是否在控制台显示统计结果 (默认: False)'
+    )
+
+    args = parser.parse_args()
+
+    # 使用命令行参数
+    data = count_lines(args.path, exclude_files=args.exclude)
+
+    # 保存数据
+    if data:
+        save_data(data, file_name=args.output)
+
+    # 显示数据
+    if args.show:
+        print("\n下面是详细的统计数据：")
+        print(json.dumps(data, ensure_ascii=False, indent=4))
+
+
 if __name__ == '__main__':
-    file_path = r'/初级入门'
-    data = count_lines(file_path, exclude_files=['test.py', '__init__.py'])
-    save_data(data)
-    # print(data)
+    main()
