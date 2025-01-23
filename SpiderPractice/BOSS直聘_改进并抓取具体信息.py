@@ -258,6 +258,7 @@ class BOSS:
     def _save_job_info(self, job_info):
         """根据 Redis 先进行去重，然后保存岗位信息到 MongoDB 数据库"""
         # 先把数据存到Redis中，防止重复抓取
+        # 注意，这里之所以不直接使用job_url因为这个网站的job_url会动态变化，所以只能使用这种内部信息拼接硬编码的方式来判断是否重复
         repeat_judge = job_info['job_name'] + job_info['area'] + job_info['salary'] + job_info['company_name']
         md5_value = self._get_md5(repeat_judge)  # 将处理好的md5的值保存到redis中
         result = self.redis_client.sadd('boss_job:filter', md5_value)
