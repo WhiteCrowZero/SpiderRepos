@@ -107,11 +107,5 @@ class BOSS:
 if __name__ == '__main__':
     boss = BOSS('python', '全国')
     boss.search_job()
-    time.sleep(10)
-    boss.driver.get_log('browser')
-
-    boss.driver.back()
-    boss.city = '北京'
-    boss.search_job()
-    time.sleep(10)
+    time.sleep(20)
     boss.driver.get_log('browser')
