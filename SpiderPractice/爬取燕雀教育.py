@@ -4,24 +4,17 @@
 File Name   : 爬取燕雀教育.py
 Author      : wzw
 Date Created: 2025/2/2
-Description : Add your script's purpose here.
+Description : 按照燕雀教育平台目录结构爬取题目：http://yanquejy.com/category.php
 """
-import json
-import os
 
+import os
+import json
+import requests
 from fake_useragent import UserAgent
 from lxml import etree
-import requests
-
-url = 'http://yanquejy.com/category.php'
-
-headers = {
-    'User-Agent': UserAgent().random,
-    'Cookie': 'PHPSESSID=tjg6f3o3tra58idpbg3p2mcvhr; lastlang=undefined'
-}
 
 
-def get_problem(url):
+def get_problem(problem_url):
     data = {
         "title": "",
         "label": "待定",
@@ -35,9 +28,15 @@ def get_problem(url):
         "test_data": []
     }
 
+    headers = {
+        'User-Agent': UserAgent().random,
+        'Referer': 'http://yanquejy.com/index.php',
+        'Cookie': 'PHPSESSID=5et9iloq72it9agb6lfhodtemo; lastlang=undefined'
+    }
+
     try:
         # 发送请求
-        resp = requests.get(url=url, headers=headers)
+        resp = requests.get(url=problem_url, headers=headers)
         html = etree.HTML(resp.text)
 
         # 获取标题
@@ -46,12 +45,12 @@ def get_problem(url):
             data['title'] = title[0].strip()
 
         # 获取描述
-        desc = html.xpath('//h4[text()="Description"]/following-sibling::div/text()')
+        desc = html.xpath('//h4[text()="Description"]/string(following-sibling::div)')
         if desc:
             data['description'] = desc[0].strip()
 
         # 获取输入说明
-        input_desc = html.xpath('//h4[text()="Input"]/following-sibling::div/text()')
+        input_desc = html.xpath('//h4[text()="Input"]/following-sibling::div//text()')
         if input_desc:
             data['input'] = input_desc[0].strip()
 
@@ -84,49 +83,74 @@ def get_problem(url):
         # print("Output:", data['output'])
         # print("Sample Input:", data['sample_input'])
         # print("Sample Output:", data['sample_output'])
+        # print("Test Data:", data['test_data'])
+
         return data
     except Exception as e:
         print("Error:", e)
         return None
 
 
-resp = requests.get(url=url, headers=headers)
-html = etree.HTML(resp.text)
-html = html.xpath('//div[@id="context1"]/div')
-dirs = html[0].xpath('./a/text()')
-for dir in dirs:
-    if os.path.exists(f'temp/{dir}'):
-        continue
-    os.mkdir(f'temp/{dir}')
+def parse_menu(url):
+    headers = {
+        'User-Agent': UserAgent().random,
+        'Referer': 'http://yanquejy.com/index.php',
+        'Cookie': 'PHPSESSID=5et9iloq72it9agb6lfhodtemo; lastlang=undefined'
+    }
 
-problems = {
-    'problems': []
-}
-for index, menu in enumerate(html[4:]):
-    menu_names = menu.xpath('./div/div[1]/div/a/text()')
-    sub_menus = menu.xpath('./div/div[2]/div')
-    for menu_name, sub_names in zip(menu_names, sub_menus):
-        print(menu_name)
-        if not os.path.exists(f'temp/{dirs[index]}/{menu_name}'):
-            os.mkdir(f'temp/{dirs[index]}/{menu_name}')
-        for sub_name in sub_names:
-            ssub_names = sub_name.xpath('.//div[@class="content"]')
-            sub_name_list = sub_name.xpath('.//i[@class="dropdown icon"]/..')
-            for ssub_name, title in zip(ssub_names, sub_name_list):
-                title = title.xpath('.//text()')[1].strip()
-                title = title.replace('/', '、')
-                print(title)
+    resp = requests.get(url, headers=headers)
+    html = etree.HTML(resp.text)
+    html = html.xpath('//div[@id="context1"]/div')
+    # with open('test.html', 'wb') as f:
+    #     f.write(resp.content)
+    #     return
+    dirs = html[0].xpath('./a/text()')
+    for dir in dirs:
+        if os.path.exists(f'temp/{dir}'):
+            continue
+        os.mkdir(f'temp/{dir}')
 
-                ssub_urls = ssub_name.xpath('.//a/@href')
-                for ssub_url in ssub_urls:
-                    if not ssub_url.startswith('problem'):
-                        continue
-                    # print(ssub_url)
-                    url = f'http://yanquejy.com/{ssub_url}'
-                    problem = get_problem(url)
-                    if problem:
-                        problems['problems'].append(problem)
+    for index, category in enumerate(html[1:]):  # 遍历每个菜单
+        category_names = category.xpath('./div/div[1]/div/a/text()')  # 获取菜单名
+        sub_categories = category.xpath('./div/div[2]/div')  # 获取子菜单
 
-                with open(f'temp/{dirs[index]}/{menu_name}/{title}.json', 'w', encoding='utf-8') as f:
-                    json.dump(problems, f, ensure_ascii=False, indent=4)
+        for category_name, sub_category in zip(category_names, sub_categories):  # 遍历每个菜单下的子菜单
+            category_name = category_name.replace('/', '、')  # 替换特殊字符
+            print(category_name)
 
+            # 创建目录
+            category_path = f'temp/{dirs[index]}/{category_name}'
+            if not os.path.exists(category_path):
+                os.mkdir(category_path)
+
+            for sub_item in sub_category:  # 遍历子菜单中的每一项
+                problem_details = sub_item.xpath('.//div[@class="content"]')  # 获取问题详情
+                sub_menu_items = sub_item.xpath('.//i[@class="dropdown icon"]/..')  # 获取子菜单中的每一项
+
+                for problem_detail, sub_menu_item in zip(problem_details, sub_menu_items):
+                    problems = {
+                        'problems': []
+                    }
+                    problem_title = sub_menu_item.xpath('.//text()')[1].strip()  # 获取子菜单的标题
+                    problem_title = problem_title.replace('/', '、')  # 替换特殊字符
+                    print(problem_title)
+
+                    problem_urls = problem_detail.xpath('.//a/@href')  # 获取问题链接
+                    for problem_url in problem_urls:
+                        if not problem_url.startswith('problem'):  # 只处理以 'problem' 开头的链接
+                            continue
+
+                        full_url = f'http://yanquejy.com/{problem_url}'
+                        problem_data = get_problem(full_url)  # 获取问题详情
+                        if problem_data:
+                            problems['problems'].append(problem_data)
+
+                    # 保存问题数据到对应目录
+                    problem_file_path = f'{category_path}/{problem_title}.json'
+                    with open(problem_file_path, 'w', encoding='utf-8') as file:
+                        json.dump(problems, file, ensure_ascii=False, indent=4)
+
+
+if __name__ == '__main__':
+    url = 'http://yanquejy.com/category.php'
+    parse_menu(url)

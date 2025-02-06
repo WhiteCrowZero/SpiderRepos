@@ -245,7 +245,9 @@ class FilePage:
 
         # 选择完整路径的父级
         path_parts = full_path.split(os.sep)
+        path_parts.insert(0, '课后作业')
         path_parts.insert(0, '燕雀教育')
+        path_parts.remove('.')
         print(path_parts)
         for i, part in enumerate(path_parts):
             if part:
@@ -299,7 +301,7 @@ class FilePage:
 if __name__ == '__main__':
     login = LoginPage()
     if login.login():
-        dir_path = r"D:\ComputerScience\Python\temp\OJ_data\processed_data\OJ\燕雀教育"
+        dir_path = r"D:\ComputerScience\Python\temp\OJ_data\processed_data\OJ\燕雀教育\课后作业"
         file_page = FilePage(login.driver, dir_path)
         file_page.main()
     time.sleep(10)
