@@ -78,7 +78,7 @@ def get_problem(targets):
             data['problems'].append(problem_data)
             time.sleep(random.randint(1, 3))
             print(target, '爬取成功')
-            with open('../洛谷.json', 'w', encoding='utf-8') as f:
+            with open('洛谷.json', 'w', encoding='utf-8') as f:
                 json.dump(data, f, ensure_ascii=False, indent=4)
     return data
 

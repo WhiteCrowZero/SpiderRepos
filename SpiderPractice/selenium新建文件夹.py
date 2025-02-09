@@ -124,7 +124,7 @@ class LoginPage:
 
             # 验证码长度不为5说明识别错误，点击换一个验证码
             for i in range(10):
-                if len(captch) == 5:
+                if len(captch) == 4:
                     break
                 captcha_image = self.wait_obj.until(
                     EC.presence_of_all_elements_located((By.XPATH, "//div[@class='el-image']"))
