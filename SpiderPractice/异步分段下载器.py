@@ -36,7 +36,7 @@ def clear_folder(folder_path):
 
 def calculate_speed(size: int, time_span: float):
     """计算当前下载速度"""
-    time_span = time_span if time_span > 0 else 0.0001
+    time_span = time_span if time_span > 0 else 0.0001  # 防止分母为 0
     speed = size / time_span  # bytes/s
 
     if speed >= 1024 * 1024:
@@ -189,7 +189,9 @@ async def download_file(url: str, save_path: str, segment: int = 8):
 
     # 下载总用时
     total_time = time.time() - start_time
-    print(f'总共花费时间：{total_time:.2f} 秒，文件大小：{size / 1024 / 1024:.2f} MB')
+    total_size = size / 1024 / 1024
+    total_speed = total_size / total_time
+    print(f'总共花费时间：{total_time:.2f} 秒，文件大小：{total_size:.2f} MB，速度：{total_speed:.2f} MB/s。')
 
 
 def main(download_url, save_path, segment):
