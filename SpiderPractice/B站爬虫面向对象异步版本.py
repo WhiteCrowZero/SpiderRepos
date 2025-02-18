@@ -9,27 +9,76 @@ Description : 改进：
                     2. 使用异步编程
                     3. 合并视频和音频
                     4. 获取视频弹幕
+                    5. 获取视频评论
 """
-from datetime import datetime
 
 """
 待改进问题：
 1. cookie动态化
 2. 合并视频和音频成为完整的音视频（2/16使用ffmpeg解决）
-3. 评论获取
+3. 评论获取（2/18js逆向md5解决）
 4. 高码率视频下载
+"""
+
+"""
+接口参数
+'oid':#视频唯一标识，就是 aid
+'type': '1',#不用改
+'seek_rpid':'',#不用改
+'mode': '3',#不用改
+'pagination_str': '{"offset":%s}'%next_page,#翻页参数，根据 session_id 翻页
+'plat':'1',#不用改
+'web_location': '1315875',#不用改
+'w_rid': w_rid,#加密参数，后面会讲到如何获取
+'wts':date,#时间戳，十位的
+
+        评论接口js加密部分代码
+        处理参数 w_rid 和 wts
+
+        if (o && i) {
+            for (var a = (t = o + i,
+            r = [],
+            [46, 47, 18, 2, 53, 8, 23, 32, 15, 50, 10, 31, 58, 3, 45, 35, 27, 43, 5, 49, 33, 9, 42, 19, 29, 28, 14, 39, 12, 38, 41, 13, 37, 48, 7, 16, 24, 55, 40, 61, 26, 17, 0, 1, 60, 51, 30, 4, 22, 25, 54, 21, 56, 59, 6, 63, 57, 62, 11, 36, 20, 34, 44, 52].forEach((function(e) {
+                t.charAt(e) && r.push(t.charAt(e))
+            }
+            )),
+            r.join("").slice(0, 32)), u = Math.round(Date.now() / 1e3), s = Object.assign({}, e, {
+                wts: u
+            }), c = Object.keys(s).sort(), l = [], f = /[!'()*]/g, d = 0; d < c.length; d++) {
+                var p = c[d]
+                  , h = s[p];
+                h && "string" == typeof h && (h = h.replace(f, "")),
+                null != h && l.push("".concat(encodeURIComponent(p), "=").concat(encodeURIComponent(h)))
+            }
+            var y = l.join("&");
+            return {
+                w_rid: at(y + a),
+                wts: u.toString()
+            }
+        }
+
+        通过分析上面的代码可以看出，wts 就是时间戳 / 1000 ，然后取整，注意位数一致就可以了，Python和JS还是有些差别的
+        w_rid 来自 y 和 a 的 md5 加密，就是 crypto-js 库标准的 md5 加密
+
+        其中 h 为 'mode=3&oid=113956337292470&pagination_str=%7B%22offset%22%3A%22%22%7D&plat=1&seek_rpid=&type=1&web_location=1315875&wts=1739867406'，
+        h 为来自其他参数的拼接，注意这里的 oid 实际是 aid，可以从前面的json文件中获取，所以 h 也确定了
+        o 来自 n 和 i，这是两个密钥，通过哈希后得到 o，n 和 i 实际是确定的所以 o 也是写死的
 """
 
 import os
 import re
+import time
 import json
+import execjs
 import asyncio
 import aiohttp
 import aiofiles
+import urllib.parse
 from lxml import etree
 from typing import Optional
 from jsonpath import jsonpath
 from fake_useragent import UserAgent
+from datetime import datetime, timedelta
 
 
 class BlibliSpider:
@@ -38,6 +87,7 @@ class BlibliSpider:
         "video": r"window.__playinfo__\s*=\s*(.*?)\s*</script>",
         "subtitle": r"window.__INITIAL_STATE__\s*=\s*({.*?});",
         "barrage": r"window.__INITIAL_STATE__\s*=\s*({.*?});",
+        "comment": r"window.__INITIAL_STATE__\s*=\s*({.*?});",
     }
 
     def __init__(self, url: str, ffmpeg_path: str = 'ffmpeg'):
@@ -208,21 +258,20 @@ class BlibliSpider:
             stdout, stderr = await process.communicate()
             if process.returncode == 0:
                 print(f"{self.title} 视频合并完成")
+                # 删除临时文件
+                try:
+                    if os.path.exists(video_path):
+                        os.remove(video_path)
+                    if os.path.exists(audio_path):
+                        os.remove(audio_path)
+                except Exception as e:
+                    print(f"删除临时文件失败: {e}")
             else:
                 print(f"FFmpeg 运行失败: {stderr.decode()}")
         except Exception as e:
             print(f"FFmpeg 异步运行失败: {e}")
 
-        # 异步删除临时文件
-        try:
-            if os.path.exists(video_path):
-                os.remove(video_path)
-            if os.path.exists(audio_path):
-                os.remove(audio_path)
-        except Exception as e:
-            print(f"删除临时文件失败: {e}")
-
-    async def get_barrage_url(self, session):
+    async def get_barrage_url(self, session, date):
         html = await self.update_title_and_path(session)
         barrage_info = self.extract_json_from_js(html, self.pattern['barrage'])
         if not barrage_info:
@@ -231,7 +280,7 @@ class BlibliSpider:
 
         cid = barrage_info.get('cid')
 
-        barrage_url = f'https://api.bilibili.com/x/v2/dm/web/history/seg.so?type=1&oid={cid}&date=2025-02-17'
+        barrage_url = f'https://api.bilibili.com/x/v2/dm/web/history/seg.so?type=1&oid={cid}&date={date}'
         return barrage_url
 
     async def get_barrage(self, barrage_url, session, cookie):
@@ -240,12 +289,17 @@ class BlibliSpider:
         async with session.get(barrage_url, headers=headers) as response:
             try:
                 barrage_bytes = await response.read()
-                return barrage_bytes
+                if barrage_bytes:
+                    return barrage_bytes
+                else:
+                    date = barrage_url.split('=')[-1]
+                    print(f'{date} 日期的弹幕为空')
+                    return None
             except Exception as e:
                 print(f"获取弹幕失败: {e}")
                 return None
 
-    async def save_barrage_txt(self, danmaku_list):
+    async def save_barrage_txt(self, danmaku_list, date):
         """
         异步保存弹幕文本数据到 TXT 文件，仅包含弹幕内容。
         :param danmaku_list: 包含弹幕完整信息的列表
@@ -253,14 +307,14 @@ class BlibliSpider:
         if not os.path.exists(self.save_path):
             os.makedirs(self.save_path, exist_ok=True)
 
-        path = os.path.join(self.save_path, f"{self.title}_barrage.txt")
+        path = os.path.join(self.save_path, f"{self.title}_{date}_barrage.txt")
         async with aiofiles.open(path, 'w', encoding='utf-8') as f:
             for danmaku in danmaku_list:
                 await f.write(danmaku.get("content", "") + '\n')
 
         print(f"{self.title} 弹幕文本信息已保存至 TXT 文件")
 
-    async def save_barrage_json(self, danmaku_list):
+    async def save_barrage_json(self, danmaku_list, date):
         """
         异步保存完整弹幕数据到 JSON 文件，包含所有弹幕信息。
         :param danmaku_list: 包含弹幕完整信息的列表
@@ -268,13 +322,14 @@ class BlibliSpider:
         if not os.path.exists(self.save_path):
             os.makedirs(self.save_path, exist_ok=True)
 
-        path = os.path.join(self.save_path, f"{self.title}_barrage.json")
+        path = os.path.join(self.save_path, f"{self.title}_{date}_barrage.json")
         async with aiofiles.open(path, 'w', encoding='utf-8') as f:
             await f.write(json.dumps(danmaku_list, ensure_ascii=False, indent=4))
 
         print(f"{self.title} 完整弹幕数据已保存至 JSON 文件")
 
-    def parse_barrage_data(self, data):
+    @staticmethod
+    def parse_barrage_data(data):
         """
             解析 B 站的弹幕数据，并返回解析后的完整信息。
 
@@ -317,42 +372,193 @@ class BlibliSpider:
             print(f"解析失败: {e}")
             return None
 
+    @staticmethod
+    def generate_date_list(start_date='', num_days=1, date_format="%Y-%m-%d"):
+        """生成一个日期字符串列表。"""
+        if not start_date:
+            # 获取当前日期
+            print('时间不符合格式，请输入正确的日期格式，如：2025-02-17。\n程序日期参数已替换成当前日期。')
+            start_date = datetime.now().strftime("%Y-%m-%d")
 
-async def main(url: str, ffmpeg_path: str, cookie: str):
-    spider = BlibliSpider(url, ffmpeg_path)
-    async with aiohttp.ClientSession() as session:
-        # 获取视频和音频 URL
-        video_urls = await spider.get_video_url(session)
+        date_list = []
+        current_date = datetime.strptime(start_date, "%Y-%m-%d")
+
+        for _ in range(num_days):
+            date_list.append(current_date.strftime(date_format))
+            current_date += timedelta(days=1)
+
+        return date_list
+
+    @staticmethod
+    def get_w_rid(h):
+        with open('哔哩哔哩评论逆向.js', 'r', encoding='utf-8') as f:
+            js_code = f.read()
+        context = execjs.compile(js_code)
+
+        o = 'ea1db124af3c7062474693fa704f4ff8'
+        w_rid = context.call('md5Encrypt', h + o)
+        return w_rid
+
+    async def get_comment_url_params(self, session, session_id=''):
+        html = await self.update_title_and_path(session)
+        comment_info = self.extract_json_from_js(html, self.pattern['comment'])
+        if not comment_info:
+            print(f'未提取到 {self.title} 视频信息')
+            return None
+
+        cid = comment_info.get('aid')
+        wts = round(time.time())
+        if session_id == '':
+            pagination_str = '{"offset":""}'
+        else:
+            pagination_str = f'{{"offset":"{{\\"type\\":1,\\"direction\\":1,\\"session_id\\":\\"sessionid{session_id}\\",\\"data\\":{{}}}}"}}'
+        tmp_pagination_str = urllib.parse.quote(pagination_str)
+
+        params = {
+            'mode': 3,
+            'oid': cid,
+            'pagination_str': tmp_pagination_str,
+            'plat': 1,
+            'seek_rpid': '',
+            'type': 1,
+            'web_location': 1315875,
+            'wts': wts
+        }
+        h = '&'.join([f"{key}={value}" for key, value in params.items()])
+        w_rid = self.get_w_rid(h)
+        params['w_rid'] = w_rid
+        pagination_str = urllib.parse.quote(pagination_str, safe=':,')
+        params['pagination_str'] = pagination_str
+        return params
+
+    async def get_comment(self, session, params, cookie):
+        oid = params['oid']
+        pagination_str = params['pagination_str']
+        w_rid = params['w_rid']
+        wts = params['wts']
+        url = f'https://api.bilibili.com/x/v2/reply/wbi/main?oid={oid}&type=1&mode=3&pagination_str={pagination_str}&plat=1&seek_rpid=&web_location=1315875&w_rid={w_rid}&wts={wts}'
+        print(f'评论url: {url}')
+
+        headers = self.get_headers()
+        headers['Cookie'] = cookie
+
+        try:
+            async with session.get(url, headers=headers) as response:
+                comment_json = await response.json()
+                if comment_json['code'] != 0:
+                    print(f'获取评论失败，code: {comment_json["code"]}，message: {comment_json["message"]}')
+                    return None
+                return comment_json
+        except Exception as e:
+            print(f"获取评论失败: {e}")
+            return None
+
+    async def save_comment_json(self, data, session_id):
+        if not os.path.exists(self.save_path):
+            os.makedirs(self.save_path, exist_ok=True)
+
+        path = os.path.join(self.save_path, f"{self.title}_{session_id}_comment.json")
+        async with aiofiles.open(path, 'w', encoding='utf-8') as f:
+            await f.write(json.dumps(data, ensure_ascii=False, indent=4))
+
+        print(f'{self.title} 完整评论数据已保存至 JSON 文件')
+
+    async def save_comment_txt(self, data):
+        if not os.path.exists(self.save_path):
+            os.makedirs(self.save_path, exist_ok=True)
+
+        messages = jsonpath(data, '$..message')
+
+        path = os.path.join(self.save_path, f"{self.title}_comment.txt")
+        async with aiofiles.open(path, 'a', encoding='utf-8') as f:
+            for message in messages[1:]:
+                await f.write(message + '\n')
+
+        print(f'{self.title} 评论数据已保存至 TXT 文件')
+
+    async def download_video(self, session):
+        # 获取视频
+        video_urls = await self.get_video_url(session)
         if video_urls is None:
             return
         video_url, audio_url = video_urls
+        await self.download_video_and_audio(video_url, audio_url, session)
 
-        # 下载视频和音频，并异步合并
-        await spider.download_video_and_audio(video_url, audio_url, session)
-
-        # 获取字幕 URL（需要有效的 Cookie）
-        subtitle_url = await spider.get_subtitle_url(session, cookie)
+    async def download_subtitle(self, session, cookie):
+        # 获取字幕（需要有效的 Cookie）
+        subtitle_url = await self.get_subtitle_url(session, cookie)
         if subtitle_url:
-            subtitle_data = await spider.get_subtitle(subtitle_url, session)
+            subtitle_data = await self.get_subtitle(subtitle_url, session)
             if subtitle_data:
-                await spider.save_subtitle_json(subtitle_data)
-                await spider.save_subtitle_txt(subtitle_data)
+                await self.save_subtitle_json(subtitle_data)
+                await self.save_subtitle_txt(subtitle_data)
 
-        # 获取弹幕 URL（需要有效的 Cookie）
-        barrage_url = await spider.get_barrage_url(session)
-        if barrage_url:
-            barrage_bytes = await spider.get_barrage(barrage_url, session, cookie)
-            if barrage_bytes:
-                barrage_data = spider.parse_barrage_data(barrage_bytes)
-                await spider.save_barrage_txt(barrage_data)
-                await spider.save_barrage_json(barrage_data)
+    async def download_barrage(self, session, cookie, start_date, num_days):
+        # 获取弹幕（需要有效的 Cookie）
+        date_list = self.generate_date_list(start_date, num_days)
+        for date in date_list:
+            barrage_url = await self.get_barrage_url(session, date)
+            if barrage_url:
+                barrage_bytes = await self.get_barrage(barrage_url, session, cookie)
+                if barrage_bytes:
+                    barrage_data = self.parse_barrage_data(barrage_bytes)
+                    await self.save_barrage_txt(barrage_data, date)
+                    await self.save_barrage_json(barrage_data, date)
+
+    async def download_single_comment(self, session, cookie, session_id, page_id):
+        # 获取评论
+        params = await self.get_comment_url_params(session, session_id)
+        comment_data = await self.get_comment(session, params, cookie)
+        if comment_data:
+            await self.save_comment_json(comment_data, page_id)
+            await self.save_comment_txt(comment_data)
+            session_id = jsonpath(comment_data, '$..session_id')[0]
+            return session_id
+
+    async def download_comment(self, session, comment_page, cookie):
+        session_id = ''
+        for page in range(comment_page):
+            session_id = await self.download_single_comment(session, cookie, session_id, page)
+            if not session_id:
+                print('没有更多评论了')
+                break
+
+
+async def main(url: str, ffmpeg_path: str, cookie: str, start_date: str = '', num_days: int = 1, comment_page=1):
+    spider = BlibliSpider(url, ffmpeg_path)
+    async with aiohttp.ClientSession() as session:
+        # await spider.download_video(session)
+        #
+        # await spider.download_subtitle(session, cookie)
+        #
+        # if start_date and num_days > 0:
+        #     await spider.download_barrage(session, cookie, start_date, num_days)
+        #
+        # # 如果只是获取一页的评论，可以不传 cookie，如果要获取多页的，就需要传入 cookie
+        # await spider.download_comment(session, comment_page, cookie)
+
+        # 创建并发任务
+        tasks = [
+            asyncio.create_task(spider.download_video(session)),  # 确保下载视频
+            asyncio.create_task(spider.download_subtitle(session, cookie)),
+            asyncio.create_task(spider.download_comment(session, comment_page, cookie))
+        ]
+
+        if start_date and num_days > 0:
+            tasks.append(asyncio.create_task(spider.download_barrage(session, cookie, start_date, num_days)))
+
+        # 确保所有任务执行完再退出
+        await asyncio.gather(*tasks)
 
 
 if __name__ == '__main__':
-    url = 'https://www.bilibili.com/video/BV1KdNHeCEXo/'
+    url = 'https://www.bilibili.com/video/BV1KdNHeCEXo'
     ffmpeg_path = r"D:\software\ffmpeg\bin\ffmpeg.exe"
-    # 请将以下 cookie 替换为有效的 Cookie 信息，否则可能无法获取 字幕/弹幕 数据
-    cookie = "buvid3=FC3F9C95-5406-8A81-5741-8FFC4AC3BC7743476infoc; b_nut=1729567743; _uuid=85B7ADCB-37AD-FCD3-710D10-CF878D6BA8D444347infoc; buvid4=05EFEE9C-355D-FFE8-2878-154830C61C4244572-024102203-yYZ%2BxhRupPZmcaMcUsZnTA%3D%3D; buvid_fp=831458c9fa4270b79cbab9dc976b58fd; header_theme_version=CLOSE; iflogin_when_web_push=0; DedeUserID=3493079742941623; DedeUserID__ckMd5=b0c2759b6b212f7a; enable_web_push=DISABLE; rpdid=|(u)YRJlYJYk0J'u~kmlY~)lu; hit-dyn-v2=1; CURRENT_BLACKGAP=0; fingerprint=06a65751b02f493a56ab8158ccdc68a7; LIVE_BUVID=AUTO7817344504142297; PVID=2; enable_feed_channel=DISABLE; CURRENT_QUALITY=80; home_feed_column=5; browser_resolution=1699-907; bili_ticket=eyJhbGciOiJIUzI1NiIsImtpZCI6InMwMyIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Mzk4NjkxODQsImlhdCI6MTczOTYwOTkyNCwicGx0IjotMX0.zC7759VQHroWSSJAxW2Bs3TRr5oi6DPWymNzWb90Ahw; bili_ticket_expires=1739869124; bp_t_offset_3493079742941623=1034180034127986688; SESSDATA=a0a71da4%2C1755239211%2C289c7%2A21CjCNtEGpkBjSkBqtYZjz7hQAG6cFD5sQyhaltPFP9bUE3XSDAwGZbZ_t6Vnm11I8CCQSVnV1TW9pYjY1aEozRGtuZUZTRnNjcEktenJQTWFIazhMLXZkSzlZd25hZEtqVXhudlVIQVlobGhINHlkZzVGV3dIMmcyNENYYjd4SGdRZWUwSWhEOTFnIIEC; bili_jct=eb2a9fef5501a529416bf7d4faab63ff; sid=6hn05xnr; CURRENT_FNVAL=4048; b_lsid=5ABE8C43_19512D5A6A4"
+
+    # 请将以下 cookie 替换为有效的 Cookie 信息，否则可能无法获取 字幕/弹幕/多页评论 数据
     # cookie = ''
+    cookie = "buvid3=FC3F9C95-5406-8A81-5741-8FFC4AC3BC7743476infoc; b_nut=1729567743; _uuid=85B7ADCB-37AD-FCD3-710D10-CF878D6BA8D444347infoc; buvid4=05EFEE9C-355D-FFE8-2878-154830C61C4244572-024102203-yYZ%2BxhRupPZmcaMcUsZnTA%3D%3D; buvid_fp=831458c9fa4270b79cbab9dc976b58fd; header_theme_version=CLOSE; iflogin_when_web_push=0; DedeUserID=3493079742941623; DedeUserID__ckMd5=b0c2759b6b212f7a; enable_web_push=DISABLE; rpdid=|(u)YRJlYJYk0J'u~kmlY~)lu; hit-dyn-v2=1; CURRENT_BLACKGAP=0; fingerprint=06a65751b02f493a56ab8158ccdc68a7; LIVE_BUVID=AUTO7817344504142297; PVID=2; enable_feed_channel=DISABLE; CURRENT_QUALITY=80; home_feed_column=5; browser_resolution=1699-907; SESSDATA=a0a71da4%2C1755239211%2C289c7%2A21CjCNtEGpkBjSkBqtYZjz7hQAG6cFD5sQyhaltPFP9bUE3XSDAwGZbZ_t6Vnm11I8CCQSVnV1TW9pYjY1aEozRGtuZUZTRnNjcEktenJQTWFIazhMLXZkSzlZd25hZEtqVXhudlVIQVlobGhINHlkZzVGV3dIMmcyNENYYjd4SGdRZWUwSWhEOTFnIIEC; bili_jct=eb2a9fef5501a529416bf7d4faab63ff; sid=6hn05xnr; bp_t_offset_3493079742941623=1035130995721895936; CURRENT_FNVAL=4048; b_lsid=103A49182_19517F6FD64; bili_ticket=eyJhbGciOiJIUzI1NiIsImtpZCI6InMwMyIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDAxMjY1NTcsImlhdCI6MTczOTg2NzI5NywicGx0IjotMX0.F8-uvpYaCHJrCvmmZDXBAw99hiuKf-jyjCAM5f2q3uQ; bili_ticket_expires=1740126497"
+    date = '2025-02-17'
+    comment_page = 5
     loop = asyncio.get_event_loop()
-    loop.run_until_complete(main(url, ffmpeg_path, cookie))
+    loop.run_until_complete(main(url, ffmpeg_path, cookie, date, comment_page=comment_page))
