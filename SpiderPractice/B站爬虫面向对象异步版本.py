@@ -10,6 +10,8 @@ Description : 改进：
                     3. 合并视频和音频
                     4. 获取视频弹幕
                     5. 获取视频评论
+                    6. 下载高清视频
+                    7. 改写 ffmpeg 命令，不使用 acc 重新编码，速度大幅提高
 """
 
 """
@@ -17,10 +19,34 @@ Description : 改进：
 1. cookie动态化
 2. 合并视频和音频成为完整的音视频（2/16使用ffmpeg解决）
 3. 评论获取（2/18js逆向md5解决）
-4. 高码率视频下载
+4. 高码率视频下载（2/18字符串替换解决）
 """
 
 """
+视频清晰度解析：
+参考网址：https://www.52pojie.cn/thread-1579770-1-1.html
+
+我们再看回之前的base_url：https://upos-sz-mirrorhw.bilivideo.com/upgcxcode/54/43/330304354/330304354_nb2-1-30112.m4s……，不难发现，在其中出现了一个和quality相关的部分330303894_nb2-1-30112，这是否表示着视频的清晰度呢？
+我们回到网页，打开network，调整视频的清晰度。可以发现，当清晰度从“1080p 高码率”切换到“1080p 高清”时，330303894_nb2-1-30112这一部分部分的确变为了330303894_nb2-1-30080！这无疑说明，在url中这一部分确实表示了视频的清晰度。
+回到data那组json数据，我们可以发现其中的url主要有两类：backupUrl与base_url。联系backup的词义（备份），可以猜测，backupUrl可能是在base_url指向的文件出错时使用的url。我们将330303894_nb2-1-30XXX部分相同的backupUrl与base_url视为相同的url。这时，video中的大量url就根据清晰度不同分了类。
+通过比较发现，虽然b站网上上视频清晰度只有5种选择，video数据中却有10种url。
+30112（高码率 1080p）
+30102
+30080（高清 1080p）
+30077
+30066
+30064（高清 720P）
+30033
+30032（清晰 480p）
+30016（流畅 360p）
+30011
+除此在这组数据之外，B站还有30116（1080p 60帧）的清晰度。
+同理，audio中也可以发现三类音频：30280，30232，30216。不过在b站看视频时，都是用的30280的音频。
+"""
+
+"""
+评论接口解析：
+
 接口参数
 'oid':#视频唯一标识，就是 aid
 'type': '1',#不用改
@@ -75,6 +101,7 @@ import aiohttp
 import aiofiles
 import urllib.parse
 from lxml import etree
+from pathlib import Path
 from typing import Optional
 from jsonpath import jsonpath
 from fake_useragent import UserAgent
@@ -83,11 +110,30 @@ from datetime import datetime, timedelta
 
 class BlibliSpider:
     # 用于从页面中提取 JSON 数据的正则表达式
-    pattern = {
+    PATTERN = {
         "video": r"window.__playinfo__\s*=\s*(.*?)\s*</script>",
         "subtitle": r"window.__INITIAL_STATE__\s*=\s*({.*?});",
         "barrage": r"window.__INITIAL_STATE__\s*=\s*({.*?});",
         "comment": r"window.__INITIAL_STATE__\s*=\s*({.*?});",
+    }
+
+    # 视频清晰度和音频质量选择
+    QUALITY = {
+        "video": {
+            "1080p_60fps": 30116,
+            "1080p_high_bitrate": 30112,
+            "1080p_alt": 30102,
+            "1080p": 30080,
+            "720p": 30064,
+            "480p": 30032,  # B站默认的大致水平，清晰度不高，480p 左右
+            "360p": 30016,
+            "other": [30077, 30066, 30033, 30011]
+        },
+        "audio": {
+            "high_quality": 30280,  # B站默认就是这个
+            "medium_quality": 30232,
+            "low_quality": 30216
+        }
     }
 
     def __init__(self, url: str, ffmpeg_path: str = 'ffmpeg'):
@@ -154,7 +200,7 @@ class BlibliSpider:
     async def get_subtitle_url(self, session: aiohttp.ClientSession, cookie: str) -> Optional[str]:
         """请求字幕的链接，获取字幕链接"""
         html = await self.update_title_and_path(session)
-        subtitle_info = self.extract_json_from_js(html, self.pattern['subtitle'])
+        subtitle_info = self.extract_json_from_js(html, self.PATTERN['subtitle'])
         if not subtitle_info:
             print(f'未提取到 {self.title} 视频信息')
             return None
@@ -209,7 +255,7 @@ class BlibliSpider:
     async def get_video_url(self, session: aiohttp.ClientSession) -> Optional[tuple]:
         """请求视频页，获取视频链接的信息"""
         html = await self.update_title_and_path(session)
-        video_info = self.extract_json_from_js(html, self.pattern['video'])
+        video_info = self.extract_json_from_js(html, self.PATTERN['video'])
         if not video_info:
             print(f'未提取到 {self.title} 视频信息')
             return None
@@ -217,6 +263,12 @@ class BlibliSpider:
         video = jsonpath(video_info, "$..dash")[0]
         video_url = video['video'][0]['base_url']
         audio_url = video['audio'][0]['base_url']
+
+        # 替换成 1080p60帧 的视频链接
+        pattern = r'-1-(.*?).m4s'
+        quality = self.QUALITY['video']['1080p_60fps']
+        video_url = re.sub(pattern, lambda match: f"-1-{quality}.m4s", video_url)
+
         print(f'视频url: {video_url}')
         print(f'音频url: {audio_url}')
         return video_url, audio_url
@@ -224,31 +276,48 @@ class BlibliSpider:
     async def download_video_and_audio(self, video_url: str, audio_url: str, session: aiohttp.ClientSession):
         """分块下载视频和音频，并异步合并"""
         video_path = os.path.join(self.save_path, f'{self.title}_tmp.mp4')
-        await self.download_file(video_url, video_path, session)
-        print("视频下载完成")
-
         audio_path = os.path.join(self.save_path, f'{self.title}_tmp.mp3')
-        await self.download_file(audio_url, audio_path, session)
-        print("音频下载完成")
+
+        # tasks = [
+        #     asyncio.create_task(self.download_file(video_url, video_path, session)),
+        #     asyncio.create_task(self.download_file(audio_url, audio_path, session))
+        # ]
+        # await asyncio.gather(*tasks)
 
         # 等待片刻确保文件系统写入完成
         await asyncio.sleep(0.5)
-        await self.merge_video_and_audio(video_path, audio_path)
+        await self.merge_video_audio(video_path, audio_path)
 
-    async def merge_video_and_audio(self, video_path: str, audio_path: str):
-        """使用 FFmpeg 异步合并视频和音频"""
-        merge_path = os.path.join(self.save_path, f"{self.title}.mp4")
+    async def merge_video_audio(self, video_path, audio_path):
+        """使用 FFmpeg 异步快速合并视频和音频"""
+        merge_path = Path(self.save_path) / f"{self.title}.mp4"
+
+        # 确保文件路径正确
+        video_path = Path(video_path)
+        audio_path = Path(audio_path)
+
+        # 检查文件是否存在
+        if not video_path.exists():
+            print(f"视频文件不存在: {video_path}")
+            return
+        if not audio_path.exists():
+            print(f"音频文件不存在: {audio_path}")
+            return
+
         cmd = [
             self.ffmpeg_path,
-            "-i", video_path,
-            "-i", audio_path,
-            "-map", "0:v",
-            "-map", "1:a",
+            "-y",  # 强制覆盖输出文件
+            "-i", str(video_path),
+            "-i", str(audio_path),
+            "-map", "0:v:0",
+            "-map", "1:a:0",
             "-c:v", "copy",
-            "-c:a", "aac",
-            merge_path,
-            "-loglevel", "quiet"
+            "-c:a", "copy",  # 避免重新编码
+            "-movflags", "faststart",
+            "-loglevel", "error",  # 显示详细日志信息
+            str(merge_path)
         ]
+
         try:
             process = await asyncio.create_subprocess_exec(
                 *cmd,
@@ -259,13 +328,12 @@ class BlibliSpider:
             if process.returncode == 0:
                 print(f"{self.title} 视频合并完成")
                 # 删除临时文件
-                try:
-                    if os.path.exists(video_path):
-                        os.remove(video_path)
-                    if os.path.exists(audio_path):
-                        os.remove(audio_path)
-                except Exception as e:
-                    print(f"删除临时文件失败: {e}")
+                for path in [video_path, audio_path]:
+                    try:
+                        if os.path.exists(path):
+                            os.remove(path)
+                    except Exception as e:
+                        print(f"删除 {path} 失败: {e}")
             else:
                 print(f"FFmpeg 运行失败: {stderr.decode()}")
         except Exception as e:
@@ -273,7 +341,7 @@ class BlibliSpider:
 
     async def get_barrage_url(self, session, date):
         html = await self.update_title_and_path(session)
-        barrage_info = self.extract_json_from_js(html, self.pattern['barrage'])
+        barrage_info = self.extract_json_from_js(html, self.PATTERN['barrage'])
         if not barrage_info:
             print(f'未提取到 {self.title} 视频信息')
             return None
@@ -401,7 +469,7 @@ class BlibliSpider:
 
     async def get_comment_url_params(self, session, session_id=''):
         html = await self.update_title_and_path(session)
-        comment_info = self.extract_json_from_js(html, self.pattern['comment'])
+        comment_info = self.extract_json_from_js(html, self.PATTERN['comment'])
         if not comment_info:
             print(f'未提取到 {self.title} 视频信息')
             return None
@@ -516,8 +584,9 @@ class BlibliSpider:
             return session_id
 
     async def download_comment(self, session, comment_page, cookie):
-        session_id = ''
+        session_id = ''  # 初始为空
         for page in range(comment_page):
+            # 请求下一页评论，必须带上上一页的 session_id，如果没有评论了，session_id 会再次变为空
             session_id = await self.download_single_comment(session, cookie, session_id, page)
             if not session_id:
                 print('没有更多评论了')
