@@ -7,8 +7,14 @@ Date Created: 2025/2/23
 Description : 对请求同中的自定义请求数据进行逆向：
               1. 一个是自动生成的类似 da4728817277230574d7，
               2. 一个是HTML页面中写死的 x-pid，但随着查询关键字不同会变化，翻页没有变化
+              解决思路就是第一次请求先请求正常网页，拿到 pid 后，带着 pid 去请求接口就 OK 了
               请求接口：https://www.qcc.com/api/search/searchMulti
               请求方式：POST
+
+              目前问题：
+                1. 特别容易被封号
+                2. 直接请求得到的是扫码登录页面
+                3. 无法得到正确的 pid（和查询关键字绑定）
 """
 
 """
@@ -165,7 +171,7 @@ class QCCSpider:
             js_code = f.read()
         return execjs.compile(js_code)
 
-    def _generate_headers(self, pid, endpoint):
+    def _generate_headers(self, pid):
         """生成请求头"""
         return {
             "content-type": "application/json",
@@ -175,21 +181,22 @@ class QCCSpider:
             "cookie": self.cookie
         }
 
-    def get_pid(self, search_key):
-        """获取PID参数"""
-        if len(search_key) < 2:
-            raise ValueError("查询字符最少需要两个字符")
-
-        # 使用quote进行URL编码
-        encoded_key = quote(search_key, safe='')
-
-        url = f"https://www.qcc.com/web/search?key={encoded_key}"
-        print(url)
-
-        response = requests.get(url, headers=self.base_headers)
-        if match := re.search(r"window.pid='(.*?)';", response.text, re.S):
-            return match.group(1)
-        return None
+    # def get_pid(self, search_key):
+    #     """获取PID参数"""
+    #     if len(search_key) < 2:
+    #         raise ValueError("查询字符最少需要两个字符")
+    #
+    #     # 使用quote进行URL编码
+    #     # encoded_key = quote(search_key, safe='')
+    #
+    #     url = f"https://www.qcc.com/web/search?key={search_key}"
+    #     print(url)
+    #
+    #     response = requests.get(url, headers=self.base_headers)
+    #     if match := re.search(r"<script>window.pid=(.*?);", response.text, re.S):
+    #         print(match.group(1).strip("'"))
+    #         return match.group(1).strip("'")
+    #     return None
 
     def get_encrypted_params(self, endpoint, data):
         """调用JS加密生成请求参数"""
@@ -205,7 +212,8 @@ class QCCSpider:
 
     def fetch_data(self, search_key, page, page_size=20):
         """执行数据查询"""
-        pid = self.get_pid(search_key)
+        # pid = self.get_pid(search_key)
+        pid = '5c94d897dfb33d8e8d3134fe5cc47e53'
         if not pid:
             return None
 
@@ -220,14 +228,14 @@ class QCCSpider:
         encrypted = self.get_encrypted_params(endpoint, request_data)
 
         # 构造完整请求头
-        headers = self._generate_headers(pid, endpoint)
+        headers = self._generate_headers(pid)
         headers.update(encrypted["headers"])
 
         # 发送请求
         response = requests.post(
             url="https://www.qcc.com/api/search/searchMulti",
             headers=headers,
-            json=encrypted["data"]  # 注意使用json参数
+            data=encrypted["data"]  # 这是请求负载，不是请求载荷，要使用data，而不是json
         )
         return response.json()
 
@@ -245,5 +253,5 @@ if __name__ == '__main__':
     spider = QCCSpider(cookie=COOKIE)
 
     # 执行查询
-    for result in spider.paginate("小米", 2):
+    for result in spider.paginate("小米", 1):
         print(result)

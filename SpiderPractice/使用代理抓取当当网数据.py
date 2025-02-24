@@ -4,7 +4,7 @@
 File Name   : 使用代理抓取当当网数据.py
 Author      : wzw
 Date Created: 2025/1/31
-Description : Add your script's purpose here.
+Description : 练习代理使用，没使用专业的代理，就用的clash外网VPN而已
 """
 
 import pymongo
