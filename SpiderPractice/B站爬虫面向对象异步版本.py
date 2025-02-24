@@ -189,13 +189,17 @@ class BlibliSpider:
         """
         分块下载文件，每次下载 chunk_size 字节写入到 file_path 中
         """
-        headers = self.get_headers('any')
-        headers['Referer'] = self.url
-        async with session.get(url, headers=headers) as response:
-            async with aiofiles.open(file_path, 'wb') as f:
-                async for chunk in response.content.iter_chunked(chunk_size):
-                    await f.write(chunk)
-        print(f"文件已下载: {file_path}")
+        try:
+            headers = self.get_headers('any')
+            headers['Referer'] = self.url
+            async with session.get(url, headers=headers) as response:
+                response.raise_for_status()  # 确保 HTTP 请求正常
+                async with aiofiles.open(file_path, 'wb') as f:
+                    async for chunk in response.content.iter_chunked(chunk_size):
+                        await f.write(chunk)
+            print(f"文件已下载: {file_path}")
+        except Exception as e:
+            print(f"下载 {file_path} 失败: {e}")
 
     async def get_subtitle_url(self, session: aiohttp.ClientSession, cookie: str) -> Optional[str]:
         """请求字幕的链接，获取字幕链接"""
@@ -278,11 +282,11 @@ class BlibliSpider:
         video_path = os.path.join(self.save_path, f'{self.title}_tmp.mp4')
         audio_path = os.path.join(self.save_path, f'{self.title}_tmp.mp3')
 
-        # tasks = [
-        #     asyncio.create_task(self.download_file(video_url, video_path, session)),
-        #     asyncio.create_task(self.download_file(audio_url, audio_path, session))
-        # ]
-        # await asyncio.gather(*tasks)
+        tasks = [
+            asyncio.create_task(self.download_file(video_url, video_path, session)),
+            asyncio.create_task(self.download_file(audio_url, audio_path, session))
+        ]
+        await asyncio.gather(*tasks)
 
         # 等待片刻确保文件系统写入完成
         await asyncio.sleep(0.5)
@@ -339,15 +343,16 @@ class BlibliSpider:
         except Exception as e:
             print(f"FFmpeg 异步运行失败: {e}")
 
-    async def get_barrage_url(self, session, date):
+    async def get_video_id(self, session):
         html = await self.update_title_and_path(session)
         barrage_info = self.extract_json_from_js(html, self.PATTERN['barrage'])
         if not barrage_info:
             print(f'未提取到 {self.title} 视频信息')
             return None
-
         cid = barrage_info.get('cid')
+        return cid
 
+    async def get_barrage_url(self, cid, date):
         barrage_url = f'https://api.bilibili.com/x/v2/dm/web/history/seg.so?type=1&oid={cid}&date={date}'
         return barrage_url
 
@@ -564,14 +569,19 @@ class BlibliSpider:
     async def download_barrage(self, session, cookie, start_date, num_days):
         # 获取弹幕（需要有效的 Cookie）
         date_list = self.generate_date_list(start_date, num_days)
+        video_id = await self.get_video_id(session)
         for date in date_list:
-            barrage_url = await self.get_barrage_url(session, date)
-            if barrage_url:
-                barrage_bytes = await self.get_barrage(barrage_url, session, cookie)
-                if barrage_bytes:
-                    barrage_data = self.parse_barrage_data(barrage_bytes)
-                    await self.save_barrage_txt(barrage_data, date)
-                    await self.save_barrage_json(barrage_data, date)
+            barrage_url = await self.get_barrage_url(video_id, date)
+            barrage_bytes = await self.get_barrage(barrage_url, session, cookie)
+
+            # 如果数据太短，不可能是正常数据，比如 b'{"code":-101,"message":"\xe8\xb4\xa6\xe5\x8f\xb7\xe6\x9c\xaa\xe7\x99\xbb\xe5\xbd\x95","ttl":1}'
+            if not barrage_bytes or len(barrage_bytes) <= 100:
+                print(f'没有成功获取弹幕字节数据，可能 cookie 需要更新')
+                return
+
+            barrage_data = self.parse_barrage_data(barrage_bytes)
+            await self.save_barrage_txt(barrage_data, date)
+            await self.save_barrage_json(barrage_data, date)
 
     async def download_single_comment(self, session, cookie, session_id, page_id):
         # 获取评论
@@ -625,9 +635,10 @@ if __name__ == '__main__':
     ffmpeg_path = r"D:\software\ffmpeg\bin\ffmpeg.exe"
 
     # 请将以下 cookie 替换为有效的 Cookie 信息，否则可能无法获取 字幕/弹幕/多页评论 数据
-    # cookie = ''
-    cookie = "buvid3=FC3F9C95-5406-8A81-5741-8FFC4AC3BC7743476infoc; b_nut=1729567743; _uuid=85B7ADCB-37AD-FCD3-710D10-CF878D6BA8D444347infoc; buvid4=05EFEE9C-355D-FFE8-2878-154830C61C4244572-024102203-yYZ%2BxhRupPZmcaMcUsZnTA%3D%3D; buvid_fp=831458c9fa4270b79cbab9dc976b58fd; header_theme_version=CLOSE; iflogin_when_web_push=0; DedeUserID=3493079742941623; DedeUserID__ckMd5=b0c2759b6b212f7a; enable_web_push=DISABLE; rpdid=|(u)YRJlYJYk0J'u~kmlY~)lu; hit-dyn-v2=1; CURRENT_BLACKGAP=0; fingerprint=06a65751b02f493a56ab8158ccdc68a7; LIVE_BUVID=AUTO7817344504142297; PVID=2; enable_feed_channel=DISABLE; CURRENT_QUALITY=80; home_feed_column=5; browser_resolution=1699-907; SESSDATA=a0a71da4%2C1755239211%2C289c7%2A21CjCNtEGpkBjSkBqtYZjz7hQAG6cFD5sQyhaltPFP9bUE3XSDAwGZbZ_t6Vnm11I8CCQSVnV1TW9pYjY1aEozRGtuZUZTRnNjcEktenJQTWFIazhMLXZkSzlZd25hZEtqVXhudlVIQVlobGhINHlkZzVGV3dIMmcyNENYYjd4SGdRZWUwSWhEOTFnIIEC; bili_jct=eb2a9fef5501a529416bf7d4faab63ff; sid=6hn05xnr; bp_t_offset_3493079742941623=1035130995721895936; CURRENT_FNVAL=4048; b_lsid=103A49182_19517F6FD64; bili_ticket=eyJhbGciOiJIUzI1NiIsImtpZCI6InMwMyIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NDAxMjY1NTcsImlhdCI6MTczOTg2NzI5NywicGx0IjotMX0.F8-uvpYaCHJrCvmmZDXBAw99hiuKf-jyjCAM5f2q3uQ; bili_ticket_expires=1740126497"
-    date = '2025-02-17'
+    # cookie = ""
+    cookie = ""
+    date = '2025-02-18'
+    num_days = 2
     comment_page = 5
     loop = asyncio.get_event_loop()
-    loop.run_until_complete(main(url, ffmpeg_path, cookie, date, comment_page=comment_page))
+    loop.run_until_complete(main(url, ffmpeg_path, cookie, date, num_days=num_days, comment_page=comment_page))

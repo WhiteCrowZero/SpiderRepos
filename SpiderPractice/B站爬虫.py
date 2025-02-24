@@ -84,7 +84,7 @@ def get_subtitle(aid, cid, bvid):
     headers = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36',
         'Referer': 'https://www.bilibili.com/video/{}'.format(bvid),
-        'Cookie': "buvid3=FC3F9C95-5406-8A81-5741-8FFC4AC3BC7743476infoc; b_nut=1729567743; _uuid=85B7ADCB-37AD-FCD3-710D10-CF878D6BA8D444347infoc; buvid4=05EFEE9C-355D-FFE8-2878-154830C61C4244572-024102203-yYZ%2BxhRupPZmcaMcUsZnTA%3D%3D; buvid_fp=831458c9fa4270b79cbab9dc976b58fd; header_theme_version=CLOSE; iflogin_when_web_push=0; DedeUserID=3493079742941623; DedeUserID__ckMd5=b0c2759b6b212f7a; enable_web_push=DISABLE; rpdid=|(u)YRJlYJYk0J'u~kmlY~)lu; hit-dyn-v2=1; CURRENT_BLACKGAP=0; fingerprint=06a65751b02f493a56ab8158ccdc68a7; LIVE_BUVID=AUTO7817344504142297; home_feed_column=5; browser_resolution=1699-907; PVID=2; CURRENT_QUALITY=0; SESSDATA=8f205f58%2C1752505975%2C7e542%2A11CjDt0WDxFYzjv6Qt1cVADpAKfbjS0kiZRqGAYm4aIVSFFUQ5hEiggp1ZL9Wqg5PK0fASVjVzRzdaMnJXT0xvdk9BaVdvUzU2LXp2elllczJ5N01qRGRSQXdvTmdfa1hOMHJzc28xMXJybUZyakdheHNHTS16UU9ZeThieVc3Wk1CSEhYSEwyWEpnIIEC; bili_jct=0ae985231390da652c6bfeaf713951fd; sid=4qb0a8lf; b_lsid=105A36538_1946E24F0C4; CURRENT_FNVAL=4048; bp_t_offset_3493079742941623=1022973897517039616; bili_ticket=eyJhbGciOiJIUzI1NiIsImtpZCI6InMwMyIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3MzcyNzczODUsImlhdCI6MTczNzAxODEyNSwicGx0IjotMX0.0rTGqYm4eAhJXgqZAh0hm9a_x5h00rSIv04BK6MHyxg; bili_ticket_expires=1737277325"
+        'Cookie': "填入自己的cookie"
     }
 
     # 获取视频的字幕信息的临时url
