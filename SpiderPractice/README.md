@@ -10,8 +10,6 @@
 
 **作者**：WhiteCrowZero
 
-**邮箱**：zeroxyzwzw@gmail.com
-
 **GitHub**：[WhiteCrowZero](!https://github.com/WhiteCrowZero)
 
 **项目地址**：[SpiderPractice](!https://github.com/WhiteCrowZero/SpiderPractice)
