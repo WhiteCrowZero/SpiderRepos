@@ -1,0 +1,385 @@
+/* ======== 基础变量与重置 ======== */
+:root {
+    --primary-color: #2196F3; /* 主色调 */
+    --secondary-color: #1976D2; /* 辅色调 */
+    --text-dark: #2c3e50; /* 深色文本 */
+    --bg-light: #f8f9fa; /* 背景浅灰 */
+    --card-radius: 12px; /* 卡片圆角 */
+    --transition-speed: 0.3s; /* 动效速度 */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.6;
+    background: var(--bg-light);
+    color: var(--text-dark);
+    min-width: 400px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* ======== 主布局系统 ======== */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+/* ======== 卡片通用样式 ======== */
+.card {
+    background: white;
+    border-radius: var(--card-radius);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+    transition: transform var(--transition-speed) ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card__title {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid;
+    border-image: linear-gradient(to right, var(--primary-color), var(--secondary-color)) 1;
+}
+
+/* ======== 交互组件 ======== */
+.primary-button {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    position: relative;
+    transition: all var(--transition-speed) ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.primary-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(33, 150, 243, 0.3);
+}
+
+.button__loader {
+    width: 1.2rem;
+    height: 1.2rem;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    opacity: 0;
+}
+
+/* ======== 数据可视化区域 ======== */
+.chart-wrapper {
+    min-height: 300px;
+    background: #fff;
+    border-radius: 8px;
+    padding: 1rem;
+    position: relative;
+}
+
+.category-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.category-list li {
+    list-style-type: none;
+    padding: 0.5rem;
+    background: rgba(241, 242, 246, 0.5);
+    border-radius: 5px;
+    border-left: 2px solid rgba(66, 245, 230, 0.3);
+}
+
+.category-list li[class="category-item"] {
+    padding: 0.8rem;
+    background: rgba(241, 242, 246, 0.5);
+    border-radius: 8px;
+    border-left: 4px solid rgba(33, 150, 243, 0.3);
+    position: relative;
+    transition: transform var(--transition-speed) ease;
+}
+
+
+/* ======== 引用区块样式 ======== */
+.quote-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.quote-card {
+    background: #f8fafc;
+    padding: 1rem;
+    border-radius: 6px;
+    border-left: 4px solid var(--primary-color);
+    position: relative;
+}
+
+/* ======== 加载状态指示器 ======== */
+.status-indicator {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.5rem 1rem;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* ======== 动画定义 ======== */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ======== 响应式设计 ======== */
+@media (max-width: 600px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 1rem;
+    }
+
+    .card__title {
+        font-size: 1.2rem;
+    }
+}
+
+/* 在现有样式后追加 */
+/* 高亮状态指示 */
+.status-indicator.active {
+    opacity: 1;
+}
+
+/* 数据加载状态 */
+.card--loading {
+    position: relative;
+    overflow: hidden;
+}
+
+.card--loading::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+            120deg,
+            rgba(255, 255, 255, 0) 25%,
+            rgba(255, 255, 255, 0.8) 50%,
+            rgba(255, 255, 255, 0) 75%
+    );
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+/*页面标题*/
+#pageTitle {
+    /* 布局属性 */
+    display: block;
+    margin: 0;
+    padding: 12px 16px;
+
+    /* 文本样式 */
+    font-size: 1.0rem;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #2c3e50;
+
+    /* 背景与边框 */
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+
+    /* 过渡效果 */
+    transition: all 0.3s ease;
+}
+
+#pageTitle:hover {
+    background-color: #e9ecef;
+    border-color: #dee2e6;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#pageTitle:focus {
+    outline: none;
+    border-color: #2196f3;
+    box-shadow: 0 0 0 3px rgba(33, 150, 243, 0.25);
+}
+
+
+/* 加载状态 */
+.primary-button.loading .button__text {
+    display: none;
+}
+
+.primary-button.loading .button__loader {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #fff;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* 合并重复的 spin 动画定义，采用带位移的版本[7](@ref) */
+@keyframes spin {
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* 统一禁用状态样式 */
+.primary-button:disabled,
+#analyzeButton.disabled-state {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background-color: #f5f5f5;
+    position: relative;
+}
+
+/* 合并加载动画样式 */
+.loading {
+    position: relative;
+    opacity: 0.7;
+}
+
+.loading::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: spin 1s linear infinite;
+    /* 保留 inline-block 特性 */
+    display: inline-block;
+    margin-left: 8px;
+    /* 保持原有位移 */
+    transform: translate(-50%, -50%);
+}
+
+/* 提示框样式合并 */
+#analyzeButton.disabled-state::after,
+.toast {
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.9);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    white-space: pre-line;
+    width: max-content;
+    animation: fadeIn 0.3s ease;
+}
+
+/* 保留 toast 定位修正 */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    max-width: 80%;
+    padding: 12px 24px;
+    font-size: 14px;
+    animation: slideUp 0.3s ease-out;
+}
+
+/* 保留动画定义 */
+@keyframes slideUp {
+    from {
+        transform: translate(-50%, 100%);
+    }
+    to {
+        transform: translate(-50%, 0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* 卡片样式保持原样 */
+.quote-card {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* 状态类型颜色 */
+.toast.info {
+    background: #2196f3;
+}
+
+.toast.success {
+    background: #4caf50;
+}
+
+.toast.error {
+    background: #f44336;
+}
+
+
+.button-group {
+    display: flex; /* 启用弹性布局 */
+    gap: 12px; /* 按钮间距（推荐方案）*/
+    align-items: center; /* 垂直居中 */
+}

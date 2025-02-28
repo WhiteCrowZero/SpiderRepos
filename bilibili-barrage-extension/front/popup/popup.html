@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能观点分析</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="../module/chart.min.js"></script>
+</head>
+<body>
+<main class="dashboard">
+    <!-- 数据状态指示器 -->
+    <div id="statusIndicator" class="status-indicator" aria-live="polite"></div>
+
+    <!-- 标题模块（动态绑定） -->
+    <section class="card" aria-labelledby="pageTitleHeading">
+        <h2 id="pageTitleHeading" class="card__title">当前网页标题</h2>
+        <div id="pageTitle" class="card__content"
+             data-bind="title"
+             aria-live="polite"
+             aria-atomic="true">
+            <!--初始化获取当前标签页信息-->
+        </div>
+    </section>
+
+    <!-- 控制模块 -->
+    <section class="card">
+        <h2 id="analysisButton" class="card__title">数据分析</h2>
+        <div class="button-group">
+            <button id="analyzeButton" class="primary-button"
+                    data-action="analyze"
+                    aria-label="开始分析数据">
+                <span class="button__text">开始分析</span>
+                <span class="button__loader"></span>
+            </button>
+            <button id="clearButton" class="primary-button"
+                    data-action="clear"
+                    aria-label="开始清除数据">
+                <span class="button__text">清除数据</span>
+                <span class="button__loader"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- 动态模块容器 -->
+    <div id="dynamicModules" style="display: none">
+        <!-- 分析结果模块 -->
+        <section class="card" aria-labelledby="analysisHeading">
+            <h2 id="analysisHeading" class="card__title">观点分布</h2>
+            <div class="grid-container">
+                <div id="chartContainer" class="chart-wrapper"
+                     data-chart-type="pie"
+                     data-bind="distribution"></div>
+                <ul id="categoryList" class="category-list"
+                    data-bind="categories"
+                    role="list"></ul>
+            </div>
+        </section>
+
+        <!-- 代表性意见模块 -->
+        <section class="card" aria-labelledby="quotesHeading">
+            <h2 id="quotesHeading" class="card__title">典型意见</h2>
+            <div id="representativeOpinions" class="quote-grid"
+                 data-bind="quotes"
+                 role="region"></div>
+        </section>
+    </div>
+    <!-- 外联脚本 -->
+    <script src="popup.js" type="module"></script>
+</main>
+</body>
+</html>
