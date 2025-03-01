@@ -1,5 +1,8 @@
 const dataAPI = 'http://127.0.0.1:5000/api/analyze';
 
+
+/*********************************************************************************************************/
+
 // 页面标题模块
 function initTitleModule() {
     const titleElement = document.getElementById('pageTitle');
@@ -8,7 +11,7 @@ function initTitleModule() {
         return;
     }
 
-    chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
+    chrome.tabs.query({active: true, currentWindow: true}, (tabs) => {
         if (chrome.runtime.lastError) {
             handleTitleError(chrome.runtime.lastError);
             return;
@@ -70,7 +73,7 @@ const SUPPORTED_URL_PATTERNS = [
 // URL验证模块
 const UrlValidator = {
     isSupported: async () => {
-        const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+        const [tab] = await chrome.tabs.query({active: true, currentWindow: true});
         return tab?.url && SUPPORTED_URL_PATTERNS.some(pattern => pattern.test(tab.url));
     }
 };
@@ -189,6 +192,8 @@ document.addEventListener('DOMContentLoaded', () => {
     let isProcessing = false;
     let abortController = null;
     let cachedData = null; // 新增缓存变量
+    let cookieData = null;  // 新增 cookie
+
     // 读取数据
     chrome.storage.local.get(['key'], (result) => {
         console.log('读取数据:', result.key);
@@ -208,56 +213,70 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // 修改后的分析按钮事件
-    document.getElementById('analyzeButton')?.addEventListener('click', async () => {
-        if (isProcessing) return;
+    document.getElementById('analyzeButton')?.addEventListener(
+        'click', async () => {
+            if (isProcessing) return;
 
-        try {
-            isProcessing = true;
-            UIStateManager.showLoading(true);
+            try {
+                isProcessing = true;
+                UIStateManager.showLoading(true);
 
-            // 如果已有缓存数据直接使用
-            if (!cachedData) {
-                toggleDynamicModules(false); // 新请求时暂时隐藏
+                // 如果已有缓存数据直接使用
+                if (!cachedData) {
+                    toggleDynamicModules(false); // 新请求时暂时隐藏
 
-                const [tab] = await chrome.tabs.query({active: true, currentWindow: true});
-                if (!tab?.url) throw new Error('无法获取页面地址');
+                    const [tab] = await chrome.tabs.query({active: true, currentWindow: true});
+                    if (!tab?.url) throw new Error('无法获取页面地址');
 
-                const timeoutDuration = 60000;
-                abortController = new AbortController();
-                const timeoutId = setTimeout(() => abortController.abort(), timeoutDuration);
+                    // 获取Cookie
+                    const origin = 'https://www.bilibili.com';
+                    chrome.cookies.getAll({url: origin}, (cookies) => {
+                        if (cookies && cookies.length > 0) {
+                            cookieData = cookies;
+                            console.log('当前页面的 Cookie: ', cookies);
+                        } else {
+                            alert('Cookie 为 NULL，无法解析数据');
+                            console.log('未找到当前页面的Cookie');
+                        }
+                    });
 
-                const response = await fetch(dataAPI, {
-                    method: 'POST',
-                    headers: {'Content-Type': 'application/json'},
-                    body: JSON.stringify({url: tab.url}),
-                    signal: abortController.signal
+                    const timeoutDuration = 60000;
+                    abortController = new AbortController();
+                    const timeoutId = setTimeout(() => abortController.abort(), timeoutDuration);
+
+                    const response = await fetch(dataAPI, {
+                        method: 'POST',
+                        headers: {'Content-Type': 'application/json'},
+                        body: JSON.stringify({url: tab.url, cookie: cookieData}),
+                        signal: abortController.signal,
+                        credentials: "include"
+                    });
+                    clearTimeout(timeoutId);
+
+                    if (!response.ok) throw new Error(`请求失败: ${response.status}`);
+                    cachedData = await response.json();
+                    validateResponse(cachedData);
+                }
+
+                // 渲染逻辑（无论是否缓存都执行）
+                chartManager.render(cachedData.data.categories);
+                renderCategoryList(cachedData.data.categories);
+                renderQuotes(cachedData.data.categories);
+                toggleDynamicModules(true);
+                // 存储数据（支持同步和本地两种模式）
+                chrome.storage.local.set({key: cachedData}, () => {
+                    console.log('数据已保存');
                 });
-                clearTimeout(timeoutId);
 
-                if (!response.ok) throw new Error(`请求失败: ${response.status}`);
-                cachedData = await response.json();
-                validateResponse(cachedData);
+
+            } catch (error) {
+                handleDataError(error);
+            } finally {
+                isProcessing = false;
+                abortController = null;
+                UIStateManager.showLoading(false);
             }
-
-            // 渲染逻辑（无论是否缓存都执行）
-            chartManager.render(cachedData.data.categories);
-            renderCategoryList(cachedData.data.categories);
-            renderQuotes(cachedData.data.categories);
-            toggleDynamicModules(true);
-            // 存储数据（支持同步和本地两种模式）
-            chrome.storage.local.set({key: cachedData}, () => {
-                console.log('数据已保存');
-            });
-
-
-        } catch (error) {
-            handleDataError(error);
-        } finally {
-            isProcessing = false;
-            abortController = null;
-            UIStateManager.showLoading(false);
-        }
-    });
+        });
 
     // 初始化时检查缓存
     if (cachedData) {

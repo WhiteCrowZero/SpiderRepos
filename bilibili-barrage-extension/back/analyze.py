@@ -1,9 +1,11 @@
-from urllib.parse import urlparse
-from flask import Flask, request, jsonify
-from flask_cors import CORS
 import time
 import logging
 from functools import wraps
+from flask_cors import CORS
+from urllib.parse import urlparse
+from barrage_spider import Bilibili
+from flask import Flask, request, jsonify
+from data_cluster import load_barrage, TextPreprocessor, dynamic_clustering, convert_clusters
 
 app = Flask(__name__)
 CORS(app, resources={r"/api/*": {"origins": "*", "methods": ["GET", "POST"], "allow_headers": "*"}})
@@ -11,6 +13,40 @@ CORS(app, resources={r"/api/*": {"origins": "*", "methods": ["GET", "POST"], "al
 # 配置日志记录
 logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger('API_DEBUG')
+
+
+def generate_cookie_string(cookie_list):
+    """
+    将 Cookie 字典列表转换为浏览器可识别的 Cookie 字符串
+
+    参数:
+        cookie_list (list): Cookie字典列表，格式示例：
+            [{'name': 'buvid3', 'value': '...'}, ...]
+
+    返回:
+        str: 标准Cookie字符串，格式示例：
+            "buvid3=31880...; b_nut=1739698111; ..."
+    """
+    cookie_pairs = []
+    for cookie in cookie_list:
+        # 过滤无效的 Cookie 条目
+        if not isinstance(cookie, dict):
+            continue
+        if 'name' not in cookie or 'value' not in cookie:
+            continue
+
+        # 过滤特殊参数
+        name = cookie['name']
+        if name == 'bmg_af_switch' or name == 'bmg_src_def_domain':
+            continue
+
+        # 处理特殊字符的编码 (如包含分号需转义)
+        name = str(name).strip()
+        value = str(cookie['value']).replace(';', '%3B').replace(',', '%2C')
+
+        cookie_pairs.append(f"{name}={value}")
+
+    return '; '.join(cookie_pairs)
 
 
 def validate_request(f):
@@ -33,38 +69,6 @@ def validate_request(f):
     return wrapper
 
 
-@app.route('/api/analyze', methods=['POST'])
-@validate_request
-def analyze():
-    try:
-        req_data = request.get_json()
-        logger.debug(f"请求参数: {req_data}")
-
-        # 参数校验
-        if not req_data:
-            raise ValueError("请求体不能为空")
-
-        target_url = req_data.get('url')
-        if not target_url:
-            raise ValueError("缺少URL参数")
-
-        if not is_valid_url(target_url):
-            raise ValueError("无效的URL格式")
-
-        # 模拟处理延迟（测试超时用）
-        time.sleep(1)  # 可调整此值测试不同延迟场景
-
-        # 返回模拟数据
-        return construct_response()
-
-    except Exception as e:
-        logger.error(f"处理失败: {str(e)}", exc_info=True)
-        return jsonify({
-            "code": 500,
-            "message": f"服务器内部错误: {str(e)}"
-        }), 500
-
-
 def is_valid_url(url):
     """增强型URL验证"""
     try:
@@ -85,44 +89,125 @@ def is_valid_url(url):
         return False
 
 
-def construct_response():
-    """构造标准响应结构"""
-    sample_data = {
-        "categories": [
-            {
-                "name": "技术观点",
-                "ratio": 0.35,
-                "opinions": ["AI将改变开发模式", "低代码平台兴起"],
-                "summary": "技术领域呈现智能化发展趋势"
+def check_data(req_data):
+    # 参数校验
+    if not req_data:
+        raise ValueError("请求体不能为空")
+
+    target_url = req_data.get('url')
+    if not target_url:
+        raise ValueError("缺少URL参数")
+    if not is_valid_url(target_url):
+        raise ValueError("无效的URL格式")
+    if '?' in target_url:
+        target_url = target_url.split('?')[0]
+    print(target_url)
+
+    cookie_data = req_data.get('cookie')
+    if not cookie_data:
+        raise ValueError('缺少Cookie参数')
+    cookie = generate_cookie_string(cookie_data)
+    print(cookie)
+    return cookie, target_url
+
+
+def spider_barrage(cookie, target_url):
+    launcher = Bilibili(cookie=cookie, target_url=target_url)
+    success = launcher.execute_scrapy()
+    if success:
+        print("任务已成功启动")
+    else:
+        print("任务启动失败，请检查日志")
+        return False
+
+    # 等待抓取数据
+    time.sleep(10)
+
+    # 取消任务
+    cancel_success = launcher.execute_cancel()
+    cancel_success = launcher.execute_cancel()
+    if cancel_success:
+        print("任务已成功取消")
+        time.sleep(2)
+        return True
+    else:
+        return False
+
+
+def process_data(url):
+    # 加载数据
+    documents = load_barrage(url)
+
+    # 数据预处理
+    preprocessor = TextPreprocessor(stopwords_path='stopwords.txt')
+    cleaned_documents = []
+    for text in documents:
+        processed = preprocessor.full_preprocess(text)
+        if processed and len(processed) >= 5:
+            cleaned_documents.append(" ".join(processed))
+
+    # 聚类并转化数据
+    final_labels, final_clusters = dynamic_clustering(cleaned_documents)
+    data = convert_clusters(final_clusters)
+    return data
+
+
+@app.route('/api/analyze', methods=['POST'])
+@validate_request
+def analyze():
+    try:
+        req_data = request.get_json()
+        logger.debug(f"请求参数: {req_data}")
+
+        # 参数校验阶段
+        try:
+            cookie, target_url = check_data(req_data)
+        except ValueError as e:  # 明确捕获数据校验异常
+            logger.warning(f"参数校验失败: {str(e)}")
+            return jsonify({
+                "code": 400,
+                "message": f"请求参数错误: {str(e)}"
+            }), 400  # Bad Request
+
+        # 爬虫执行阶段
+        success = spider_barrage(cookie, target_url)
+        if not success:
+            return jsonify({
+                "code": 500,
+                "message": "数据抓取服务暂时不可用"
+            }), 500  # Internal Server Error
+
+        # 数据处理阶段
+        try:
+            processed_data = process_data(target_url)
+            print(processed_data)
+            if not processed_data:
+                return jsonify({
+                    "code": 500,
+                    "message": "数据处理异常"
+                }), 500  # Internal Server Error
+        except Exception as e:
+            logger.warning(f"数据处理异常: {str(e)}")
+            return jsonify({
+                "code": 500,
+                "message": "数据处理异常"
+            }), 500  # Internal Server Error
+
+        # 成功响应
+        return jsonify({
+            "code": 200,
+            "data": {
+                "categories": processed_data
             },
-            {
-                "name": "产品设计",
-                "ratio": 0.28,
-                "opinions": ["用户体验优先", "无障碍设计受重视"],
-                "summary": "产品设计趋向人性化创新"
-            },
-            {
-                "name": "商业模式",
-                "ratio": 0.22,
-                "opinions": ["订阅制成为主流", "生态化运营策略"],
-                "summary": "商业创新聚焦可持续性"
-            },
-            {
-                "name": "行业趋势",
-                "ratio": 0.15,
-                "opinions": ["元宇宙技术演进", "Web3.0应用探索"],
-                "summary": "新兴技术推动产业变革"
-            }
-        ]
-    }
-    time.sleep(5)
-    return jsonify({
-        "code": 200,
-        "message": "success",
-        "data": {
-            "categories": sample_data["categories"]
-        }
-    })
+            "message": "success"
+        }), 200
+
+    except Exception as e:
+        logger.error(f"处理失败: {str(e)}", exc_info=True)
+        return jsonify({
+            "code": 500,
+            "message": f"服务器内部错误: {str(e)}"
+        }), 500
 
 
 if __name__ == '__main__':
