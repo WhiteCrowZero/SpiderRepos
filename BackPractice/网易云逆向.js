@@ -703,6 +703,7 @@ setMaxDigits(20),
     highBitMasks = new Array(0, 32768, 49152, 57344, 61440, 63488, 64512, 65024, 65280, 65408, 65472, 65504, 65520, 65528, 65532, 65534, 65535),
     lowBitMasks = new Array(0, 1, 3, 7, 15, 31, 63, 127, 255, 511, 1023, 2047, 4095, 8191, 16383, 32767, 65535);
 
+// 生成一个 16 位随机数，并对每一位进行编码
 function a(a) {
     var d, e, b = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789", c = "";
     for (d = 0; a > d; d += 1)
@@ -712,6 +713,7 @@ function a(a) {
     return c
 }
 
+// 标准的 AES 加密
 function b(a, b) {
     var c = CryptoJS.enc.Utf8.parse(b)
         , d = CryptoJS.enc.Utf8.parse("0102030405060708")
@@ -723,6 +725,7 @@ function b(a, b) {
     return f.toString()
 }
 
+// 网易云自己的 RSA 加密，该函数主要是生成公钥，加密参数
 function c(a, b, c) {
     var d, e;
     return setMaxDigits(131),
@@ -730,6 +733,17 @@ function c(a, b, c) {
         e = encryptedString(d, a)
 }
 
+/*
+先对请求参数做了两次 AES 加密，用到的密钥第一次是固定的参数 g，第二次是随机数 i
+然后把随机数，写死的两个固定参数e、f，放在一起去做 RSA 加密
+因为 e、f 是固定的参数，所以 d = new RSAKeyPair(b, "", c) 这里生成的 公钥 是确定，不变的
+之后就用这个公钥对随机参数 a 进行的 RSA 加密
+
+后端解密过程：
+先用私钥对 encSecKey 解密，得到随机数 i
+然后再把 i 作为 key 去解 encText 的两次对称加密，得到的结果符合请求格式就说明请求正确
+然后后端返回响应数据
+*/
 function d(d, e, f, g) {
     var h = {}
         , i = a(16);
@@ -751,8 +765,11 @@ var Pg2x = function (cyb7U, cya7T) {
 
 function get_data(params_data) {
     params_data = JSON.stringify(params_data)
-    var bbx4B = window.asrsea(params_data,
-        Pg2x(["流泪", "强"], mR5W.emj), Pg2x(mR5W.md, mR5W.emj), Pg2x(["爱心", "女孩", "惊恐", "大笑"], mR5W.emj))
+    var bbx4B = window.asrsea(
+        params_data,
+        Pg2x(["流泪", "强"], mR5W.emj),
+        Pg2x(mR5W.md, mR5W.emj),
+        Pg2x(["爱心", "女孩", "惊恐", "大笑"], mR5W.emj))
     return {
         params: bbx4B.encText,
         encSecKey: bbx4B.encSecKey

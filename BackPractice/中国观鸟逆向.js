@@ -54,15 +54,22 @@ function dataTojson(data) {
     return res
 }
 
+/*
+后端解密过程：
+拿到前端给的 timestamp、requestId、MD5哈希后的sign和RSA加密后的data，、
+先用私钥把数据解密，然后对解密后的数据和timestamp、requestId拼接成一个新的字符串
+对这个新的字符串进行 md5 运算后再与 sign 作比较
+sign 一致就说明请求没有问题
+*/
 function get_headers_params(param_data) {
     var timestamp = Date.parse(new Date);
-    // var timestamp = 1740641161000
-    var requestId = getUuid();
-    // var requestId = "d0b2304ed1748d43c5d8dcfd6003a85e"
+    var requestId = getUuid();  // 一个 32 位随机数
     var origin_data = JSON.stringify(sort_ASCII(dataTojson(param_data || "{}")));
 
     // 下面的两个加密算法都是标准的加密
+    // 标准 RSA
     var data = encrypt.encrypt(origin_data);
+    // 标准 MD5
     var sign = CryptoJS.MD5(origin_data + requestId + timestamp).toString();
 
     // 返回需要的数据合集
@@ -77,7 +84,8 @@ function get_headers_params(param_data) {
 // var param_data = 'page=3&limit=15&start_Time=2008-02-27&start_to_Time=2025-02-27&province=%E5%8C%97%E4%BA%AC'
 // console.log(get_headers_params(param_data));
 
-
+// 返回的数据用的是 AES 对称加密，key 和 iv 都在前端写死了，要不然key和iv就需要后端单独传过来
+// 后端把需要传递的参数用 AES 加密好后传递过来，前端再使用相应的 key 和 iv 解密即可
 function parseData(encryptedText) {
     let reskey = 'C8EB5514AF5ADDB94B2207B08C66601C',
         resiv = '55DD79C6F04E1A67';
