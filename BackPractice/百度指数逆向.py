@@ -7,21 +7,81 @@ Date Created: 2025/2/27
 Description :
 """
 
+import json
+import execjs
 import requests
 from fake_useragent import UserAgent
 
-headers = {
-    "Cipher-Text": "1740629196688_1740633532592_t97f3aekswRPuhD0/l3IZOUEhqmCok4/RNHiGuhNc/Mfy4p73CeDD7iQ/n8iDYHVW3Xgndc1R+xvi6O7+2eVLzh4FKcg05rR+dgsgNQ7CH9HwZA7hz3sQZKnUOXi/13vD1wCiwlCcQF8+g+Gak3dsssd+bqFn+TsFRECycEdBcPW2aBsm4mTPJZLHxmWbRp83k5k3c9kWyZeLA5vtJxg8xF57qFE1NraBDzkG+WD1cfdn6SMPHmaxUAiQlicEULIwaMdsCArI8i6OCApyGBWicmnUdfPnMpPG/0JR0HC0YbZCrhQUU+kuQeThQcx/Qe6HWx8t7hgk135EyFLZTobD0+XJGIqx06Cl/XLPs+N/xXPN8Hig4Itjvb3hhNhfn/y",
-    "User-Agent": UserAgent().random,
-    "Cookie":'BAIDUID=5822A101B93150386925BFEE8CE33409:FG=1; BIDUPSID=5822A101B93150386925BFEE8CE33409; PSTM=1729861687; BAIDUID_BFESS=5822A101B93150386925BFEE8CE33409:FG=1; BAIDU_WISE_UID=wapp_1730766604657_370; __bid_n=19315b2de1305764232d57; jsdk-uuid=264384bb-4b1b-413e-8f55-076127db1df6; ZFY=h4RBkQy08vap5XdQtPfnbNgxS:AP0ao9871:ByWnk0X94:C; H_PS_PSSID=60276_61027_61618_61985; H_WISE_SIDS=62034_62113_62130_62184_62187_62182; H_WISE_SIDS_BFESS=62034_62113_62130_62184_62187_62182; BDUSS=JmYmhUZGpub3owUUNzanltcnV-eVN2NFVNMW9BcHRzfng0MDNRMDhXdHB0ZVpuRVFBQUFBJCQAAAAAAQAAAAEAAAC9KOqPemVyb3doaXRlMDcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkov2dpKL9nOX; bdindexid=0f8rfjuqu58qvj5h2dael73jm4; SIGNIN_UC=70a2711cf1d3d9b1a82d2f87d633bd8a04906446644vC0xxDII7z1Y15InaHlyId2tDUlXViohywV2pus2CNs4FHI33y2X0Rx2TY7TRz2Lw1uQdpoqCvSDFijPofqwaI4l%2Brk3v1p%2F08FGkKsd%2FfpH6XEERj%2FY1Fbr4FqRQd%2F8Xjv3viBZQHNTDDVn1oq1AO%2BEXDiYwkTB3dDUXVhxRcZ7QQ9DuoVIVv2QaHcCcqIcwmGQ%2BWQ5ogJYzcf%2FFHUxB%2Bs3N62VVd9hEVOv71%2FhfLd3TsVFBePrJC95KmUqFRwa8d6pnAL1jwh9R6q4nr4DKQ%3D%3D35712265464630378977377792345433; __cas__rn__=490644664; __cas__st__212=c37e7ae89c96bfc5e508e43e58f64759217da1a1d225067c34440b5add1dfbe95f80abe2688d37ca95c81408; __cas__id__212=59926516; CPTK_212=1112387678; CPID_212=59926516; ab_sr=1.0.1_ZTkzZjIwYWQ0ZWRkNWZjNzY2MDMyMGM3ZDc1YjBiMDU1NzZhMzVjZTYyNTgzNzMxOTFiODZjNmI3NDM4OGFjNzk3NWMyMmZjNTUwNTAyZjUzMGNjNzQ1MWFjYzNjMGZlM2Q4NGU1NjY0YzU2MDAzMTRlM2Q4OWYzMTY3MGM2MDY3YzY1MDRmNWNjMDU4ZDIwZGQyYmE5MTUxYWM0MWNmYTYyNDY2OTgyOTRjZmUxNDE0Y2U2OWU2ZGMxMzIzOGVkYThiYTcxMjgxNGYwZWFlNWY2YjI2YmI3MTMxOWQ3NmE=; BDUSS_BFESS=JmYmhUZGpub3owUUNzanltcnV-eVN2NFVNMW9BcHRzfng0MDNRMDhXdHB0ZVpuRVFBQUFBJCQAAAAAAQAAAAEAAAC9KOqPemVyb3doaXRlMDcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkov2dpKL9nOX; RT="z=1&dm=baidu.com&si=a52ceea8-aace-41bc-9c7b-ca0fd79e2414&ss=m7mvh9ag&sl=i&tt=8axp&bcn=https%3A%2F%2Ffclog.baidu.com%2Flog%2Fweirwood%3Ftype%3Dperf&ld=ruyj"',
-}
-url = "https://index.baidu.com/api/SearchApi/index"
-params = {
-    "area": "0",
-    "word": '[[{"name":"python","wordType":1}]]',
-    "days": "30"
-}
-response = requests.get(url, headers=headers, params=params)
 
-print(response.text)
-print(response)
+class BaiduIndexSpider:
+    def __init__(self, cookie):
+        self.cookie = cookie
+        self.headers = {
+            'User-Agent': UserAgent().random,
+            'Cookie': self.cookie
+        }
+        self.js_context = execjs.compile(open('百度指数逆向.js', 'r', encoding='utf-8').read())
+
+    def get_encrypted_data(self, keyword, start_date, end_date):
+        cipher_text = self.js_context.call('get_cipher_text', self.headers['User-Agent'], keyword)
+        params = {
+            'area': '0',
+            "word": '[[{"name":"' + keyword + '","wordType":1}]]',
+            'startDate': start_date,
+            'endDate': end_date,
+        }
+
+        headers = self.headers.copy()
+        headers['Cipher_Text'] = cipher_text
+        response = requests.get('https://index.baidu.com/api/SearchApi/index', headers=headers, params=params)
+
+        data = json.loads(response.text)
+        if data['status'] == 0:
+            # 下面解密的 key
+            uniqid = data['data']['uniqid']
+
+            # 概括数据
+            general_data = data['data']['generalRatio'][0]
+            del general_data['word']
+
+            # 加密数据（详细的）
+            encrypted_data = data['data']['userIndexes'][0]
+
+            return uniqid, general_data, encrypted_data
+        else:
+            print('请求失败:', data['status'], data['message'])
+            return None, None, None
+
+    def get_decrypted_data(self, uniqid, encrypted_data):
+        if uniqid and encrypted_data:
+            url = "https://index.baidu.com/Interface/ptbk"
+            params = {
+                "uniqid": uniqid
+            }
+            response = requests.get(url, headers=self.headers, params=params)
+            data = json.loads(response.text)
+
+            if data['status'] == 0:
+                key = data['data']
+                # 解密的详细数据，包含 all, pc, wise 三部分
+                decrypted_data = self.js_context.call('get_decrypted_data', key, encrypted_data)
+                return decrypted_data
+            else:
+                print('请求失败:', data['status'], data['message'])
+                return None
+        else:
+            print('uniqid 或 encrypted_data 为空')
+            return None
+
+    def get_index(self, keyword, start_date, end_date):
+        uniqid, general_data, encrypted_data = self.get_encrypted_data(keyword, start_date, end_date)
+        detail_data = self.get_decrypted_data(uniqid, encrypted_data)
+        return general_data, detail_data
+
+
+if __name__ == '__main__':
+    cookie = 'BAIDUID=5822A101B93150386925BFEE8CE33409:FG=1; BIDUPSID=5822A101B93150386925BFEE8CE33409; PSTM=1729861687; BAIDUID_BFESS=5822A101B93150386925BFEE8CE33409:FG=1; BAIDU_WISE_UID=wapp_1730766604657_370; __bid_n=19315b2de1305764232d57; jsdk-uuid=264384bb-4b1b-413e-8f55-076127db1df6; H_PS_PSSID=60276_61027_61618_61985; H_WISE_SIDS=62034_62113_62130_62184_62187_62182; H_WISE_SIDS_BFESS=62034_62113_62130_62184_62187_62182; BDUSS=JmYmhUZGpub3owUUNzanltcnV-eVN2NFVNMW9BcHRzfng0MDNRMDhXdHB0ZVpuRVFBQUFBJCQAAAAAAQAAAAEAAAC9KOqPemVyb3doaXRlMDcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkov2dpKL9nOX; Hm_lvt_d101ea4d2a5c67dab98251f0b5de24dc=1741239821; ZFY=5I45wBlOjtzLXmTixfMa6BZbBv6nA:BA2I1M4PfGZ0OY:C; bdindexid=odmp2gu05ln0k3incusqbp2m82; SIGNIN_UC=70a2711cf1d3d9b1a82d2f87d633bd8a049205509662YCcFZqcDn%2F6CuqWlw%2FLVUBkJN1jOQJwRaJMixtqNcqC1VYVMvXQo%2BWfzoktVj%2FTB%2FFRX7ZwdnkLpcSZtzdK%2BVyGOTJNQvtBV23SAntlZV%2BqaFrGFYwy0aYeF0kaKPb22E3dFkTRKhGGX0EXjo58O9FC5oTO4fraG1p3igaQEO6WiHBEVf5Fu8Y3TEDt6EK7gWSaLFOBuBdKW05Biq2xO8En4VdLvYoVjv0Ro%2FERAH49YpenbQ%2FCthz1o2Esg8rrXDvcOiEt53ltNkj75%2FBTZA%3D%3D43195679813339963305877530197853; __cas__rn__=492055096; __cas__st__212=9b4d8a679f7bc13b6e9961ae2c463d299c7b1f4b883cf2a7b71079bab1fd2e851a3d290acdfc5a88dd2e7036; __cas__id__212=59926516; CPTK_212=1646165152; CPID_212=59926516; BDUSS_BFESS=JmYmhUZGpub3owUUNzanltcnV-eVN2NFVNMW9BcHRzfng0MDNRMDhXdHB0ZVpuRVFBQUFBJCQAAAAAAQAAAAEAAAC9KOqPemVyb3doaXRlMDcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkov2dpKL9nOX; ab_sr=1.0.1_MTk5NzgzNGUxY2M3YjVjMGMyNzkwMTAwNmFmNDJiNzNkZjNjMGE2YTBjNTEwOGUxMWYwZDllMmI2Yjc1NTNlY2MzOWU3NDlhMThhYzk4MDhjYjkwOTFlZTgwOTMxZjhhYzNkZjNjZTQwM2Y5YzlmYWEyN2MxNTU5OGQ5NWUwYjAxZWE2NzA3NmJkMDQ1M2U5ODExOWFjZGZkZTVjMzdiNjcwODRhNjBjOTEzN2FlNmMwM2RjZGIzZDhmYjgyYTdlMjg0ODBmY2MxZGRhMjc3MzI3NWY0YTE4MDgyMWYzNGU=; RT="z=1&dm=baidu.com&si=a52ceea8-aace-41bc-9c7b-ca0fd79e2414&ss=m8a77olk&sl=1f&tt=3azvn&bcn=https%3A%2F%2Ffclog.baidu.com%2Flog%2Fweirwood%3Ftype%3Dperf&ld=84x93"'
+    spider = BaiduIndexSpider(cookie)
+    general_data, detail_data = spider.get_index('python', '2024-01-01', '2024-12-31')
+    print(general_data)
+    print(detail_data)
