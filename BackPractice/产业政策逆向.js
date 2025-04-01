@@ -1,6 +1,7 @@
 var loader;
 commonjsGlobal = global.window;
 
+// 自执行的加载器
 !function (g) {
     var r2, e2, i2;
     r2 = {
@@ -3087,6 +3088,8 @@ commonjsGlobal = global.window;
 
 // console.log(loader.Writer.create());
 
+
+// 核心的加密逻辑
 function get_encode_params(m){
    let w = undefined;
   if(!w)

@@ -8,7 +8,11 @@ Description : Add your script's purpose here.
 """
 
 import requests
+import execjs
 
+with open('产业政策逆向.js', 'r', encoding='utf-8') as f:
+    js_code = f.read()
+js_context = execjs.compile(js_code)
 
 headers = {
     "Accept": "application/json, text/plain, */*",
@@ -23,28 +27,23 @@ headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0"
 }
 url = "http://zhengce.2b.cn/info_api/policyType/showPolicyType"
-
-import execjs
-
-with open('产业政策逆向.js', 'r', encoding='utf-8') as f:
-    js_code = f.read()
-js_context = execjs.compile(js_code)
 params = {
-  "policyType": "4",
-  "province": "",
-  "city": "",
-  "downtown": "",
-  "garden": "",
-  "centralId": "",
-  "sort": 0,
-  "homePageFlag": 1,
-  "pageNum": 1,
-  "pageSize": 7,
+    "policyType": "4",
+    "province": "",
+    "city": "",
+    "downtown": "",
+    "garden": "",
+    "centralId": "",
+    "sort": 0,
+    "homePageFlag": 1,
+    "pageNum": 1,
+    "pageSize": 7,
 }
+
 data = js_context.call('get_encode_params', params)
 print(data)
 
+# 传递的数据是二进制加密后的数据
 response = requests.post(url, headers=headers, data=bytes(data['data']))
 print(response.text)
 print(response)
-
