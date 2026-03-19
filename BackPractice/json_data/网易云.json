@@ -1,0 +1,245 @@
+{
+  "result": {
+    "albums": [
+      {
+        "id": 83644044,
+        "name": "你",
+        "artist": {
+          "id": 29051613,
+          "name": "郑润泽",
+          "picUrl": "https://p1.music.126.net/BtXjoRNLCZjoSV-3Ag3M0Q==/109951164458656122.jpg",
+          "alias": [],
+          "albumSize": 50,
+          "picId": 109951164458656122,
+          "fansGroup": null,
+          "img1v1Url": "https://p1.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+          "img1v1": 0,
+          "trans": null
+        },
+        "publishTime": 1574760147721,
+        "size": 1,
+        "copyrightId": 0,
+        "status": 0,
+        "picId": 109951164512103081,
+        "mark": 0
+      },
+      {
+        "id": 86868033,
+        "name": "你想要的",
+        "artist": {
+          "id": 31376161,
+          "name": "颜人中",
+          "picUrl": "https://p1.music.126.net/M9GvSuKJQyfPKprZaLKt7A==/109951165122696427.jpg",
+          "alias": [
+            "Ele Yan"
+          ],
+          "albumSize": 44,
+          "picId": 109951165122696427,
+          "fansGroup": null,
+          "img1v1Url": "https://p1.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+          "img1v1": 0,
+          "alia": [
+            "Ele Yan"
+          ],
+          "trans": null
+        },
+        "publishTime": 1585324800000,
+        "size": 2,
+        "copyrightId": 528012,
+        "status": 1,
+        "picId": 109951164844070975,
+        "mark": 0
+      }
+    ],
+    "artists": [
+      {
+        "id": 48437589,
+        "name": "你的名字",
+        "picUrl": "https://p2.music.126.net/_EbGD_HOUQjKYiBDVfiOjA==/109951166082307948.jpg",
+        "alias": [],
+        "albumSize": 2,
+        "picId": 109951166082307948,
+        "fansGroup": null,
+        "img1v1Url": "https://p2.music.126.net/axkvma98g7qz86rwYjGgag==/109951166082307459.jpg",
+        "accountId": 377579516,
+        "img1v1": 109951166082307459,
+        "trans": null
+      }
+    ],
+    "songs": [
+      {
+        "id": 529668356,
+        "name": "你要的全拿走",
+        "artists": [
+          {
+            "id": 3066,
+            "name": "胡彦斌",
+            "picUrl": null,
+            "alias": [],
+            "albumSize": 0,
+            "picId": 0,
+            "fansGroup": null,
+            "img1v1Url": "https://p2.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+            "img1v1": 0,
+            "trans": null
+          }
+        ],
+        "album": {
+          "id": 37391092,
+          "name": "覅忒好",
+          "artist": {
+            "id": 0,
+            "name": "",
+            "picUrl": null,
+            "alias": [],
+            "albumSize": 0,
+            "picId": 0,
+            "fansGroup": null,
+            "img1v1Url": "https://p2.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+            "img1v1": 0,
+            "trans": null
+          },
+          "publishTime": 1516636800000,
+          "size": 9,
+          "copyrightId": 22036,
+          "status": 1,
+          "picId": 109951168111322942,
+          "mark": 0
+        },
+        "duration": 299346,
+        "copyrightId": 22036,
+        "status": 0,
+        "alias": [
+          "Take Everything You Want"
+        ],
+        "rtype": 0,
+        "ftype": 0,
+        "transNames": [
+          "Take Everything You Want"
+        ],
+        "mvid": 5779938,
+        "fee": 1,
+        "rUrl": null,
+        "alias": [
+          "Take Everything You Want"
+        ],
+        "mark": 17179942912
+      },
+      {
+        "id": 1406083061,
+        "name": "你",
+        "artists": [
+          {
+            "id": 29051613,
+            "name": "郑润泽",
+            "picUrl": null,
+            "alias": [],
+            "albumSize": 0,
+            "picId": 0,
+            "fansGroup": null,
+            "img1v1Url": "https://p2.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+            "img1v1": 0,
+            "trans": null
+          }
+        ],
+        "album": {
+          "id": 83644044,
+          "name": "你",
+          "artist": {
+            "id": 0,
+            "name": "",
+            "picUrl": null,
+            "alias": [],
+            "albumSize": 0,
+            "picId": 0,
+            "fansGroup": null,
+            "img1v1Url": "https://p2.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+            "img1v1": 0,
+            "trans": null
+          },
+          "publishTime": 1574760147721,
+          "size": 1,
+          "copyrightId": 0,
+          "status": 0,
+          "picId": 109951164512103081,
+          "mark": 0
+        },
+        "duration": 254781,
+        "copyrightId": 0,
+        "status": 0,
+        "alias": [],
+        "rtype": 0,
+        "ftype": 0,
+        "transNames": [
+          "想要你的爱"
+        ],
+        "mvid": 0,
+        "fee": 8,
+        "rUrl": null,
+        "mark": 17179877440
+      },
+      {
+        "id": 33497044,
+        "name": "你不知道的事",
+        "artists": [
+          {
+            "id": 5346,
+            "name": "王力宏",
+            "picUrl": null,
+            "alias": [],
+            "albumSize": 0,
+            "picId": 0,
+            "fansGroup": null,
+            "img1v1Url": "https://p2.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+            "img1v1": 0,
+            "trans": null
+          }
+        ],
+        "album": {
+          "id": 3213252,
+          "name": "力宏二十 二十周年唯一精选",
+          "artist": {
+            "id": 0,
+            "name": "",
+            "picUrl": null,
+            "alias": [],
+            "albumSize": 0,
+            "picId": 0,
+            "fansGroup": null,
+            "img1v1Url": "https://p2.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg",
+            "img1v1": 0,
+            "trans": null
+          },
+          "publishTime": 1437667200000,
+          "size": 28,
+          "copyrightId": 7001,
+          "status": 1,
+          "picId": 109951168750866810,
+          "mark": 0
+        },
+        "duration": 279014,
+        "copyrightId": 7001,
+        "status": 0,
+        "alias": [
+          "电影《恋爱通告》主题曲"
+        ],
+        "rtype": 0,
+        "ftype": 0,
+        "mvid": 0,
+        "fee": 1,
+        "rUrl": null,
+        "alias": [
+          "电影《恋爱通告》主题曲"
+        ],
+        "mark": 17179877376
+      }
+    ],
+    "order": [
+      "songs",
+      "artists",
+      "albums",
+      "playlists"
+    ]
+  },
+  "code": 200
+}
