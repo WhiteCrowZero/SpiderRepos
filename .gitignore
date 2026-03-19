@@ -25,3 +25,7 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local runtime data
+gerapy部署爬虫/gerapy/dbs/
+gerapy部署爬虫/gerapy/logs/
