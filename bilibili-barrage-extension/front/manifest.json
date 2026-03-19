@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "智能页面分析扩展",
+  "version": "1.0",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "webRequest",
+    "cookies",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*",
+    "http://192.168.43.246:5000/*",
+    "http://localhost:5000/*",
+    "*://*.bilibili.com/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "icons/icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content-scripts/content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ]
+}
