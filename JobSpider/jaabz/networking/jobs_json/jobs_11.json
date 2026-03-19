@@ -1,0 +1,792 @@
+[
+    {
+        "job_id": 251,
+        "overview": {
+            "title": "Senior Front-End Developer",
+            "area": "in MEXICO",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation & Remote",
+            "release_time": "2024-04-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/64-senior-front-end-developer"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "linux",
+                "data structures"
+            ],
+            "industries": [
+                "computer and network security",
+                "software development",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Digital",
+            "compare_url": "https://jaabz.com/companies/47-ge-digital"
+        },
+        "details": "Job Description Summary Responsible for programing a component, feature and or feature set. Works independently and contributes to the immediate team and to other teams across business. You will also contribute to design discussions. Job Description Roles And ResponsibilitiesIn This Role, You Will Be responsible for defining, developing, and evolving software in a fast paced and agile development environment using the latest software development technologies and infrastructure Provide technical leadership to an agile team of 5-7 Work with Product Line Leaders (PLLs) to understand product requirements & vision Translate requirements / vision into prioritized list of user stories and deliver to required timelines and quality standards Work with product line leaders and architects to develop multi generation software technology plans Drive increased efficiency across the teams, eliminating duplication, leveraging product and technology reuse Support process improvements which guide the development, sustaining & support activities Work cross functionally with other business departments to align activities and deliverables Drive world-class quality in the development and support of products Ensure team receives consistent messages and has clear understanding of business direction, strategy and results Engage subject matter experts in successful transfer of complex domain knowledge Apply principles of SDLC and methodologies like Lean/Agile/XP, CI, Software and Product Security, Scalability, Documentation Practices, refactoring and Testing Techniques Write code that meets standards and delivers desired functionality using the technology selected for the project Understand performance parameters and assess application performance Work on core data structures and algorithms and implement them using technology chosen Proactively share information across the team, to the right audience with the appropriate level of detail and timelinessRequired QualificationBachelor's Degree in Computer Science or “STEM” Majors (Science, Technology, Engineering and Math) with advanced experience.Able to legally work in Mexico. This position can work remotely within Mexico.Effective written and oral communication skills in English and Spanish.Desired Qualification Master's Degree/ PHD in Computer Science Experience with Windows and Unix / Linux based programming Experience working on software projects in the Energy domain (Energy Management, Oil & Gas, Power & Water) Certified Scrum Master and/or Product OwnerBusiness Acumen Demonstrates the initiative to explore alternate technology and approaches to solving problems Skilled in breaking down problems, documenting problem statements and estimating efforts Demonstrates awareness about competitors and industry trends Has the ability to analyze impact of technology choicesLeadership Ability to takes ownership of small and medium sized tasks and deliver while mentoring and helping team members Ensures understanding of issues and presents clear rationale. Able to speak to mutual needs and win-win solutions. Uses two-way communication to influence outcomes and ongoing results Identifies misalignments with goals, objectives, and work direction against the organizational strategy. Makes suggestions to course correct Continuously measures deliverables of self and team against scheduled commitments. Effectively balances different, competing objectivesPersonal Attributes Strong interpersonal skills Effective team building and problem solving abilities Persists to completion, especially in the face of overwhelming odds and setbacks. Pushes self for results; pushes others for results through team spirit Additional Information Relocation Assistance Provided: No This is a remote position"
+    },
+    {
+        "job_id": 252,
+        "overview": {
+            "title": "Linux System Administrator",
+            "area": "in EUROPEAN UNION",
+            "experience": "Not Applicable",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43478-linux-system-administrator"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "postgresql",
+                ".net",
+                "high availability",
+                "saas",
+                "ha",
+                "git",
+                "kubernetes",
+                "aws",
+                "docker",
+                "terraform",
+                "ansible",
+                "grafana",
+                "prometheus",
+                "linux",
+                "cloud",
+                "continuous integration",
+                "infrastructure as code"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "Kaleidos",
+            "compare_url": "https://jaabz.com/companies/6244-kaleidos"
+        },
+        "details": "About Kaleidos & PenpotWe defend and believe in open-source and proof of this is that our main project, Penpot, reflects that. We’re convinced that technology isn’t neutral. That’s why we like to shake things up and go against the status quo.Penpot is the free open-source design tool that allows true collaboration between designers and developers.Kaleidos is the company, boosting Penpot. If you’re interested in getting a deeper sense of our culture and values, have a look at our website to gain insight into who we are and what we believe in.🪐 What do we need?Education can be acquired in many ways, not just through a degree. That’s why we don’t require specific formal education, but we do expect you to have experience in the following areas:3+ years of experience in Linux administration & advanced networking.3+ years of experience with Amazon Web Services (AWS): proven track record in deploying and managing highly available (HA) architectures, multi-region deployments, load balancers, caching solutions, and AWS networking (VPCs, security groups, etc.).Proficiency with Kubernetes & Docker.Background in automating processes: familiarity with tools like Git, GitHub Actions, and CI/CD pipelines to automate deployments and streamline development workflows.Experience with scripting in Python: solid ability to develop and maintain scripts for automation, improving operational efficiency.Solid foundation in managing PostgreSQL databases.Previous experience working with security compliance or performance optimization.Language skills: proficient in spoken and written English B2 level and proficient in spoken and written Spanish (B1 level).Location: residing within the same time zone CET +/- 2.💯 Earn extra pointsSkilled in Infrastructure as Code (IaC), for example, Terraform (or OpenTofu) & Ansible: capable of designing, implementing, and managing infrastructure as code, adhering to best practices to ensure scalability and consistency.Knowledge in setting up and managing observability solutions using Prometheus and Grafana for real-time monitoring and alerting.Familiarity with SaaS and on-premise products: practical knowledge of managing and deploying applications in both cloud-based and on-premise environments.Experience in improving development environments.Ability to write clear, concise, and useful technical documentation.Demonstrated ability to work collaboratively within a team and provide mentorship to less experienced team members, fostering a culture of growth and learning.Contributions to open-source projects or active involvement in tech communities.💫 What will your work be like?Be part of the Infrastructure Team: helping to maintain and improve our infrastructure.Administer and maintain Linux-based environments, ensuring high availability and performance.Enhance existing deployment pipelines: continuously refine and optimize deployment processes for faster and more reliable releases.Manage and improve monitoring systems: ensure that all monitoring and alerting systems are efficient, allowing for quick detection and resolution of issues.Maintain security and performance standards: regularly review and implement measures to ensure that servers and applications are secure and optimized.Create and maintain technical documentation: produce comprehensive technical documents for internal use and clients, ensuring clarity and precision.Contribute to CI/CD pipelines: help streamline continuous integration and delivery processes, optimizing development environments and workflows.🫂 Who will you be working with?At Kaleidos we have several teams: the Community team, the QA team, the Infrastructure team, and the Product team. We’re all rowing in the same direction to drive Penpot forward, but this position will be to join the daily day of the Infra team, with Yami and David. Would you like to take a deeper peek at who works at Kaleidos?🙌 What do we offer?💰 Salary: 45-55k (gross annual salary).📜 Permanent contract. We’re looking for someone to stay with us for the long run!⏰ Flexible hours. Even better! We all work from 10am-2pm CET. You can work the rest of your hours whenever you want. Whether you’re an early bird or a night owl, you’ll be in good company!38,5h/week as part of our plan for creating a better work-life balance.🌍 100% remote position. We maintain an office in Madrid (Spain), however, attendance at this location is discretionary. You are welcome to work remotely from any location with a reliable internet connection, provided that we share a time zone CET +/- 2 or you may choose to come to the office as often as you want.🏝 23 days of paid leave, plus December 24th and 31st, and the possibility to ask for 10 extra non-paid leave days. We’re super flexible with your dates, you just need to make sure it’s fine with your team.📅 Choose the holiday calendar of where you live or from the headquarters (Madrid).📚 Continuous learning with internal and external training, conferences, and events (as a general rule we usually cover 100% of the cost). You’re encouraged to experiment with new best practices!🇺🇸 🇪🇸 Language classes on the house (eng & span): classes paid for by the company as part of your work schedule.🤩 2 PIWEEKs per year! A PIWEEK is a freeform week-long hackathon where you pause your day-to-day work and focus, either alone or in a team, on a cool project! Penpot was one of the projects born in past PIWEEKs!🖥️ Elevate your workspace. We provide a budget every 3 years to renew the equipment and after 3 years you can keep the “old” computer equipment!🔝 An environment where your opinion matters. We have a culture of a consensus-driven decision-making process. You’ll quickly find yourself being involved in all Kaleidos’ things.🔓 An open-source company. Our products are open-source and we support the open source environment as much as we can. We’re fully committed.🤝 Self-organized teams: we believe that providing autonomy and independence is key for personal and collective accountability. Teams at Kaleidos operate internally with very little hierarchy and enjoy the freedom to better organize themselves.❤️ Alan’s health insurance through flexible compensation (coverage only in Spain).🏹 Monthly activities for those who want to, of course, do something fun as a group: ice skating, bowling, archery, kayaking…➡️ What is the process like?1.If your CV meets our requirements, we will invite you to have a 15-mins chat to understand your profile and your desires better.At that point, if we’re aligned, we would love you to write a cover letter about your experience and why you’re interested in joining Kaleidos.2.1.5-hour culture interview, to get a sense of how you see our culture, clear up any questions, get to know you more deeply, and for you to also get to know us.3.1.5 hour technical interview. We’ll take this time together to review your projects. The aim is to explore how you approach things, your reasoning, and how you tackle the challenges.4.1-hour interview with Pablo, our CEO. Consider this step an interview to dive deeper into Kaleidos and ask whatever you’d like!Optional: meet with two people from Kaleidos for a private conversation to ask any questions you may have about the company and the position.Kaleidos is committed to equal opportunities, regardless of race, color, ancestry, religion, sex, origin, sexual orientation, age, citizenship, marital status, family or parental situation, gender identity, disability, or any other protected status. The company values your energy, skills, and desire to be part of the team above all else.___All personal data provided by candidates during the application process will be treated with the utmost confidentiality and will only be used for personnel assessment and selection. We are committed to complying with all current legal provisions related to personal data protection. By submitting their application, the candidate expressly agrees to the processing of their data as set forth above. If candidates wish to rectify or delete their data, they may contact us via email at privacy@kaleidos.net"
+    },
+    {
+        "job_id": 253,
+        "overview": {
+            "title": "System Administrator",
+            "area": "in BELARUS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43470-system-administrator"
+        },
+        "require": {
+            "skills": [
+                "java",
+                "restful apis",
+                "ai",
+                "server",
+                "high availability",
+                "storage",
+                "aws",
+                "docker",
+                "apache",
+                "linux",
+                "sql"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Andersen Lab",
+            "compare_url": "https://jaabz.com/companies/3916-andersen-lab"
+        },
+        "details": "The international IT-company Andersen invites a System Administrator to work on a large-scale project for one of our German customers.   The customer is a leading provider of AI-based solutions for search, navigation, and merchandising in the eCommerce sector. Trusted by over 2,000 online shops in both B2B and B2C markets, the company enhances the shopping experience by delivering personalized and relevant results.  The projects are various, in telecommunications and website optimization, and also include support for the client's infrastructure. Work within the projects will allow users to improve the search on the Internet sites.  Responsibilities: - Providing ongoing support for the company's products, ensuring high availability and performance. - Classifying and prioritizing issues reported by users or monitoring systems. - Routing issues to the appropriate second-level support teams, including backend and infrastructure teams. - Addressing and resolving customer user interface issues promptly and efficiently. - Performing weekly data imports from customer databases, ensuring accuracy and completeness. - Managing and executing operating system patching, ensuring systems are up-to-date and secure (typically handled through a single ticket). - Adhering to strong SLAs for data import processes, ensuring timely and reliable data handling.  Must-haves: - Experience as a System Administrator for 2+ years. - Experience with Docker. - Understanding of Swarm. - Proficient in managing and maintaining Linux-based systems. - Basic knowledge of SQL and ability to compose basic queries. - Understanding of basic JSON structures. - Basic scripting skills for automation and task management. - Basic understanding of RESTful APIs. - Familiarity with Swagger for API documentation. - Knowledge of SDKs. - Experience with Veeam for backup and recovery solutions. - Skills in managing and troubleshooting network issues. - Experience in managing storage solutions. - Ability to analyze and interpret system logs. - Knowledge of load balancing techniques and system optimization. - Experience with Apache Tomcat server. - Experience in debugging, hosting, and deploying within a CI/CD pipeline. - Willingness to occasionally work overnight. - Level of English – from Intermediate and above.  Nice-to-haves: - Experience with Java.  Reasons why this job would be interesting to you: - Experience in teamwork with leaders in FinTech, Healthcare, Retail, Telecom, and others. Andersen cooperates with such businesses as Samsung, Siemens, Johnson & Johnson, BNP Paribas, Ryanair, Mercedes, TUI, Verivox, Allianz, T-Systems, etc.; - The opportunity to change the project and/or develop expertise in an interesting business domain; - Job conditions – you can work both fully remotely and from the office or can choose a hybrid variant; - Guarantee of professional, financial, and career growth! The company has introduced systems of mentoring and adaptation for each new employee; - The opportunity to earn additional up to 1,700 EUR per month by participating in the company's activities; - Access to the corporate training portal, where the entire knowledge base of the company is collected and which is constantly updated; - Bright corporate life (parties / pizza days / PlayStation / fruits / coffee / snacks / movies); - Certification compensation (AWS, PMP, etc); - Referral program; - English courses; - Private health insurance and compensation for sports activities. Join us!"
+    },
+    {
+        "job_id": 254,
+        "overview": {
+            "title": "SOC Analyst - Tier 1",
+            "area": "in CANADA",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43414-soc-analyst-tier-1"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "oscp",
+                "cissp",
+                "ips",
+                "firewalls",
+                "incident response",
+                "ids",
+                "system administration",
+                "digital forensics",
+                "active directory",
+                "siem",
+                "dns",
+                "vpns",
+                "aws",
+                "linux",
+                "cloud",
+                "powershell",
+                "cybersecurity",
+                "cyber security"
+            ],
+            "industries": []
+        },
+        "compare": {
+            "compare_name": "lyrical security",
+            "compare_url": "https://jaabz.com/companies/6977-lyrical-security"
+        },
+        "details": "Position Overview:We are seeking a dedicated Tier 1 Security Analyst to join our Risk Operations Center (ROC) team. The ideal candidate brings a solid foundation in cybersecurity, experience in incident response, and a passion for staying ahead of evolving threats. This role requires rotating shifts, covering days, evenings, weekends, and may involve on-call support. As a first responder to security events, you’ll perform triage and analysis on potential threats and attacks. With experience in IT, SOCs, or equivalent education, you’re ready to take the next step in your cybersecurity career, solving technical issues for our clients. Self-motivated and a natural problem-solver, you’re interested in cyber threat research, security architecture, and/or incident response. Our hope at Lyrical is that as you grow in your career, you grow with us. We offer training and development opportunities for our SOC Analysts in the area of your choosing. Whether your long-term goals are to work as part of a red team, in digital forensics, or to lead up information security as a CISO, we want to get you there.  This role reports directly to our Risk Operations Centre (ROC) Manager. Key Responsibilities:Perform Security Event/Threat Monitoring as part of a 24x7x365 Risk Operations Centre Support 24/7 operations by working flexible rotating shifts, including weekends, evenings, and occasional on-call duties.Day to day triaging of alerts, analysis, and escalating when required Consolidation of data to provide necessary context for escalation to tier II where necessary Aid in incident response for the Risk Operations Center, helping out with technical investigations of security incidents and providing customers security expertise Participate in cyber threat research and analysis to improve SIEM and EDR platform visibility and development.Engage in proactive Threat Hunting during periods without known indicators of compromise.Contribute to the evaluation of new or updated security solutions in collaboration with engineering.Qualifications: 1-3 years of technical operations experience in Information Security, System Administration, or Network Engineering Hands-on experience with diverse security technologies, including OS administration (Windows, Linux), Windows Active Directory and Group Policies, basic programming (e.g., Python, PowerShell), and SIEM platforms.Familiar with network fundamentals (OSI stack, TCP/IP, DNS, HTTP, SMTP), cloud platforms (AWS, Google Cloud, Azure), and log analysis across Windows, Linux, cloud, and endpoint security controls. Understanding of Endpoint Protection, EDR, firewalls, VPNs, IDS/IPS, web application firewalls, and host-based intrusion detection. Preferred knowledge includes adversary/pen testing tools, LOLBIN identification, and the MITRE ATT&CK framework for analyzing threat tactics and techniques.Experience in incident response and a working knowledge of IT Service Management disciplines and their application to security operations. College Diploma or BS in Computer Science, Engineering, related discipline, or equivalent experience Preferred Certifications: Security+, GISF, GSEC, GCIA, CISSP, GSEC, CSA, OSCP or other industry standard certifications in information security Excellent written and verbal communication in English is essential to support client and internal interactions Applicants must reside in and be legally authorized to work in Canada.Applicants should be comfortable with working rotating shifts as required What we Offer:Healthcare Coverage: Medical, dental, and extended health services for you and your family at no cost.Paid Time Off: Benefit from a comprehensive package offering generous vacation days, sick leave, personal days, and designated time off for statutory holidays.Flexible Health Spending: Tailor your healthcare with a flexible Health Spending Account.Fully Remote: Work from the comfort of your home with our fully remote setup.Connectivity Stipend: Receive a stipend for phone and Wi-Fi expenses to stay seamlessly connected. About Lyrical Security::Lyrical Security is a fast-growing Cybersecurity and Risk Management Services company, based in Markham, Ontario with employees located across Canada in a fully remote operating model. Lyrical brings enterprise solutions to companies of all sizes across North America, helping our customers to protect their most critical assets with resilient cyber security and risk management technology and services. We dig deeper to understand our customer’s needs and tailor solutions to detect, respond, and prevent security incidents ahead of the threat while maintaining compliance with best practices. Customers across North America trust our Managed, Advisory, Professional, and Offensive Security Services to protect their businesses all day, every day.  For more information about us, visit Lyrical's website at www.lyricalsecurity.com   We encourage people from underrepresented groups to apply. In keeping with our values, no employee or applicant will face discrimination/harassment based on race, color, ancestry, national origin, religion, age, gender, marital domestic partner status, sexual orientation, gender identity, disability status, or veteran status. Lyrical Security also strives to prevent other, subtler forms of inappropriate behavior from ever gaining a foothold in our organization. Whether blatant or hidden, barriers to success have no place at Lyrical Security."
+    },
+    {
+        "job_id": 255,
+        "overview": {
+            "title": "Incentive Compensation Administrator (Remote, Canada)",
+            "area": "in CANADA",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43259-incentive-compensation-administrator-remote-canada"
+        },
+        "require": {
+            "skills": [
+                "ai",
+                "loki",
+                "system administration",
+                "saas",
+                "grafana",
+                "cloud",
+                "ai tools",
+                "excel",
+                "salesforce",
+                "payroll"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "grafana labs",
+            "compare_url": "https://jaabz.com/companies/4096-grafana-labs"
+        },
+        "details": "As an Incentive Compensation Administrator, you will be responsible for administration of our incentive compensation management (ICM) system, distribution of incentive compensation plans, ICM data hygiene, and reconciling payout calculations to ensure alignment with Finance and RevOps and the rest of the Incentive Compensation team. You have a passion for data hygiene, process automation and system administration with experience in incentive compensation analysis at a high-growth SaaS company. Strong communication skills and the ability to manage multiple high-priority projects are a must. This position is 100% remote and will report directly to the Manager, Incentive Compensation Operations. This is an excellent opportunity for a candidate who is looking to join a dynamic team at an exciting growth company.Key ResponsibilitiesMaintain data accuracy within CaptivateIQ, our Incentive Compensation Management (ICM) toolAudit sales statements for errors and inaccuracies as well as identifying opportunities for statement design enhancementsPartner with stakeholders to ensure Salesforce data compliance related to sales commissions and pipeline and any mid-period sales team, quota and commission changesCreate and manage bonus payout workbooks during quarterly payout cyclesWork closely with the Incentive Compensation team to manage any comp exceptions and non-standard scenarios that may ariseProvide ad hoc incentive compensation reports to various stakeholders as neededEnsure the Incentive Compensation team’s central repository of files and documents is up-to-date and accurateEnsure the timely delivery of all monthly and quarterly variable compensation payout amounts to payroll for processingMaintain our variable compensation roster to understand changes related to new hires, leavers and movers, and proactively administer compensation plans appropriatelyManage our inventory of compensation plan templates to streamline the distribution and signing process for all participantsPerform routine audits of commission and bonus payouts to ensure accuracyAssist in the reduction of time-to-close for Finance’s monthly close process by streamlining commission accrual delivery in compliance with ASC 606RequirementsBachelor’s degree in Finance, Mathematics, Data Analytics or similar field preferred1-3 years of experience at a high-growth SaaS company with direct work experience related to sales compensation and/or system administration highly preferredExperience with Salesforce and Excel or Google Sheets requiredExperience with an ICM tool highly preferredKnowledge of DocuSign or other similar CLM tool preferredComfortable working in complex spreadsheets and applying pivot tables and formulas to draw conclusions within a workbookStrong understanding of sales compensation fundamentals such as commission rates, quota targets, SPIFFs, accelerators, draw programs, etcExcellent verbal and written communication skills with the ability to partner cross-departmentally at all levels of the organizationExperience with data management and project organizationAbility to work under tight deadlines and prioritize multiple deliverables at one timeA natural curiosity and desire to learnA self-starter attitude with the ability to take on projects autonomouslyA desire to improve and automate existing processesA passion for all things dataIn Canada, the Base compensation range for this role is $115,000 - $138,000. Actual compensation may vary based on level, experience, and skillset as assessed in the interview process. Benefits include equity, bonus (if applicable) and other benefits listed here.Compensation ranges are country specific. If you are applying for this role from a different location than listed above, your recruiter will discuss your specific market’s defined pay range & benefits at the beginning of the process.Grafana Labs may utilize AI tools in its recruitment process to assist in matching information provided in CVs to job postings. The recruitment team will continue to review inbound CVs manually to identify alignment with current openingsAbout Grafana Labs: There are more than 20M users of Grafana, the open source visualization tool, around the globe, monitoring everything from beehives to climate change in the Alps. The instantly recognizable dashboards have been spotted everywhere from a NASA launch and Minecraft HQ to Wimbledon and the Tour de France. Grafana Labs also helps more than 3,000 companies -- including Bloomberg, JPMorgan Chase, and eBay -- manage their observability strategies with the Grafana LGTM Stack, which can be run fully managed with Grafana Cloud or self-managed with the Grafana Enterprise Stack, both featuring scalable metrics (Grafana Mimir), logs (Grafana Loki), and traces (Grafana Tempo).Benefits: For more information about the perks and benefits of working at Grafana, please check out our careers page.Equal Opportunity Employer: At Grafana Labs we’re building a company where a diverse mix of talented people want to come, stay, and do their best work. We know that our company runs on the hard work and the dedication of our passionate and creative employees. If you're excited about this role but your experience doesn’t align perfectly with every qualification in the job description, we encourage you to apply anyways.We will recruit, train, compensate and promote regardless of race, religion, color, national origin, gender, disability, age, veteran status, and all the other fascinating characteristics that make us different and unique. We believe that equality and diversity builds a strong organization and we’re working hard to make sure that’s the foundation of our organization as we grow.For information about how your personal data is used once you’ve applied to a job, check out our privacy policy."
+    },
+    {
+        "job_id": 256,
+        "overview": {
+            "title": "IT Infrastructure Operational Manager",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43316-it-infrastructure-operational-manager"
+        },
+        "require": {
+            "skills": [
+                ".net",
+                "server",
+                "cyber security"
+            ],
+            "industries": [
+                "hospitals and health care"
+            ]
+        },
+        "compare": {
+            "compare_name": "Harrogate and District NHS Foundation Trust",
+            "compare_url": "https://jaabz.com/companies/5785-harrogate-and-district-nhs-foundation-trust"
+        },
+        "details": "An opportunity has arisen for an Operational Manager to join our IT Department at Harrogate & District NHS Foundation Trust. The post holder will lead a team of Server and Networking professionals delivering the operational, support and project based IT Infrastructure services.We are looking to appoint a enthusiastic and forward thinking person to lead the team and help drive the Trust technology forwards in a digital age. We are looking for a person with excellent communication and leadership skills who has the ability to work independently as well as part of a wider team.The successful candidate will have have a technology background, experience of managing a team of server and networking professionals within a large network using highly resilient IT systems and Telephony services.Experience in a NHS or Healthcare environment is not essential but would be desirable.Technical direction and of the core IT technologies underpinning the clinical applications, Security, Servers, Networking & Telecoms.Operational leadership, responsible for the staff management, budgetary, governance, and procedural aspects of the Infrastructure team.Ensuring the Infrastructure team adheres to the Trusts Cyber Security and ITSM standards, policies and procedures.Accountable for the Infrastructure teams Digital project activities throughout the project lifecycle, ensuring alignment to project objectives.Ownership of the Infrastructure support services to ensure systems are secure, reliable, available and perform as agreed.Harrogate and District NHS Foundation Trust (HDFT) cares for the population in Harrogate and the local area, as well as across North Yorkshire, Leeds and parts of the North East.At HDFT we provide outstanding care to both our patients and our staff and we value Kindness, Integrity, Teamwork and Equality. If you’re looking for an interesting and rewarding career in the NHS, where you can make a real difference to patients’ lives, HDFT could be the place for you!We Offer ColleaguesA supportive culture so colleagues can bring their whole selves to work.Staff Recognition - as well as regular appraisals, we recognise achievements with our Making a Difference & Team of the Month Awards, along with annual Colleague Recognition Awards. Employee Support and wellbeing – we offer a wide range of staff benefits including an Employee Assistance Programme, counselling service and a fast-track Physiotherapy service. Please NoteDue to high levels of interest, posts may close early if we reach a sufficient number of applicationsVisa sponsorship is only available for certain roles. Please ensure the role you are interested in meets the criteria for a visa before submitting your application. Please also be aware that the Trust does not offer relocation packages for Agenda for Change roles. All job offers are subject to satisfactory pre-employment checks.For further details / informal visits contact: Name: Martin Gartside Job title: Head of IT & Cyber Securirty Email address: martin.gartside@nhs.net"
+    },
+    {
+        "job_id": 257,
+        "overview": {
+            "title": "Associate Field Network Engineer",
+            "area": "in UTICA-ROME AREA",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43211-associate-field-network-engineer"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "ccna",
+                "vpn",
+                "sla",
+                "lan",
+                "switches",
+                "wireless",
+                "routers",
+                "vlan",
+                "nat",
+                "cloud",
+                "salesforce"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "CDK Global",
+            "compare_url": "https://jaabz.com/companies/414-cdk-global"
+        },
+        "details": "Field Based Position - Bronx, Nassau County to MontaukSummaryProvides high quality installations, and prompt corrective and preventative maintenance on client hardware sold and supported by CDK.ResponsibilitiesPerform Daily functions using WFM device to update service and installation cases. (95-100%)Receive and accept service and install cases * Update ETA information within specified ETA guidelines * Log times using WFM timer functions for Shop, Travel, Onsite, Repair, Audit * Create and Update Parts Requests as required (receipt / return ) * Close and Updates cases including any Asset Changes * Perform Asset Inventory of client sites as required during installsPC (75-85% Competency) *Diagnostics *Component replacement *Operating System or System Image *BIOS & Configuration *Virus Protection - AV Loads *Use of diagnostic tools *PC Upgrades *SIA Loads *Drive LoadsDot Matrix (75-85% Competency) *Change Configs/Default *Replace Print Head *Replace FRU *Replace Cables *Replace OCP and/or switches *Replace or adjust Platen *Replace Motor/belts/sensors *Replace tractorsLasers (75-85% Competency) *Change Configs from Menu/Default *Replace Fuser/toner/PS *Resolve paper jam issues replace/clean rollers *Troubleshoot and replace FRU's *'Higher Repair' to Swap ratioHardware Installation (75-85% Competency) *Presite Procedures *Design Procedures *Hardware Install *Hardware Relocation *Quality Procedures *Client interfacing *Install CertificationSnapon Support (95-100% Competency) *Loading procedures *Licensing *Workstation Setup *SLADriving Customer interaction Revenue (75-85% Competency) *3rd Party PC Maintenance *Maintenance Resign *T & M *PC Sales w MaintenanceField Troubleshooting Skills (75-85% Competency) *First Call Resolution *New Products – Stay current *OTANetwork (75-85% Competency) *Troubleshoot and Repair Wired LAN *Troubleshoot WANs *Troubleshoot and repair wired bridges *Add changes to CDM *General Policy Adherence *IP and Subnets *Configuring Routers NDC Model *Cabling (OSI Layer one) *Terminal Server procedures *CCNA*Configuring Routers Advanced Model *Adhere to NAT policies & procedures, access lists *Dial on Demand -Advanced router issues *Vlan Config *Site to site VPN *Security * VPN Concentrator *SDWAN (Cloud Connect) *IPT Phone Handset *IPT TS *IPT Call Manager *IPT RouterWireless Implementation (75-85% Competency) *Wireless Site Survey (Active/Passive) *Access Point Coverage/Configuration and Wireless Bridge ImplementationUsing CDK Tooling (75-85% Competency) *Proton, *Heisenberg, *Ekahau, *Meraki Dashboard, *Salesforce, *VeloCloud Orchestrator, *Microsoft 365, *Case Management SystemSpooler Setup/Maintenance (75-85% Competency) *Master Spooler procedures, redirect printingActive listening (85-95% Competency) *Demonstrated Active listening SkillsConflict Resolution (85-950% Competency) *Client interaction *Team InteractionSpares Inventory Maintenance- Scan all items during quarterly countSocial Style (95-100%) *Proper Attire - Business Casual *Personal HygieneQualificationsAdaptability, Process/Project Management/Independent Discipline, Communication Skills (Proper Method), Alignment, Collaboration, Results Orientation, Ethics/Integrity, Service Orientation/Client Focus, Innovation Talent Development, Performance ManagementPreferred QualificationsAssociate’s Degree or Equivalent Experience, Industry Standard PC & Network CertificationsHourly Compensation Range: $24.00 - $29.00CDK Global is committed to fair and equitable compensation practices. Compensation packages are based on several factors, including but not limited to skills, experience, certifications, and work location. The total compensation package for this position may also include annual performance bonus, benefits and/or other applicable incentive compensation plans.We offer Medical, dental, and vision benefits in addition to:Paid Time Off (PTO)401K Matching ProgramTuition ReimbursementAt CDK, we believe inclusion and diversity are essential in inspiring meaningful connections to our people, customers and communities. We are open, curious and encourage different views, so that everyone can be their best selves and make an impact.CDK is an Equal Opportunity Employer committed to creating an inclusive workforce where everyone is valued. Qualified applicants will receive consideration for employment without regard to race, color, creed, ancestry, national origin, gender, sexual orientation, gender identity, gender expression, marital status, creed or religion, age, disability (including pregnancy), results of genetic testing, service in the military, veteran status or any other category protected by law.Applicants for employment in the US must be authorized to work in the US. CDK may offer employer visa sponsorship to applicants."
+    },
+    {
+        "job_id": 258,
+        "overview": {
+            "title": "Recruitment Administrator (Fully Remote)",
+            "area": "in SOUTH AFRICA",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43217-recruitment-administrator-fully-remote"
+        },
+        "require": {
+            "skills": [
+                "excel",
+                "ats"
+            ],
+            "industries": [
+                "non-profit organizations and primary and secondary education"
+            ]
+        },
+        "compare": {
+            "compare_name": "webafrica",
+            "compare_url": "https://jaabz.com/companies/3202-webafrica"
+        },
+        "details": "OverviewDo you have a keen eye for talent and potential? Do you have a knack for picking out the diamonds in the rough to find the perfect candidate to fill a vacancy within an organisation?Webafrica is on the hunt for a Recruitment Administrator who is passionate about finding that perfect employee-job fit. An individual with immaculate admin and organisation skills and has a keen eye for the finer details - and can read between the lines.If we have just described you, then don't pass up on this opportunity!Send us your details and let's have a chat.RequirementsMinimum requirements:Diploma/degree in Human Resource administration/management 2 - 3 years HR administration and Recruitment experience Advanced MS Office SkillsAdvanced Excel Ideal Requirements:2-3 Solid Talent management and Recruitment experience Strong experience sourcing good Technical and Sales candidates. ICT/tech industry exposure with sound knowledge of ISP servicesEmployee file management experience Talent management and administration Strong Interviewing Techniques and Etiquette Experience working on ATS (Applicant Tracker) SystemsKey Competencies and skills:Excellent verbal and written communication skills (English) Customer focused and brand awareSelf-motivated and self-disciplined Ability to work independently and within a teamTime Management SkillsStrong organisational skills and the ability to multitaskMaintaining recruitment process administration Attention to detailDeadline drivenForward thinking and methodical What you will be doing: Administrating the recruitment process Screening CV's, preselecting candidates and conducting telephonic screening sessions with candidates Shortlisting candidates for hiring managers. Setting up interviews for hiring managers and interviewing HR representative Interviewing candidates with Hiring Managers Arrange assessments for shortlisted candidates. Setting up criminal checks for shortlisted candidates Conducting reference checks on all candidates Seeing to queries from candidates regarding vacancies. Compiling recruitment files BenefitsOur benefits are second to none - the icing on the Webafrica culture cake: We are a Fully Remote work environment  That's right! No need to go into the office! You can work from just about anywhere.We have partnered with a shared office/workspace called Workshop 17 and we cover the cost of your access to any of their branches around the country - if you'd like a change of scenery from time to time We Kit you out  We will provide you with all the necessary tech equipment needed for a remote office. Laptop, monitor, and headset. And of course, a UPS to ease the effects of load-shedding! We also provide you with Connectivity - FOR FREE! We look after your well-being and encourage a healthy lifestyle  We pay 100% of your medical aid (Discovery& Vitality) - so no deduction unless you want to add a beneficiary or increase your cover to more than what is provided We think of your future too  Retirement Annuity - up to 5% company contribution in your first year; 7.5% thereafterTHE CHERRY ON TOP!!! Webafrica rewards stellar performance!Performance Bonuses of up to 20% of your cash salary are paid out quarterly, so long as company targets are metAnnual individual awards for the Webafricans that outshine the rest! We always try to have some fun! Team buildings are a big deal as well as other cultural activities and company events!"
+    },
+    {
+        "job_id": 259,
+        "overview": {
+            "title": "IT Support Lead",
+            "area": "in BELGIUM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43178-it-support-lead"
+        },
+        "require": {
+            "skills": [
+                "wordpress",
+                "skype",
+                "jira",
+                "slack",
+                "seo",
+                "blockchain"
+            ],
+            "industries": [
+                "marketing services"
+            ]
+        },
+        "compare": {
+            "compare_name": "clickout media",
+            "compare_url": "https://jaabz.com/companies/2203-clickout-media"
+        },
+        "details": "RemotePermanent or Full-time Contractor Competitive salary About UsClickOut Media is not just a company - it's a thriving ecosystem of diverse talent from around the globe. As a proudly remote-first organisation, we've cultivated an environment where creativity flourishes, collaboration is core, and innovation knows no bounds. With over +850 team members and more than 200 assets, our startup culture fuels our growth, making us a leading force in multi-channel marketing. We specialise in delivering best-in-class SEO & Content solutions to esteemed clients worldwide.What Makes Us DifferentAt ClickOut Media, we thrive in the most competitive search verticals, operate across every major language, and conquer platforms you've probably never even heard of. Our dynamic approach, combined with our fast-paced environment, sets us apart in the industry. We're not just here to meet expectations; we're here to exceed them, every single time. Our relentless pursuit of excellence has been the cornerstone of our continuous success.As our IT Support Lead, you'll play a pivotal role in ensuring the smooth operation of our IT systems, with a particular focus on managing and maintaining our Google Workspace accounts for over 500 users. Your role will be crucial in safeguarding our digital environment against security breaches and providing top-notch support to our employees.Key ResponsibilitiesCreate, manage, and maintain Google Workspace / Jira accounts for a user base exceeding 500.Manage our Slack Channels and WorkspaceManage a series of 200+ Wordpress websites user roles and ensuring everything is up-to-date and secureAssist our HR and CTO with everyday IT support tasks and various employee requestsMonitor and address potential security breaches, implementing preventive measures and solutions.Provide IT support to employees, addressing and resolving technical issues efficiently.Guide and assist staff through various communication platforms, including Skype and Slack.Stay informed about the latest trends in technology, with a focus on web3 technology (desirable but not essential).QualificationsProven experience in IT support or a similar role.Strong understanding of Google Workspace / Jira administration.Knowledge of IT security protocols and breach prevention.Familiarity with blockchain technology is a plus.Excellent communication skills in English, both written and verbalAn open-minded, proactive approach to problem-solving.Comfortable interacting with diverse groups of people and conducting virtual meetings.Benefits & RewardsA brilliant opportunity to grow your career & work with a fun, fast-paced & growing company, prepared to let you shineAn entrepreneurial environment where you learn more every day (we more than welcome and support people with their own projects)Build an organization that continues to diversify its portfolioPersonal responsibility with a ton of autonomy33 free paid daysMarket-leading remuneration and bonuses availableAn international team with over 35 nationalitiesFully Remote working (work fully remotely and option for weekly coworker space)Additional benefits for permanent employees are available depending on the locationWhat do we mean by 'Fully Remote'Clickout Media offers you an unparalleled working experience. We are registered in Malta, but you don't have to be. Wherever you are based, and whether you are employed, operate B2B, or are a career freelancer, we will always find a way to work with great people.Engaging with a worldwide workforce, ClickOut Media brings together world-leading experts in the fields of Tech, SEO, Content, and Product. Our remote approach gives absolute flexibility to our people and exemplifies our philosophy of autonomy and trust.Diversity is a given to us, and this unique approach allows us to deliver and have respect for the wide variety of people, experiences, and cultures we bring together.Our Recruitment Process Is As FollowsApplyHave an introduction call with our recruitment teamDo a testHave a technical interviewEqual OpportunitiesClickOut Media is an equal-opportunity employer welcoming applicants from all backgrounds."
+    },
+    {
+        "job_id": 260,
+        "overview": {
+            "title": "Snowflake DBA / Engineer",
+            "area": "in NORWAY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43185-snowflake-dba-engineer"
+        },
+        "require": {
+            "skills": [
+                "storage",
+                "cloud",
+                "sql"
+            ],
+            "industries": [
+                "staffing and recruiting",
+                "information services",
+                "and software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "Thor Companies",
+            "compare_url": "https://jaabz.com/companies/7076-thor-companies"
+        },
+        "details": "Position: Snowflake EngineerLocation: Oslo (hybrid)Salary: 1M NOK + benefitsLooking to work at a leading Nordic financial institution, support millions of customers and drive modernisation with cutting-edge cloud technology?About the RoleAs a Snowflake Database Administrator with strong Data Engineering/Modelling skills, you’ll work within a collaborative, flat-structured department far along in its modernisation journey, leveraging a leading tech stack.Key ResponsibilitiesManage Snowflake compute, storage, and performanceBuild physical tables from logical models, define key administrative tasksImplement data governance, security, and access controlOptimise SQL and performance tuning, with CI/CD and cloud infrastructure experience a plusRequirements3-5 years of Snowflake Admin experience in medium/large environmentsExpertise in Snowflake governance, security, and performanceStrong data modelling knowledge; Snowflake certifications advantageousB.Sc./M.Sc. in Data/Technology preferred but not essentialRelocation Assistance30 days temporary housing, excellent relocation support, travel expenses, moving services, immigration/registration assistancePerksFlexible/hybrid workPerformance bonuses, banking benefits, pension, insuranceGenerous vacation and fitness discountsApply below or reach out at jlw@thor-companies.com."
+    },
+    {
+        "job_id": 261,
+        "overview": {
+            "title": "System Administrator",
+            "area": "in GRAND RAPIDS METROPOLITAN AREA",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43197-system-administrator"
+        },
+        "require": {
+            "skills": [
+                "angular",
+                "php",
+                "mysql",
+                "redis",
+                "rabbitmq",
+                "symfony",
+                "storage",
+                "virtualization",
+                "system administration",
+                "network administration",
+                "docker",
+                "devops",
+                "linux",
+                "nginx",
+                "gitlab",
+                "nagios"
+            ],
+            "industries": [
+                "real estate",
+                "it system data services",
+                "and information services"
+            ]
+        },
+        "compare": {
+            "compare_name": "equity lifestyle properties, inc.",
+            "compare_url": "https://jaabz.com/companies/7077-equity-lifestyle-properties-inc"
+        },
+        "details": "MHVillage and Datacomp Appraisal Services (two closely affiliated companies) are seeking candidates to join their joint technology team and support the technology operations of the combined organizations. This System Administrator position will report directly to the Technology Team Manager and help manage the hardware and tools needed to ensure the website availability, overall performance and business growth.MHVillage operates mhvillage.com, a website with millions visitors per year and is dedicated to aiding in the sale, purchase, and promotion of manufactured housing. Datacomp also participates in the manufactured housing industry as a value and data provider.This SysAdmin position is an excellent opportunity for a system administrator with strong technical skills and enjoys hands-on work. The sysadmin will work closely with the rest of the technology team which consists of Front-end, Back-end, and Full Stack developers and DevOps specialists. This position does not have any direct reports but will be a subject matter expert for issues related to the organization’s technology.Responsibilities for System AdministratorResponsible for the maintenance, configuration, and reliable operation of computer systems, network servers, and virtualizationInstall and upgrade computer components and software, manage virtual servers, and integrate automation processesTroubleshoot hardware and software errors by running diagnostics, documenting problems and resolutions, prioritizing problems, and assessing impact of issuesProvide documentation and technical specifications to IT staff for planning and implementing new or upgrades of IT infrastructureImplement and monitor regular backup operations and implement appropriate processes for data protection, disaster recovery, and failover proceduresLead desktop and helpdesk support efforts, making sure all desktop applications, workstations, and related equipment problems are resolved in a timely manner with limited disruptionsResponsible for capacity, storage planning, and database performanceQualifications for System AdministratorAssociate or Bachelor's degree in Computer Science, Information Technology, System Administration, or a closely related field, or equivalent experience required3-5 years of system administration, network administration, or database experienceSystem administration and IT certifications in Linux, Microsoft, or other network related fields are a plusWorking knowledge of virtualization, containers, Docker or equivalentStrong knowledge of systems and networking software, hardware, and networking protocolsExperience with scripting and automation toolsEnjoys working with open source softwareA proven track record of developing and implementing IT strategy and plansStrong knowledge of implementing and effectively developing helpdesk and IT operations best practices, including expert knowledge of security, storage, data protection, and disaster recovery protocolsMajor Technologies Currently In Use● Angular, PHP (Symfony like API), MySQL, NGINX, Proxmox (Virtualization), Docker● Gitlab, ZFS (Storage Management), Linux (Debian/Ubuntu), pfSense (Networking)● RabbitMQ, Redis, Icinga/NagiosCompensation and BenefitsWe offer an excellent work/life balance and a competitive compensation program including medical benefits with available dental, vision life and disability insurance. A company-matched 401(k) and an employee stock purchase program are available. Paid time off for vacations, personal days, sick time, and mental health breaks. See the company handbook for complete details.This is a full-time position based in Grand Rapids, Michigan. In person, hybrid, and fully remote work is available.As an Equal Opportunity Employer, we welcome and thank all applicants."
+    },
+    {
+        "job_id": 262,
+        "overview": {
+            "title": "Linux Administrator (M/F/X)",
+            "area": "in SPAIN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43071-linux-administrator-mfx"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "server",
+                "vmware",
+                "storage",
+                "ansible",
+                "linux",
+                "cloud",
+                "puppet"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "experis españa",
+            "compare_url": "https://jaabz.com/companies/7065-experis-espana"
+        },
+        "details": "At Experis, we are looking to add a Unix/Linux/VCS Systems Engineer (M/F/X) with consulting experience to our project department. 100% Remote. Spain.MANDATORY SKILLS:• Strong knowledge of RHEL6, RHEL7 & RHEL8 and Veritas Cluster Server in large scale data centre environments• Extensive knowledge of VCS in a Red Hat Linux environment (physical and virtual). This includes Storage Foundation, Volume Manager, VeritasInfoscale and Cluster File System• Ability to test and upgrade VCS while producing detailed documentation for the team and stakeholders• Previous exposure migrating VCS clusters e.g., host-based, and array-based migrations• Experience with the operation of a large VMware infrastructure• Experience of patching Linux servers to remediate vulnerabilities• Utilize automation tools and frameworks (e.g., Ansible & YAML, Puppet) to develop and maintain scripts for automation of routine tasks and systemmanagement• Migration, upgrade and rebuild of legacy Linux Servers from RHEL6 & RHEL7 to RHEL8• Working knowledge of change management processes and attending change board meetings• Ability to work independently and as a member of a teamEnglish AdvanceExperis is a company specializing in professional IT services and project management across our three main practices: Business Transformation, Cloud & Infrastructure, and Enterprise Applications. We combine our tech solutions with the most in-demand market skills. In addition, we provide specialized training aligned with our service lines.We have a team of over 1,800 IT specialists in Spain and a global presence in 54 countries. Joining Experis means finding the professional growth you need to achieve your goals, offering you:Projects and services with cutting-edge technologiesMentorship to boost your skillsProfessional development and a tailored training plan (tech courses, languages, soft skills…)Competitive salary based on skills + flexible compensation, with performance-based reviewJob stability and rotation among various projects/services to enhance your developmentDiverse teams (multicultural, distributed…)Find your next opportunity with us. Take your career to the next level with Experis."
+    },
+    {
+        "job_id": 263,
+        "overview": {
+            "title": "Project Engineer",
+            "area": "in SAUDI ARABIA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43097-project-engineer"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "high availability",
+                "vpn",
+                "wan",
+                "lan",
+                "wireless",
+                "active directory",
+                "dns",
+                "dhcp",
+                "mpls",
+                "3d",
+                "2d",
+                "kubernetes",
+                "microservices",
+                "apache",
+                "linux",
+                "cloud"
+            ],
+            "industries": [
+                "security and investigations"
+            ]
+        },
+        "compare": {
+            "compare_name": "ooda world (obvious technologies)",
+            "compare_url": "https://jaabz.com/companies/7068-ooda-world-obvious-technologies"
+        },
+        "details": "Key Responsibility :· Interface with end client as a front-end from Obvious Technologies. This will include to understand the client requirements and provide them proper guidance to implement the system.· Gathering technical requirement on project i-e integration between systems (ICD) and functionality to be performed on the system (LLD/FDS)· Defining tasks and providing schedule on projects to Client and Reporting manager within Obvious.· Deploying and Managing all the technical tasks including installation of backup end and front end of OODA suites.· Deploying and Managing all the OS (base platform) tasks required for the installation of OODA suites.· Commissioning projects as per scope of work defined. This includes all the features available within OODA suites· Reporting to designated reporting manager & customer with all the required project updates.· Communicating with technical people for commissioning and programming.· Preparing all the commissioning documentation required for the project sign-off.· Updating all the technical and functional documentation for OODA products.· Maintaining sites for preventive work under SLAs and technical support with customers.· Working with presales team and Proof-Of-Concept when and where required.· The current required to stay in NEOM to deliver and maintain the projects (C2, OXAGON and Sindalah). However, flexible for relocation within region for project commissioning when required.Skills and Experience Requirement :· Higher Diploma/Degree in Computer Science, Electronics, and Communication.· Should have at least 3-4 years of experience in a similar role.· Good experience in the management of data center operations, cloud deployments, networks, and systems. Understanding of command and control centers processes and SOPs will be a plus.· Knowledge of PSIM for control room operations and incident management.· Excellent in Operating Systems (Linux and Windows) and related key technologies i-e Active Directly, IIS, windows clustering, Apache server, Microservices, containers based applications, Kubernetes, Kabana and others.· Strong knowledge of Databases (relational and non-relational).· Knowledge of system architectures. Hands on experience to deploy windows and linux services for failover and high availability scenarios.· Knowledge of LAN and WAN operations, network design, MPLS IP VPN Network, routing and switching, IP-Sec VPN Security, network access control, wireless networking, DNS, DHCP, and Active Directory on Windows platform.· Knowledge of GIS tools, software and services. This includes understanding of 2D and 3D layers within GIS software.· Strong understanding of business intelligent applications. Knowledge of Kibana and Elastic search will be preferred.· Excellent in troubleshooting the system components and preparing technical reports.· Excellent knowledge of maintenance, implementation, design, and management of heterogeneous network infrastructure.· Excellent knowledge of systems integration by understanding the systems architectures, SDK, APIs, and other interoperable techniques.· Any certification within related technologies will be preferred.Behavioral Competencies:· Highly motivated, enthusiastic and strong team player with positive attitude.· Work under Pressure.· Proactive and Flexible.· Must be an excellent team player with positive attitude.The above role expectation may be the subject to any modifications deemed useful by the Management, which will be notified either verbally, by memos, or by periodic appendices, while respecting the substantial nature of your function and qualification."
+    },
+    {
+        "job_id": 264,
+        "overview": {
+            "title": "Network Operations Center (NOC)Engineer",
+            "area": "in SRI LANKA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/43012-network-operations-center-nocengineer"
+        },
+        "require": {
+            "skills": [
+                "virtualization",
+                "active directory",
+                "dns",
+                "dhcp",
+                "fortinet"
+            ],
+            "industries": [
+                "outsourcing and offshoring consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "synthesis",
+            "compare_url": "https://jaabz.com/companies/7053-synthesis"
+        },
+        "details": "The Opportunity:100% remote - work from your chosen work spaceConnect with like-minded, tech savvy individuals, at a global levelGrow in to a GLOBAL CITIZEN in a supportive environmentLearn more about us: https://www.synthesis.global/Experience (a minimum of 3+ years in):Working with Windows ServersHandling Data Backup technologiesWorking with virtualization technologies Troubleshooting connectivity and site outagesConfiguring and Administering Cisco, Fortinet, Ubiquiti, and Network Devices Working with MS Exchange Active Directory, DHCP, DNS, GPO Management, and WSUS IIS & ISA servers would be an added advantageCommitment and business finesse:Excellent verbal and written communication skills.Relevant academic qualifications.Willingness to work during AU business hoursEmail your CV to:sync-in@synthesis.global"
+    },
+    {
+        "job_id": 265,
+        "overview": {
+            "title": "IAM Service Manager/ Azure AD Specialist (hybrid WFH in Prague, Fortune 200 co.)",
+            "area": "in SPAIN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42973-iam-service-manager-azure-ad-specialist-hybrid-wfh-in-prague-fortune-200-co"
+        },
+        "require": {
+            "skills": [
+                "active directory",
+                "cloud"
+            ],
+            "industries": [
+                "information services",
+                "human resources services",
+                "and internet publishing"
+            ]
+        },
+        "compare": {
+            "compare_name": "Fullstack Talents | IT Talent Solutions",
+            "compare_url": "https://jaabz.com/companies/5386-fullstack-talents-it-talent-solutions"
+        },
+        "details": "Join the Team: Service Manager Azure AD - Global Fortune 200 Company!Location: Prague, Czechia (with work from home 3x per week possible)Contract: Full-time, Permanent roleSalary guide: 50k-60k Euro/yearWe welcome applications from EU-based candidates. Relocation assistance provided.About The CompanyJoin a Fortune 200 global leader at the forefront of innovation! With over 30,000 colleagues across 30 locations worldwide, our client blends cutting-edge digital solutions with deep engineering expertise. They’re uniquely positioned to harness connected data, driving advancements that shape the future of intelligent industries. Their clients span diverse sectors, including Automotive, Aerospace, Energy, Banking, IT, Manufacturing, and Healthcare— offering you the chance to make an impact across multiple fields.About The RoleThis is a global role, where you’ll be leading our Azure AD service from their IT Center of Excellence in Prague, covering over 60 countries worldwide. As the Azure AD Service Manager, you’ll make sure that Azure AD stays secure, well-maintained, and aligned with both our partners’ agreements and our internal security standards. You’ll have a central role in shaping and managing this essential service for our entire enterprise globally.What You’ll Be DoingCollaborate with our service providers to resolve Azure AD issues, ensuring efficient technical support for escalations.Prepare and optimize our infrastructure for seamless cloud operations.Keep all services secure by addressing known vulnerabilities promptly.Ensure our anti-malware solutions are active and effective across all servers.Guide servers through the onboarding process with the Privilege Access Management tool for added security.Maintain compliance with internal security standards and group policies.Partner with local teams and projects to adjust service use, ensuring it's the best fit for the needs.Lead efforts to continuously improve service delivery.Track and manage SLAs and KPIs to meet our service contract expectations.Some BenefitsAnnual Bonus: Earn a rewarding yearly bonus worth 10% of your salary for all your hard work and dedication!Generous Time Off: Enjoy 25 days of paid vacation, plus an extra 6 sick days to rest and recharge when you need it.Relocation Support: We’re here to help with your move, making your transition smooth and stress-free (if applicable).Daily Perks: Enjoy meal vouchers, plus a company-provided laptop and smartphone to keep you well-equipped and connected.Professional Growth: Dive into training and courses, fully covered by us – because we believe in investing in your growth.Wellness Benefits: Stay active with a Multisport Benefit Card to support your fitness and wellness goals.Commuting Support: Get a transport allowance to help with your daily travels.Retirement Savings: Monthly pension allowance to help you plan for a secure future.Fantastic Workspace: Work from modern, comfortable offices in Prague, complete with refreshments to keep you energized!About YouProven Experience: You bring at least 5 years in IT infrastructure and administration, with solid expertise in IAM, Active Directory, and Azure AD.Global Perspective: You’re comfortable in large, global environments, familiar with complex business processes and working with teams across various regions.Collaboration Skills: You have hands-on experience managing or working closely with outsourcing partners and service providers.Educational Background: A degree in Information Systems or a similar field provides a strong foundation for this role.Project Savvy: You have education and practical experience in Project Management, giving you the skills to lead and contribute effectively.Flexibility to Travel: Occasional travel fits with your open and adaptable approach to work.Why choose us?Our client is proud to be a global thought leader leading 30,000+ colleagues with a collective spirit working in over 60 countries globally.You’ll have the opportunity to grow across a variety of interesting jobs and careers over an extensive portfolio of global brands. They empower their colleagues to work in the smartest, most efficient ways to achieve total balance between the demands of their jobs and their lives. That’s why they will give you the autonomy and support you need to work in the way that makes you most productive, agile, confident, and insightful.Make an impact where it matters most.We welcome applications from EU-based candidates. Relocation assistance provided.Sounds interesting? Please send us your CV or LinkedIn profile outlining a track record of your achievements. In case of any questions, please get in touch with info@fullstacktalents.comWe are looking forward to hearing from you!By replying to this job offer, you agree to process your personal information and confirm that you have had the opportunity to learn about our handling of your personal data.Guaranteed reply to all applicants!"
+    },
+    {
+        "job_id": 266,
+        "overview": {
+            "title": "Senior Technical Specialist",
+            "area": "in CANADA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42787-senior-technical-specialist"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "windows server",
+                "storage",
+                "virtualization",
+                "itil",
+                "firewalls",
+                "active directory",
+                "san",
+                "cloud",
+                "cybersecurity",
+                "cyber security"
+            ],
+            "industries": [
+                "paper and forest product manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "tolko industries",
+            "compare_url": "https://jaabz.com/companies/1302-tolko-industries"
+        },
+        "details": "Senior Technical SpecialistVernon, British ColumbiaOur Senior Technical Specialist plays a pivotal role in our IT department, providing strategic direction, project management, and operational support across various technology areas. This is an exciting opportunity to be part of a team that supports company-wide initiatives in Information and Operational Technology. If you are passionate about technology and innovation, we want to hear from you!We’re seeking a Senior Technical Specialist to join our head office located in Vernon, British Columbia. Our head office houses Tolko’s corporate services groups including Sales, Marketing & Logistics, Finance, Accounting & Credit, IT, Procurement, and Human Resources.Our ideal candidate has the following qualifications:Minimum 5 years of experience working in an IT server infrastructure role.Extensive experience with desktop and server operating systems, including Windows, Virtualization, Backup systems, Disaster Recovery, SAN Storage, cloud, Firewalls, and cybersecurity tools and processes.Strong knowledge of the principles of Information Technology Infrastructure Library (ITIL) and Infrastructure architecture.Expert-level knowledge of Microsoft technologies; Windows Server, Active Directory, Azure, and cyber security principles.Proven experience as the technical lead for projects and strong knowledge of project management.Experience leading major incident resolution, problem management, and continuous improvement.We value diversity at Tolko and know that experience and knowledge comes in many forms.  Even if you don't have all the qualifications above, please apply. We would love to hear your story and have you grow with us.In this role, you will:Develop strategies for project delivery, tier 3 support, and operational maintenance.Work closely with Process Control & Optimization Specialists and mill operations to meet business needs while maintaining IT best practices.Research and make recommendations on products and services, protocols, and standards to support the corporate strategic plan and infrastructure practices.Provide mentoring and coaching to Technical Specialists and Service Desk Specialists.Evaluate, install, configure, and deploy new systems, software, products, and enhancements to existing infrastructure.Lead the design and execution of all IT capital projects for companywide initiatives.Ensure the company's assets are protected through strict security, up-to-date anti-virus, disaster recovery plans, and backup/recovery strategies.Provide after-hours and on-call support for major incidents, projects, or routine maintenance as needed.So, what’s in it for you? You’ll take on an exciting challenge with supportive team members. You'll earn a competitive salary based on your skills and experience.  The expected base salary range for this position is $79,500 - $106,000 per year. You'll be eligible to participate in Tolko’s bonus program. Competitive benefits and a retirement plan come standard, so you don’t have to choose between your bottom line and your wellbeing or your future. You may also be eligible for relocation support including community connections so you can live (and play) where you work. Continued professional development through on the job and classroom training and reimbursement of tuition and membership fees. A positive, innovative, and inclusive work environment. If you want to work in a sustainable, future focused industry, there is no better place than Tolko.  Our family has been producing innovative forest products for over 65 years.  Our focus remains on sustainably managing our forests and our business for upcoming generations.  We want YOU to join our family. Come Grow Here! Apply today at www.tolko.com/careers. Want to know what it’s like to work for Tolko? Hear what our employees have to say! About the North Okanagan Valley  The North Okanagan Valley includes the communities of Vernon, Armstrong, Lavington, Lumby and Lake Country, British Columbia.  Surrounded by lakes, these communities provide family-friendly living with lots of amenities, and beautiful weather. Visit one of our local wineries or fine dining restaurants, go boating, hiking, biking, skiing, catch a round of golf, or visit a local market to pick up fresh fruit and produce… whatever your pleasure, you’ll find it here.  Watch this video to learn about the region and find out why life is better here. Follow us on LinkedIn, Facebook, and Twitter to stay up to date on Tolko news and job postings. To protect the privacy of your personal information, please ensure that when you apply, you are directed to Tolko’s job board at https://recruiting.ultipro.ca or you are accessing Tolko job opportunities through our website at www.tolko.com/careers."
+    },
+    {
+        "job_id": 267,
+        "overview": {
+            "title": "Account Executive - EMEA",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42724-account-executive-emea"
+        },
+        "require": {
+            "skills": [
+                "saas",
+                "cloud",
+                "salesforce"
+            ],
+            "industries": [
+                "software development",
+                "advertising services",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "adjust",
+            "compare_url": "https://jaabz.com/companies/2065-adjust"
+        },
+        "details": "Adjust, an AppLovin (NASDAQ: APP) company, is trusted by marketers around the world to measure and grow their apps across platforms, from mobile to CTV and beyond. Adjust works with companies at every stage of the app marketing journey, from fast-growing digital brands to brick-and-mortar companies launching their first apps. Adjust’s powerful measurement and analytics suite provides visibility, insights and essential tools that drive better results.Our global team is composed of team members with life experiences, backgrounds, and perspectives that mirror our customers around the world. We seek outstanding candidates who demonstrate a commitment to diversity, equity, and inclusion through continuous learning and skill-building. We aim to support each other to ensure equitable and inclusive experiences, furthering our goal to create a culture of belonging that values the contributions of all team members.We’re proud to have received several awards in 2023 and 2024, including PocketGamer.biz’s Best Analytics / Data Tool, Effective Mobile Marketing's Most Effective App Analytics Platform, and the App Growth Awards’ MMP of the Year. Our CPO was also honored with AdExchanger x AdMonster’s Top Women in Media & Ad Tech Award. These accolades are a testament to the excellence and innovation of our award-winning company.Get to know Sales/ The DepartmentOur Sales / Business Development Department is your gateway to an exciting global growth journey at Adjust! We specialize in turning the Adjust platform into recurring revenue streams while forging and nurturing critical partnerships that are the cornerstone of our success. We're also the driving force behind seamless technical integrations and ambitious commercial goals. Be part of a dynamic team that transforms potential into profitability!Make An Impact/ The RoleAs an Account Executive, EMEA based in Berlin, you will be responsible for developing the territory, qualifying prospects, and managing opportunities to closure. Your main objective is to increase Adjust's market share in EMEA. You enjoy hunting and winning new customer logos! The right candidate has a track record of success and wants to make an impact growing Adjust's market in the region.Empower Your Potential/ ResponsibilitiesDeliver against ACV quarterly & annual quotasWork to achieve maximum account penetration and sales within your assigned territory Develop relationships with mobile eco-system partners to promote Adjust's marketshare and presence in EMEAValue-based selling using Command of the Message strategiesSell Adjust’s solutions with a consultative approach in a high energy environment, while methodically building and managing an accurate sales funnel and pipelineComfortable negotiating SaaS/cloud/software contractsMaintain accurate SFDC data: accounts, opportunities, pipeline and forecastsRemain knowledgeable and up-to-date on the product roadmap, industry changes, and competitive landscapeFeedback on market opportunities and trends and play an active role in designing Adjust’s long-term strategyAttend industry events and leverage partnerships & marketing content to support the top-of-funnelBring Your Knowledge/ Experience & Qualifications3+ years of quota carrying and closing experience in similar sales roles with SaaS, technology companies or mobile advertisingAn existing relevant network within the mobile app industryProven track record of consistent performance and quota attainmentStrong selling, competitive objection handling, and negotiation skills with the ability to close deals and contribute to revenue growth, while being empathetic to customer’s needsAudible-ready seller capable of morphing the sales conversation on the fly depending on who is in the room and what is most important in the momentAdept at using Salesforce.com, LinkedIn Sales Navigator, etc to manage accounts, contacts, and opportunities throughout the sales processSelf-motivated and success-driven and willing to collaborate in a team environmentEnthusiastic about technology, able to understand and present complex technical concepts in a clear and concise manner to a variety of audiencesExceptional organization and time management skillsThrive on change while remaining highly optimistic and coachableTeam player with strong people skillsBusiness fluent / native speaker level & excellent communication skills in English, an additional European language is a big plusEnhance Your Experience / Perks & BenefitsOpportunity to make an impact on the ad-tech industry working for a forward-thinking leader in the spaceInternational, diverse teams with a strong focus on transparency, feedback and funEducation opportunities for ongoing professional development & continuous learningCompany onboarding program where you’ll learn the ins-and-outs of our product with your fellow newbiesFlexible workplace policy, allowing you to work either from home or our office space Generous vacation policy with flexible vacation daysChildcare program (Berlin only), paid parental leaveAdditional private health insuranceCompany Pension Plan with 40% employer contributionEnglish & German classes to enhance your collaboration with global colleagues and friendsDiscounted Gym Membership with Urban Sports ClubFree annual BVG transportation ticketWellbeing support with qualified therapistsWFH program with remote online events (Coffee chats, team events, games, etc.)Relocation package and visa assistance for you and your familyMore details about our company culture and perks can be found on our career page.Interested? Let's Talk! We understand that imposter syndrome may sometimes hinder exceptional candidates from applying. So, don't hold back—apply with confidence! We're excited to hear from you and can't wait to chat!Equal opportunity employerAdjust is proud to be an equal opportunity employer. We champion a diverse and inclusive culture in all of our offices around the globe. We understand that all candidates are individuals with unique backgrounds and talents. At Adjust, we assess candidates on qualifications, merit and business needs. We do not discriminate based upon race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity, veteran status or other applicable legally protected characteristics. If you see a position that excites you, please apply! We would love to have you join us in our mission to build a global tech company where we're all proud to belong to.⚠ Adjust works with applicants through our Careers page and adjust.com email addresses. If you are contacted through other unofficial channels, it may not be legitimate. Confirm the information here and feel free to apply directly below."
+    },
+    {
+        "job_id": 268,
+        "overview": {
+            "title": "Account Representative",
+            "area": "in CANADA",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42716-account-representative"
+        },
+        "require": {
+            "skills": [
+                "outlook",
+                "excel"
+            ],
+            "industries": [
+                "wholesale building materials"
+            ]
+        },
+        "compare": {
+            "compare_name": "metrie",
+            "compare_url": "https://jaabz.com/companies/7018-metrie"
+        },
+        "details": "Who We AreMetrie is a multi-national leader in the millwork industry with over 30 locations that produces and sells interior finishings across North America. We’re passionate about making a difference by helping our customers transform their houses into homes and love where they live! You’ve probably seen our products in the media featured on tv shows and magazines such as HGTV, Style At Home and House & Home, or by one of our Instagram influencers.Why should you work for Metrie? With us, you’re more than just a number. We work hard to create a home for our Metrie family where you are empowered to be your best every day. Your contributions matter to us! We take pride in our culture of learning, ownership, and one team, and are committed to cultivating a diverse and inclusive workplace for everyone.What You’ll DoAs our Account Representative, you will have the opportunity to be the first point of contact for our customers calling in to receive inside sales support. You develop relationships with our customers by fielding customer calls, entering orders, responding to any questions, and quickly resolving any issues or problems. Key Relationships:  You will report directly to our Inside Sales Manager. Location:  You will be based out of our Calgary, AB office with potential for a hybrid schedule of 3 days in office once fully trained.At a high level you will: Drive sales with our current and prospective account base, through developing and maintaining positive customer relationships  Fielding continuous calls from customers and data entry; multitasking and leveraging multiple types of source documents  Provide price quoting to customers and coordinate with onsite production department to facilitate the movement of sale through to production  Collaborate within cross functional teams; act as a liaison between operations functions and customers to manage expectations on delivery schedules and order fulfillment  Maintain and keep current detailed records, reports, and customer data Who You AreWe’d love to hear from you if you have: A bachelor's degree or equivalent work experience  Demonstrated experience in sales  You have a passion for customer service and enjoy building rapport with prospective and existing customers  You love to learn. You are passionate about growing your knowledge and skills and strong analytical skills  Values matter to you. You bring your true self to work and live by ours values – passion, respect, integrity, collaboration, and excellence  You demonstrate exceptional verbal and written communication skills; fluent in English  You have excellent organizational skills and effective time management to succeed in a fast-paced environment  You have an interest in moving into outside sales and/or sales management  You are proficient with web-based computer services, specifically SAP and Microsoft Office Suite (Teams, Outlook, Excel) It would be an added bonus if you have: Experience within the distribution or manufacturing industry  Desire for growth into outside sales career  Potential relocation within the West region or USWhat Metrie Offers A collaborative work environment with a clear strategy and goals  A competitive base salary and profit-sharing program  Comprehensive benefits package - medical, dental, eye care and life insurance - Benefits start first of the month following hire  RRSP Retirement Savings Plan  Challenging and meaningful work, and the chance to participate on cross-functional teams across the company  Development opportunities - We recognized potential in our people and strive to offer various opportunities for advancement, training, and personal growth  Family-oriented culture, focused on putting our people first  How to Apply? Come work with us! Send us your resume by clicking 'Apply Now'. We look forward to reviewing your application! In adherence to the principle of pay transparency, we are pleased to disclose the base pay for this full-time position at Metrie. The base pay range for this role is starting at $55,000. It is important to note that this position may also qualify for discretionary bonuses or commission payments. The specific base pay within the range will be contingent upon an individual's skills, qualifications, experience, and geographical location. Furthermore, it is essential to highlight that our remuneration ranges are established based on the role, level, and location. Metrie embraces diversity and is committed to creating an inclusive environment where all team members and customers belong. We are an equal opportunity employer and welcome any and all qualified applicants. If you require accommodation at any time throughout the recruitment process, please contact our Human Resources team.Metrie conducts pre-employment screening including but not limited to background checks and drug testing for all final candidates. All applications will be independently reviewed.We are an E-Verify employer.;"
+    },
+    {
+        "job_id": 269,
+        "overview": {
+            "title": "Electric Vehicle (EV) Infrastructure Engineer (The Charge Architect)",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42709-electric-vehicle-ev-infrastructure-engineer-the-charge-architect"
+        },
+        "require": {
+            "skills": [
+                "storage",
+                "wireless",
+                "technical expertise"
+            ],
+            "industries": [
+                "non-profit organizations and primary and secondary education"
+            ]
+        },
+        "compare": {
+            "compare_name": "unreal staffing, inc",
+            "compare_url": "https://jaabz.com/companies/1303-unreal-staffing-inc"
+        },
+        "details": "Are you passionate about designing the charging networks that will power the next generation of electric vehicles? Do you have the technical expertise to create resilient and efficient EV infrastructure that supports a sustainable, electrified future? If you're excited about driving the development of charging systems that make electric vehicles more accessible, our client has the perfect role for you. We're looking for an EV Infrastructure Engineer (aka The Charge Architect) to lead the design, implementation, and optimization of EV charging networks that serve communities, cities, and highways.As an EV Infrastructure Engineer at our client, you'll work with urban planners, electrical engineers, and sustainability experts to build charging solutions that are reliable, user-friendly, and sustainable. Whether it's developing fast-charging hubs for urban centers or creating EV charging corridors along highways, your work will play a vital role in advancing electric mobility and supporting the transition to a low-carbon economy.Key Responsibilities:Design and Implement EV Charging Stations:Lead the design, placement, and installation of EV charging stations, including Level 2 and DC fast-charging systems. You'll tailor infrastructure plans to meet regional demands, site constraints, and grid capacity while ensuring efficient use of resourcesIntegrate EV Infrastructure with the Power Grid:Work on projects that integrate EV charging systems with the power grid, addressing challenges like load balancing, peak demand, and energy storage. You'll collaborate with utilities to ensure charging stations support grid stability and renewable energy integrationConduct Site Assessments and Feasibility Studies:Perform site assessments to evaluate optimal locations for EV charging infrastructure, considering factors like accessibility, energy demand, and environmental impact. You'll conduct feasibility studies that inform project planning and deploymentDevelop Smart Charging Solutions and Demand Management:Design and implement smart charging solutions that manage charging times and loads efficiently, optimizing for both user convenience and grid stability. You'll explore vehicle-to-grid (V2G) and load management technologies to enhance infrastructure resilienceEnsure Compliance with Safety and Regulatory Standards:Ensure that all charging stations comply with safety protocols, regulatory standards, and industry certifications (e.g., NEC, UL). You'll oversee testing and quality control to maintain safe and reliable charging operationsCollaborate on EV Infrastructure Expansion Plans:Work with urban planners, municipalities, and private sector partners to expand charging networks and support EV adoption. You'll contribute to strategic infrastructure expansion that aligns with urban development and sustainability goalsStay Informed on Emerging EV Technologies and Trends:Keep up with advancements in EV charging technology, such as wireless charging, ultra-fast charging, and smart grid integration. You'll continuously explore innovations to keep charging networks efficient and forward-lookingRequirementsRequired Skills: EV Charging Infrastructure Expertise: Strong experience in designing and implementing EV charging stations, including knowledge of Level 2 and DC fast-charging systems. You understand the technical and logistical challenges of EV infrastructure development Electrical and Grid Integration Knowledge: Expertise in power systems, load management, and grid integration for EV charging infrastructure. You're skilled in working with utilities to address grid stability and renewable energy integration Project Management and Site Assessment: Proficiency in conducting site assessments, feasibility studies, and project planning for EV infrastructure deployment. You can navigate permitting processes and evaluate project viability based on site and regional characteristics Smart Charging and Demand Management: Knowledge of smart charging, vehicle-to-grid (V2G), and load management technologies. You understand how to optimize charging schedules and manage demand to benefit both users and the grid Safety and Regulatory Compliance: Familiarity with safety standards, regulatory requirements, and industry certifications for EV infrastructure. You're experienced in implementing protocols that ensure charging systems are safe, reliable, and compliantEducational Requirements: Bachelor's or Master's degree in Electrical Engineering, Renewable Energy, Transportation Engineering, or a related field. Equivalent experience in EV infrastructure design or power systems engineering is highly valuedCertifications in EV infrastructure, power systems, or grid integration are a plusExperience Requirements: 3+ years of experience in EV infrastructure engineering or a similar role, with hands-on experience in designing, deploying, and maintaining EV charging systemsExperience working with utilities, grid operators, or smart grid technologies is highly desirableFamiliarity with regulatory requirements, permitting, and industry standards for EV infrastructureBenefitsHealth and Wellness: Comprehensive medical, dental, and vision insurance plans with low co-pays and premiumsPaid Time Off: Competitive vacation, sick leave, and 20 paid holidays per yearWork-Life Balance: Flexible work schedules and telecommuting optionsProfessional Development: Opportunities for training, certification reimbursement, and career advancement programsWellness Programs: Access to wellness programs, including gym memberships, health screenings, and mental health resourcesLife and Disability Insurance: Life insurance and short-term/long-term disability coverageEmployee Assistance Program (EAP): Confidential counseling and support services for personal and professional challengesTuition Reimbursement: Financial assistance for continuing education and professional developmentCommunity Engagement: Opportunities to participate in community service and volunteer activitiesRecognition Programs: Employee recognition programs to celebrate achievements and milestones"
+    },
+    {
+        "job_id": 270,
+        "overview": {
+            "title": "IT Support Specialist",
+            "area": "in METRO MANILA",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42686-it-support-specialist"
+        },
+        "require": {
+            "skills": [
+                "wireless",
+                "voip"
+            ],
+            "industries": [
+                "hospitals and health care"
+            ]
+        },
+        "compare": {
+            "compare_name": "medcore solutions",
+            "compare_url": "https://jaabz.com/companies/7016-medcore-solutions"
+        },
+        "details": "DescriptionMedCore Solution, Bizforce's medical division, is seeking a skilled seeking a IT Support Specialist (Permanent Work from Home) professional to join our growing outsourcing/offshoring team. This is a permanent work from home position, allowing for ultimate flexibility and the ability to work from anywhere. As an IT Support Specialist, you will be responsible for delivering high-quality customer support to US based healthcare companies. You will be gathering information from end users, providing technical triage at a basic level, initiating service tickets, maintaining maximum utilization of resources through the dispatch of service requests, ensuring timely follow-up and closure of tickets, and providing exemplary service to our clients. Our team of professionals is dedicated to delivering skilled labor and business processes at affordable rates to our valued clients. As a member of the MedCore team, you will be an integral part of our commitment to customer satisfaction and success.ResponsibilitiesGather and analyze information about the client’s issue and determine the best way to resolve their concern urgency/impact to business or end userWorks to improve processes and innovation in regard to how the NOC team operatesProvides excellent client service during every interaction with clientsCoordinate schedules of technical staff to ensure maximum utilization of resourcesProvide timely updates to clients and internal technical staff during the resolution processWill be called upon to handle level one internal support requests and backup checks and support requestsEscalates support requests when a client need arises, or an engineering resource requires assistance.Dispatches and assigns all support requests to an engineering resource or department based on skillset and capacity.Triages all incoming support requests (phone, email, automated, or in person,) to accurately determine the issue and itsTroubleshoot and resolve technical issues related to software, hardware, and network systems.Work closely with other members of the technical support team to escalate complex issues when necessary.Document all support requests and resolutions in our ticketing system.Keep up to date with new technology trends and operating systems.Support our clients with remote access solutions.Collaborate with management to identify areas for improvement and implement best practices.RequirementsDegree holder of Business Administration, Office Administration, Computer Science, Information Technology, or equivalent experienceTwo years of technical support experience in a customer-facing role.Ability to troubleshoot basic hardware/software issues, and determine appropriate resources needed for resolutionAbility to communicate effectively with clients, vendors, and internal staffAbility to work in a fast paced, customer service driven, team environmentWorking knowledge of Windows and Apple operating systems.Experience with VoIP systems and remote access solutions.Excellent written and verbal communication skills.Ability to work efficiently and multitask in a fast-paced environment.Strong analytical and problem-solving skills.Proficient in RaintreeKnows Windows, and Chromebook support Wireless connectivity support BenefitsOur Commitment to delivering high-quality results for our clients and the only way to do that is ensuring a rewarding, respectful and productive experience for our employees. We hold the same values for both our customers and our employees.Permanent Work From homeFull-time position - 40hrs/wkPermanent Weekends OffGreat Company Culture and No Micromanagement"
+    },
+    {
+        "job_id": 271,
+        "overview": {
+            "title": "Senior Linux Administrator",
+            "area": "in NETHERLANDS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42649-senior-linux-administrator"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "storage",
+                "multicast",
+                "kubernetes",
+                "linux",
+                "cloud",
+                "big data"
+            ],
+            "industries": [
+                "staffing and recruiting",
+                "technology",
+                "information and media",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Doghouse Recruitment",
+            "compare_url": "https://jaabz.com/companies/179-doghouse-recruitment"
+        },
+        "details": "For an international trading company, (that actually places tech above traders!) I am looking for a Site Reliability Engineer, also known as Linux & Automation master that likes to act in a fast paced - dynamic environment with multiple stakeholders globally. Due to the growth of this company they have just opened their Amsterdam office and you will be the first Linux master who joins.In a global team you will manage a Linux based Private Cloud (ao Kubernetes / Linux); managing Storage, Security, Big Data, Linux, Networking amongst each other. You will be working in the team that is responsible for monitoring production systems, working alongside the traders to troubleshoot issues on the spot and work on improvements of the applications and infrastructure. (50% ops, 50% improvement).  Next to this, you will be speaking to different hubs of stakeholders (Developers, Traders, Infra Engineers, Support), taking ownerships of the different (global) projects that run simultaneously. Tech requirements:8+ experience as a Linux SRE/System Engineer – bare metal;Solid understanding of the Linux Operating System;Strong Networking skills (multicast, deployment of network services, low latency);Scripting skills in PythonStrong communicator and interest to work in a chaotic and high-pressure environment. As the man in the middle you try and think steps ahead when it comes to speed; availability; stability and performance. This is your game and you like having an impact! Salary: 140k + bonusLocation: Amsterdam WFH: 3 days in office, 2 at homeRelocation within EU is possible and funded"
+    },
+    {
+        "job_id": 272,
+        "overview": {
+            "title": "Network Operations Center Engineer",
+            "area": "in LATIN AMERICA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42606-network-operations-center-engineer"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "firewall",
+                "active directory",
+                "fortinet",
+                "network security"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "kajae",
+            "compare_url": "https://jaabz.com/companies/3081-kajae"
+        },
+        "details": "**To apply, kindly submit your resume in English. Please note that any other format will not be considered.**Who we are:Kajae is a premium staff augmentation company, that connects top global talents to thriving US companies and clients offering fully remote opportunities. Our team hails from over 15 different countries, with the majority coming from the Philippines and Latin America. We pride ourselves on our tight-knit culture and strong bonds, despite working remotely across diverse timezones.Benefits:• Competitive salary. Receive your pay in USD! 100% fully remote work setup. Work from home or work from anywhere in the world— forever! Eliminate the hassles of commuting and be around family more without missing out on life’s biggest moments.• Healthy work-life balance. There’s nothing we prioritize more. We do regular check-ins with the team for the first few months to provide support and work advice. We also make sure you are working with only the best clients and a healthy work environment.• Health Insurance. Covered after the third month of the contract.• Mental Health Support Program. We have an in-house mental health professional to make sure our team members have all the support they need.• Referral Bonuses. Earn up to USD 100 for every successful candidate you refer (because you'll want to tell your friends!)• Fun virtual events. We have monthly virtual events where everyone gets together, plays fun games, and celebrates special holidays, with many opportunities to win cash and exciting prizes.• Kajae Spotlight Bonus. With stellar performance comes the Kajae Spotlight cash bonus!• We have a tribe! Get the chance to engage with the whole team on our team’s social platform and earn coins along the way. Bid on some of our crazy auctions and get the chance to win prizes like Airpods, Apple Watch, Starbucks gift cards, shopping or experience vouchers, and more!• Continuing Education. 100% free courses are offered through our university partners in the US to earn academic credits for Master’s or Graduate Degree programs.• All-Expense Paid Summits. Earn your way to our annual Kajae Summit as a reward for your outstanding performance and tenure. The last two summits were held at Palawan, Philippines, and Cusco, Peru (we saw Machu Picchu together!).********** Work Hours: 3 am PST – 12 pm PST **********Who we are:We are a Leading Managed Services Provider (MSP) based in the USA, dedicated to delivering top-notch IT solutions and support to our clients. We are seeking a highly skilled and motivated NOC Technician to join our team. This is a fully remote role, providing the opportunity to be an integral part of our Network Operations Center (NOC) team, ensuring seamless operations and management of our clients' IT infrastructure. If you have a passion for technology and a commitment to excellence, we want to hear from you!Key Responsibilities:Conduct proactive monitoring and analysis to identify potential network and system issues.Respond to network issues and troubleshoot connectivity problems.Interact with vendors to troubleshoot and resolve ISP issues.Monitor the Auvik dashboard and respond to alerts.Monitor the SentinelOne dashboard and address security-related alerts.Respond to security dashboard alerts and take necessary actions.Perform routine server maintenance and updates.Execute firewall maintenance and updates, including Fortinet and SonicWall.Manage and maintain user accounts in Active Directory (AD) and Azure AD.Collaborate with team members to implement network upgrades and enhancements.Maintain accurate documentation of incidents, resolutions, and system changes within our ticketing system.Qualifications:4+ years of experience in a Network Operations Center Technician role.4+ years of experience with:Troubleshooting and resolving network connectivity issues.Maintaining and troubleshooting Microsoft Server OS.Monitoring network security.Utilizing network monitoring tools such as Auvik and SentinelOne.Performing routine server and firewall maintenance.Managing user accounts in AD and Azure AD.Excellent English language communication skills, both oral and written.Ability to work independently and effectively during assigned shifts."
+    },
+    {
+        "job_id": 273,
+        "overview": {
+            "title": "HR Administrator",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42562-hr-administrator"
+        },
+        "require": {
+            "skills": [
+                "gdpr",
+                "c",
+                "storage"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Hays",
+            "compare_url": "https://jaabz.com/companies/520-hays"
+        },
+        "details": "Your new companyHays are delighted to be partnering with a market leading organisation within the technology sector who are looking for an HR Administrator to join their team on a permanent basis due to company growth. Your new roleThe HR Administrator will report to the HR Business Partner, working alongside, enabling and supporting functions, such as Finance, IT and Marketing, to support employees across global locations. The role holder will be a trusted team player, working closely with employees and managers alike to support teams through all administrative aspects of the employee lifecycle and HR project support.Key Accountabilities include:* Manage the full on- and off-boarding process by supporting managers and employees through each step* Prepare and issue offer letters and contracts, ensuring fully signed copies are securely stored* Obtain and follow up on employment references for new hires, ensuring satisfactory references are received before the start date* Handle the timely storage of employee-related documents * Provide day-to-day HR administrative support, ensuring accurate management of employee paperwork in line with GDPR, legal, and audit requirements* Support the administration of UK visa sponsorships, global mobility, and employee relocations* Identify and propose process improvements to enhance HR systems and workflows, developing process guidance as needed* Manage the applicant tracking system, ensuring smooth posting and timely responses to candidates* Provide administrative support in employee relations matters, including note-taking during formal meetingsWhat you'll need to succeedYou will need to be an experienced HR generalist with knowledge across the employee lifecycle, with a basic understanding of UK employment law and experience drafting contractual documents. You will need to manage workloads independently and make decisions, escalating issues when necessary and be able to manage, prioritise, and track both recurring and ad hoc tasks seamlessly.What you'll get in return£32,000-£38,000 dependent on experienceFull time hours - 37.5 per week (Hybrid working)Competitive benefits packageWhat you need to do nowIf you're interested in this role, click 'apply now' to forward an up-to-date copy of your CV, or call us now.If this job isn't quite right for you, but you are looking for a new position, please contact us for a confidential discussion on your career.Hays Specialist Recruitment Limited acts as an employment agency for permanent recruitment and employment business for the supply of temporary workers. By applying for this job you accept the T&C's, Privacy Policy and Disclaimers which can be found at hays.co.uk"
+    },
+    {
+        "job_id": 274,
+        "overview": {
+            "title": "Project Services Coordinator",
+            "area": "in NEW YORK CITY METROPOLITAN AREA",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42579-project-services-coordinator"
+        },
+        "require": {
+            "skills": [
+                "outlook",
+                "excel"
+            ],
+            "industries": [
+                "advertising services"
+            ]
+        },
+        "compare": {
+            "compare_name": "oakridge staffing",
+            "compare_url": "https://jaabz.com/companies/7001-oakridge-staffing"
+        },
+        "details": "Global digital signage company is looking for a Project Services Coordinator for an immediate hire. This is a 100% remote perm position.The Project/Services Coordinator is responsible for the coordination of all client service activities as well as supporting the Project Management team. This position serves as a key liaison between various departments within the organization, customers, and suppliers.As a first responder of the Service Department, your primary objective is to take ownership, manage each request correctly, dispatch efficiently via our service partners and communicate to ensure the customer’s complete satisfaction.Responsibilities Include:● Schedule service and maintenance dispatches via multiple service partners and store staff● Organize and maintain supporting documentation for accurate activity tracking and billing● Organize supporting equipment preparation and shipments with various vendors● Listen and respond to customers’ needs and concernsCompetencies, Skills, and Abilities● Strong phone and email communication skills and precise attention to detail● Positive attitude that is infectious● Quick learner, superior organizational, proactive problem solving, and follow-through skills● Work as an effective and proactive team member; understands the importance of supporting our customers and project managers● Ability to self-teach and operate with limited direction in a fast-paced environment● Ability to maintain a positive attitude, remain flexible, and handle ambiguityQualified Background:● Associate degree in related field or equivalent experience required● 1-2 years experience in Service, project coordination, or in a related field● Proficient computer skills including MS Office (Word, Excel, Outlook)● Digital Signage/ AV experience a plus● Experience with Wrike or similar project collaboration tools● QuickBooks experience preferred"
+    },
+    {
+        "job_id": 275,
+        "overview": {
+            "title": "Senior VoIP Engineer",
+            "area": "in POLAND",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation & Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/42583-senior-voip-engineer"
+        },
+        "require": {
+            "skills": [
+                "citrix",
+                "active directory",
+                "vdi",
+                "voip",
+                "aws",
+                "cloud"
+            ],
+            "industries": [
+                "financial services"
+            ]
+        },
+        "compare": {
+            "compare_name": "tabby",
+            "compare_url": "https://jaabz.com/companies/161-tabby"
+        },
+        "details": "Department: InfrastructureEmployment Type: Full TimeLocation: RemoteReporting To: Denis OgarkovDescriptionTabby creates financial freedom in the way people shop, earn and save by reshaping their relationship with money. Over 5,000,000 active users choose Tabby to stay in control of their spending and make the most out of their money.Over 30,000 global brands and small businesses, including H&M, Adidas, IKEA, SHEIN, noon, and Bloomingdale’s, use Tabby’s technology to accelerate growth and gain loyal customers by offering flexible payments online and in stores.Tabby is active in Saudi Arabia, UAE, Egypt and Kuwait and backed by leading investors, including Sequoia Capital India, STV, PayPal Ventures, Mubadala Investment Capital, Arbor Ventures and others.We are seeking an experienced and highly skilled Senior VoIP Engineer. In this pivotal role, you will spearhead the design, deployment, and maintenance of high-load telephony systems across our multinational operations. Your expertise will ensure seamless communication solutions that drive our mission of delivering innovative financial services.Key ResponsibilitiesDesign and Implementation:Lead the architecture and deployment of high-load VoIP telephony systems from the ground up on various platforms.Manage telephony solutions within VDI environments, preferably using Citrix technologies.Ensure optimal performance of networks and VoIP protocols.Integrate telephony systems with existing infrastructure, including Google Workspace and Active Directory.Project Leadership:Act as the owner of large-scale telephony implementation or migration projects.Lead and mentor a team of engineers, providing guidance and support throughout project lifecycles.Develop hiring strategies and evaluate candidates based on key technical and soft skills.Regulatory Compliance:Stay updated on TRA (Telecommunications Regulatory Authority) requirements in the MENA region, particularly in Egypt, UAE, KSA, Kuwait, and Qatar.Manage international call routing and ensure compliance with regional regulatory requirements.Vendor Management:Collaborate with vendors and partners to negotiate contracts and service agreements.Evaluate vendor solutions, including platforms like Genesys and Ziwo.Skills, Knowledge & ExpertiseExperience:Minimum of 5 years of experience in VoIP engineering within multinational companies.Proven experience with telephony in VDI environments; Citrix experience is highly preferred.Demonstrated success in building high-load telephony systems from scratch.Hands-on experience with Genesys platforms; any Genesys certification is required.Technical Skills:Deep knowledge of networks and VoIP protocols.Familiarity with cloud platforms such as Azure, Google Cloud, or AWS is a plus.Knowledge of Google Workspace and Active Directory is advantageous.Experience with Ziwo is a plus.Regulatory Knowledge:In-depth understanding of TRA requirements in the MENA region.Experience managing international calls and associated regulatory considerations.Leadership Abilities:Proven track record of leading teams and managing large projects.Ability to hire, evaluate, and develop team members effectively.Communication Skills:Proficient in English, both written and spoken.Strong interpersonal skills with experience working closely with vendors and cross-functional teams.Job BenefitsRelocationWe offer remote work from anywhere in the world and are happy to work out an individual relocation plan for you.Our employees have the opportunity to choose a country for registration: at the moment those are Armenia/Georgia/Serbia/Portugal/Spain.We will help you open a legal entity and a bank account. In Armenia and Georgia the taxes are compensated by Tabby. In other countries we provide partial compensation of taxes.We employ according to B2B contracts (service agreements).For our employees we cover the following:Flight to one of the mentioned countries.Accommodation during the paperwork completion period.Opening a bank account and getting a residence permit in one of the mentioned countries.Family relocation (dependants).New employees can also choose an alternative method of relocation to another country of their choice. In this case, Tabby will reimburse up to $5,000 of verified costs upon opening a legal entity and a bank account.We offer flexible working hours and trust you to work enough hours to do your job well, at times that suit you and your team.A working environment that gives you autonomy and responsibility from day one.You should be comfortable with the idea that the quality of your work will influence the shape of your career.Participation in company’s employee stock options program.Health InsuranceWe are passionate about creating an inclusive, high-performing workplace that gives people from all backgrounds the support they need to thrive, grow and meet their goals (whatever they may be).If this sounds exciting to you, we’d love to hear from you!"
+    }
+]

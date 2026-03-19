@@ -1,0 +1,786 @@
+[
+    {
+        "job_id": 101,
+        "overview": {
+            "title": "Senior Front-End Developer",
+            "area": "in MEXICO",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation & Remote",
+            "release_time": "2024-04-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/64-senior-front-end-developer"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "linux",
+                "data structures"
+            ],
+            "industries": [
+                "computer and network security",
+                "software development",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Digital",
+            "compare_url": "https://jaabz.com/companies/47-ge-digital"
+        },
+        "details": "Job Description Summary Responsible for programing a component, feature and or feature set. Works independently and contributes to the immediate team and to other teams across business. You will also contribute to design discussions. Job Description Roles And ResponsibilitiesIn This Role, You Will Be responsible for defining, developing, and evolving software in a fast paced and agile development environment using the latest software development technologies and infrastructure Provide technical leadership to an agile team of 5-7 Work with Product Line Leaders (PLLs) to understand product requirements & vision Translate requirements / vision into prioritized list of user stories and deliver to required timelines and quality standards Work with product line leaders and architects to develop multi generation software technology plans Drive increased efficiency across the teams, eliminating duplication, leveraging product and technology reuse Support process improvements which guide the development, sustaining & support activities Work cross functionally with other business departments to align activities and deliverables Drive world-class quality in the development and support of products Ensure team receives consistent messages and has clear understanding of business direction, strategy and results Engage subject matter experts in successful transfer of complex domain knowledge Apply principles of SDLC and methodologies like Lean/Agile/XP, CI, Software and Product Security, Scalability, Documentation Practices, refactoring and Testing Techniques Write code that meets standards and delivers desired functionality using the technology selected for the project Understand performance parameters and assess application performance Work on core data structures and algorithms and implement them using technology chosen Proactively share information across the team, to the right audience with the appropriate level of detail and timelinessRequired QualificationBachelor's Degree in Computer Science or “STEM” Majors (Science, Technology, Engineering and Math) with advanced experience.Able to legally work in Mexico. This position can work remotely within Mexico.Effective written and oral communication skills in English and Spanish.Desired Qualification Master's Degree/ PHD in Computer Science Experience with Windows and Unix / Linux based programming Experience working on software projects in the Energy domain (Energy Management, Oil & Gas, Power & Water) Certified Scrum Master and/or Product OwnerBusiness Acumen Demonstrates the initiative to explore alternate technology and approaches to solving problems Skilled in breaking down problems, documenting problem statements and estimating efforts Demonstrates awareness about competitors and industry trends Has the ability to analyze impact of technology choicesLeadership Ability to takes ownership of small and medium sized tasks and deliver while mentoring and helping team members Ensures understanding of issues and presents clear rationale. Able to speak to mutual needs and win-win solutions. Uses two-way communication to influence outcomes and ongoing results Identifies misalignments with goals, objectives, and work direction against the organizational strategy. Makes suggestions to course correct Continuously measures deliverables of self and team against scheduled commitments. Effectively balances different, competing objectivesPersonal Attributes Strong interpersonal skills Effective team building and problem solving abilities Persists to completion, especially in the face of overwhelming odds and setbacks. Pushes self for results; pushes others for results through team spirit Additional Information Relocation Assistance Provided: No This is a remote position"
+    },
+    {
+        "job_id": 102,
+        "overview": {
+            "title": "Database Administrator",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/47697-database-administrator"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "sla",
+                "storage",
+                "incident response",
+                "patch management",
+                "aws",
+                "devops",
+                "terraform",
+                "cloud",
+                "paas"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Axiom Software Solutions Limited",
+            "compare_url": "https://jaabz.com/companies/3297-axiom-software-solutions-limited"
+        },
+        "details": "Job Title : Database Administrator - SRE (Site Reliability Engineer)Location : UK (Fully Remote)Duration : 6 Months Contract with Inside IR35Experience Required :•\tMid-Level 5+ Years’ experience,We are looking for someone with more MSSQL server experience with hands on experience in AWS, Terraform and AzureJob Description :As part of the Cloud Team the Database Administrator primary focus is the delivery of cloud related database services and products to internal customers.They are responsible for providing end -to-end database support for cloud services through monitoring, incident response, and incident resolution for the Public and Private Cloud Platform environment. They also support incidents affecting hosted database workloads by providing these services to the owning teams who are customers of the database Platforms, in a timely manner.They monitor the databases to ensure availability, reliability, security and performance, responding to incidents and escalating them to the appropriate teams as required to ensure SLA's are met.They follow incident, change, release, and problem management processes. Participating and driving root cause analysis on incidents to ensure issues around and acted up on in a timely manner, using those processes to continually seeking to improve the stability of the environment for all customers.They are experts in observability, responsible for centralised database platform monitoring and alerting tooling, setting the direction and enabling greater observability for all.They seek to use automation to remove repetitive tasks, developing Run books and Playbooks for use across the organisation. They are the experts in Cloud operations in cloud environments, using that expertise to support development teams in taking on more database operations responsibilities and driving DevOps practices to enable the company to efficiently scale cloud workloads.ResponsibilitiesPhysical Database Support (IaaS)•\tDatabase Systems Administration: Responsible for database backup and recovery (verification, checks), examine logs and alerts, maintain access rights and roles, database instance version control.•\tBase Database Monitoring: Essential, manual / script technical items (e.g., service/process up -down, etc.).•\t-based detection and notification of critical database•\tDatabase Structural Maintenance: Responsible for database space and storage management, database object management, physical database layout and temporary space management.•\tPatch Management: Identification, testing, packaging and application of the necessary security updates, support packs, and other updates associated with supported database.•\tEngineering Support: Management and support of database environment provided by engineers with deep technical skills and problem-solving acumen given inclusion in and visibility to current and historical changes to the environment.Physical Database Support ( Paas)•\tAdvise on best practices for production operation of Database PaaS environments•\tImplement database maintenance plans and ensure optimal production configuration is in place•\tDatabase Systems Administration: Responsible for database backup and recovery, examine logs and alerts, maintain access rights and roles, security group management, provisioning new databases•\tBase Database Monitoring: Service availability, Health Check, Error monitoring, setup of•\tCloudWatch alerts•\tEngineering Support: Management and support of database environment provided by engineers with deep technical skills and problem-solving acumen given inclusion in and visibility to current and historical changes to the environment•\tINTERNAL USEgy for the Next Decade, Today•\tParticipate in on call rota"
+    },
+    {
+        "job_id": 103,
+        "overview": {
+            "title": "Head of Information Technology Department",
+            "area": "in EL PASO METROPOLITAN AREA",
+            "experience": "Director",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47709-head-of-information-technology-department"
+        },
+        "require": {
+            "skills": [
+                "c",
+                "data visualization",
+                "technical expertise",
+                "crm",
+                "cybersecurity",
+                "hris"
+            ],
+            "industries": [
+                "business consulting and services",
+                "manufacturing",
+                "and real estate"
+            ]
+        },
+        "compare": {
+            "compare_name": "Springwater Global",
+            "compare_url": "https://jaabz.com/companies/11651-springwater-global"
+        },
+        "details": "Director of Information Technology Why You Will Like The Team:Our client is a highly successful, privately held firm in El Paso, Texas. Their portfolio drives growth and innovation across energy, real estate, and emerging industries. With a focus on high-potential opportunities, our client delivers exceptional value to stakeholders, employees, and communities through visionary leadership and transformative projects.Why You Will Like This Role:The Director of Information Technology will lead our client's IT operations, driving strategic initiatives to align technology with business objectives and ensure scalability, security, and innovation. Reporting to the C-suite, this role combines technical expertise with leadership to architect a future-ready IT organization that meets the demands of a digital-first workforce. The Director will oversee IT infrastructure, business applications, and technical support services, collaborating with cross-functional teams to deliver impactful technology solutions.What You Will Contribute:Strategic IT LeadershipDevelop and execute a comprehensive IT strategy aligned with organizational goals, ensuring scalability, security, and operational efficiency.Lead IT infrastructure enhancements, network management, and communications systems to support operations and strategic growth.Collaborate with senior leadership to evaluate IT initiatives' cost, value, and risk while driving innovative solutions.Team Leadership and DevelopmentBuild and mentor a high-performing IT team, fostering a culture of innovation and operational excellence.Set clear departmental goals, manage project timelines, and align IT staffing with organizational growth and technological advancements.Technology and Business Applications ManagementOversee the lifecycle of business-critical applications (ERP, CRM, HRIS, etc.), ensuring optimization and process automation.Lead the implementation of cybersecurity protocols and risk management practices to protect data integrity and ensure compliance with regulatory standards.Identify and integrate emerging technologies to enhance business operations and ensure IPO readiness.Implement data visualization, analytics, reporting, and dashboarding.Vendor and Stakeholder ManagementCultivate strategic relationships with technology vendors, negotiate contracts, and secure cost-effective services.Act as a key liaison between IT and executive leadership, effectively communicating strategies, roadmaps, and performance metrics.Budget Oversight and Financial ManagementManage an IT budget, optimizing resource allocation for maximum efficiency and ROI.Oversee IT financial activities, including managed service contracts and strategic procurements, ensuring alignment with business priorities.What You Bring:RequiredBachelor’s degree in Business Administration, Computer Science, or IT. A master's degree is a plus.Minimum of 10 years in complex IT and business environments, with 5+ years in leadership roles.Proven expertise in IT infrastructure, business applications, and technology systems integration in an organization.Demonstrated success in leading teams, managing large-scale projects, and fostering collaboration across departments.Perks and Benefits:Our client offers a comprehensive benefits package and relocation assistance for the selected candidate."
+    },
+    {
+        "job_id": 104,
+        "overview": {
+            "title": "System Support",
+            "area": "in UNITED KINGDOM",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47701-system-support"
+        },
+        "require": {
+            "skills": [
+                "gdpr",
+                "server",
+                "vmware",
+                "itil",
+                "dns",
+                "dhcp",
+                "aws",
+                "devops",
+                "cloud",
+                "cybersecurity"
+            ],
+            "industries": [
+                "technology",
+                "information and internet"
+            ]
+        },
+        "compare": {
+            "compare_name": "iO Associates - UK/EU",
+            "compare_url": "https://jaabz.com/companies/506-io-associates-ukeu"
+        },
+        "details": "Job Title: Systems Support Engineer Type: Permanent  Location: Fully remote Start Date: ASAP  Salary: £35,000 - £40,000 per annum  iO Associates are working with a Health Tech organisation that provides innovative software solutions for healthcare organisations, specialising in improving clinical workflows and collaboration by integrating disparate healthcare IT systems. We are seeking a Systems Support Engineer to join a dynamic Support Team, reporting to the Technical Support Lead. You will provide 1st and 2nd line support for internal applications, infrastructure, and hardware, as well as the company's software solutions for both customers and staff. This role offers an excellent opportunity to build technical skills and work in a collaborative, customer-focused environment.  Key Responsibilities:Provide 1st and 2nd line support to both customers and internal staff through phone, email, and remote desktop platformsManage support tickets, ensuring prioritisation based on risk, impact, and urgency, escalating complex issues when necessaryMonitor system performance and ensure efficient operation of infrastructure (e.g., disk space, memory)Install, configure, and support hardware and software across devices such as PCs, laptops, and mobile devicesTrain staff on IT systems like Microsoft 365 and Atlassian, and maintain up-to-date knowledge base articlesImplement change management processes and contribute to problem investigations and root cause analysisEnsure compliance with GDPR, NHS Data Security, and internal procedures Skills:3+ years of experience in a similar role with a strong focus on troubleshooting and problem-solvingProficiency in Microsoft 365 and Azure AD, with experience in Windows Desktop and Server environmentsHands-on experience with PC, laptop, tablet, and mobile device supportFamiliarity with networking fundamentals (TCP/IP, DNS, DHCP)Knowledge of ITIL and ITSM frameworksStrong communication and teamwork skills, with a flexible and proactive approach to task management Desirable Skills:* Knowledge of server technologies like IIS and virtualisation platforms (e.g., VMware, Hyper-V) * Exposure to cloud platforms such as AWS or Azure * Familiarity with ISO 27001 and ISO 9001/ISO 13485 standards * Interest in cybersecurity and DevOps practices  What's in it for you?25 days of annual leave plus public holidays, with the option to buy/sell additional daysComprehensive benefits package, including professional development opportunities, private health insurance, and moreFlexible working arrangements, with the choice to work remotelyOpportunities for occasional travel to customer sitesIf you're passionate about supporting IT Systems in Healthcare and want to join a dynamic and fast-growing team, get in touch today! A shortlist of profiles will be submitted by Monday 2nd December 2024 so don't hesitate in applying now."
+    },
+    {
+        "job_id": 105,
+        "overview": {
+            "title": "System Linux Administrator",
+            "area": "in SPAIN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47484-system-linux-administrator"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "postgresql",
+                "high availability",
+                "saas",
+                "ha",
+                "interaction design",
+                "ui",
+                "ux",
+                "git",
+                "kubernetes",
+                "aws",
+                "docker",
+                "terraform",
+                "ansible",
+                "grafana",
+                "prometheus",
+                "linux",
+                "cloud",
+                "continuous integration",
+                "infrastructure as code"
+            ],
+            "industries": [
+                "computer and network security"
+            ]
+        },
+        "compare": {
+            "compare_name": "Kaleidos",
+            "compare_url": "https://jaabz.com/companies/6244-kaleidos"
+        },
+        "details": "We defend and believe in Open Source and proof of this is that our main project, Penpot, reflects that.We're convinced that technology isn't neutral.That's why we like to shake things up and go against the status quo .Penpot is the free open-source design tool that allows true collaboration between designers and developers.Penpot is one of the most promising global design tools for interaction design used by hundreds of thousands UX/UI designers, Product designers and web developers across the world.Kaleidos is the company, boosting Penpot.If you're interested in getting a deeper sense of our culture and values, have a look at our website to gain insight into who we are and what we believe in.What do we need?Education can be acquired in many ways, not just through a degree.That's why we don't require specific formal education, but we do expect you to have experience in the following areas: 3+ years of experience in Linux administration & advanced networking .3+ years of experience with Amazon Web Services (AWS) : proven track record in deploying and managing highly available (HA) architectures, multi-region deployments, load balancers, caching solutions, and AWS networking (VPCs, security groups, etc.).Proficiency with Kubernetes & Docker .Background in automating processes : familiarity with tools like Git, GitHub Actions, and CI/CD pipelines to automate deployments and streamline development workflows.Experience with scripting in Python : solid ability to develop and maintain scripts for automation, improving operational efficiency.Solid foundation in managing PostgreSQL databases .Previous experience working with security compliance or performance optimization.Language skills : proficient in spoken and written English B2 level and proficient in spoken and written Spanish (B1 level) .Location: residing within the same time zone CET +/- 2 .Skilled in Infrastructure as Code (IaC) , for example, Terraform (or OpenTofu) & Ansible : capable of designing, implementing, and managing infrastructure as code, adhering to best practices to ensure scalability and consistency.Knowledge in setting up and managing observability solutions using Prometheus and Grafana for real-time monitoring and alerting.Familiarity with SaaS and on-premise products : practical knowledge of managing and deploying applications in both cloud-based and on-premise environments.Experience in improving development environments.Ability to write clear, concise, and useful technical documentation.Demonstrated ability to work collaboratively within a team and provide mentorship to less experienced team members, fostering a culture of growth and learning.Contributions to open-source projects or active involvement in tech communities.What will your work be like?Be part of the Infrastructure Team : helping to maintain and improve our infrastructure.Administer and maintain Linux-based environments , ensuring high availability and performance.Enhance existing deployment pipelines : continuously refine and optimize deployment processes for faster and more reliable releases.Manage and improve monitoring systems : ensure that all monitoring and alerting systems are efficient, allowing for quick detection and resolution of issues.Maintain security and performance standards : regularly review and implement measures to ensure that servers and applications are secure and optimized.Create and maintain technical documentation : produce comprehensive technical documents for internal use and clients, ensuring clarity and precision.Contribute to CI/CD pipelines : help streamline continuous integration and delivery processes, optimizing development environments and workflows.Who will you be working with?At Kaleidos we have several teams: the Community team, the QA team, the Infrastructure team, and the Product team.We're all rowing in the same direction to drive Penpot forward, but this position will be to join the daily day of the Infra team, with Yami and David.What do we offer?Permanent contract .We're looking for someone to stay with us for the long run!Flexible hours .Even better!We all work from 10am-2pm CET .You can work the rest of your hours whenever you want.Whether you're an early bird or a night owl, you'll be in good company!38.5h/week as part of our plan for creating a better work-life balance.100% remote position .We maintain an office in Madrid (Spain), however, attendance at this location is discretionary.You are welcome to work remotely from any location with a reliable internet connection, provided that we share a time zone CET +/- 2 or you may choose to come to the office as often as you want.23 days of paid leave , plus December 24th and 31st, and the possibility to ask for 10 extra non-paid leave days.We're super flexible with your dates, you just need to make sure it's fine with your team.Choose the holiday calendar of where you live or from the headquarters (Madrid).Continuous learning with internal and external training, conferences, and events (as a general rule we usually cover 100% of the cost).You're encouraged to experiment with new best practices!Language classes on the house (eng & span) : classes paid for by the company as part of your work schedule.2 PIWEEKs per year!A PIWEEK is a freeform week-long hackathon where you pause your day-to-day work and focus, either alone or in a team, on a cool project!Penpot was one of the projects born in past PIWEEKs!Elevate your workspace .We provide a budget every 3 years to renew the equipment and after 3 years you can keep the 'old' computer equipment!An environment where your opinion matters .We have a culture of a consensus-driven decision-making process.You'll quickly find yourself being involved in all Kaleidos' things.An open-source company .Our products are open-source and we support the open source environment as much as we can.We're fully committed.Self-organized teams : we believe that providing autonomy and independence is key for personal and collective accountability.Teams at Kaleidos operate internally with very little hierarchy and enjoy the freedom to better organize themselves.Health insurance through flexible compensation (coverage only in Spain).Monthly activities for those who want to, of course, do something fun as a group: ice skating, bowling, archery, kayaking… What is the process like?Send an email to ****** with the subject line 'Linux System Administrator', tell us where you saw the job offer, and don't forget to attach your CV.You will receive a response from us as soon as possible.If your CV meets our requirements, we will invite you to have a 15-mins chat to understand your profile and your desires better.At that point, if we're aligned, we would love you to write a cover letter about your experience and why you're interested in joining Kaleidos.1.5-hour culture interview , to get a sense of how you see our culture, clear up any questions, get to know you more deeply, and for you to also get to know us.1.5 hour technical interview .We'll take this time together to review your projects.The aim is to explore how you approach things, your reasoning, and how you tackle the challenges.1-hour interview with Pablo , our CEO.Consider this step an interview to dive deeper into Kaleidos and ask whatever you'd like!Optional: meet with two people from Kaleidos for a private conversation to ask any questions you may have about the company and the position.Kaleidos is committed to equal opportunities, regardless of race, color, ancestry, religion, sex, origin, sexual orientation, age, citizenship, marital status, family or parental situation, gender identity, disability, or any other protected status.The company values your energy, skills, and desire to be part of the team above all else.All personal data provided by candidates during the application process will be treated with the utmost confidentiality and will only be used for personnel assessment and selection.We are committed to complying with all current legal provisions related to the protection of personal data.By submitting their application, the candidate expressly agrees to the processing of their personal data as set forth above.If candidates wish to rectify or delete their data, they may contact us via email at ****** #J-18808-Ljbffr"
+    },
+    {
+        "job_id": 106,
+        "overview": {
+            "title": "Senior Analyst Logistics Network Strategy",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47419-senior-analyst-logistics-network-strategy"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "vba",
+                "c",
+                "sql",
+                "excel"
+            ],
+            "industries": [
+                "technology",
+                "information and internet",
+                "retail",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Zalando",
+            "compare_url": "https://jaabz.com/companies/26-zalando"
+        },
+        "details": "THE ROLE & THE TEAMThe Long Term Capacity Planning Team is a key pillar of our Network Strategy Team that develops the network design to support our growth strategy. As a Senior Analyst (m/f/d), you will own part of the scope for long-term planning of capacities, network cost models, and important customer-centric KPIs. You build mathematical models, gather inputs, and prepare as well as align outputs with senior stakeholders to trigger strategic decisions and enable impactful actions.Are you ready to join the most exciting logistics fashion platform in Europe?INCLUSIVE BY DESIGNAt Zalando, our vision is to be the starting point for fashion - one that is inclusive by design. We only assess candidates based on qualifications, merit, and business needs. We welcome applications from people of all gender identities, sexual orientations, personal expressions, racial identities, ethnicities, religious beliefs, and disability statuses. We only want to know why you’re great for this role, so please avoid including your picture, age, and marital status in your CV as well.We want to provide you with a great candidate experience. Please feel free to inform us of any accommodations you may need, so we can best support and assist you throughout the hiring process.do.BETTER - our diversity & inclusion strategy https //corporate.zalando.com/en/diversity-inclusionOur employee resource groups https //corporate.zalando.com/en/diversity-inclusion/our-employee-resource-groupsWHY YOU SHOULD BE INTERESTED… You will delve into the challenges of our European logistics network and identify opportunities to further improve and contribute to shaping the future strategy of Zalando’s logistics network.  You will analyze large data sets, structure, set-up and maintain mathematical models that enable long-term planning of our supply chain, logistics network capacities, network cost simulations as well as customer-centric KPIs.  You will take ownership of your assigned scope in the bigger team, prepare and present outcomes and coordinate follow-up with senior stakeholders. WE’D LOVE TO MEET YOU IF… You possess a University degree in economics, business administration, controlling, or similar  You have more than 4 years of relevant post-degree work experience  You have strong analytical thinking, and business acumen and enjoy working with spreadsheets and building models  You have a strong technical background in programming languages such as VBA, Excel, Python/R, or SQL, which is a plus  You have excellent communication skills, written and oral, in English with the ability to engage with senior-level & C-level stakeholders OUR OFFERZalando provides a range of benefits, here’s an overview of what you can expect. Ask your Talent Acquisition Partner to learn more about what we offer. Employee shares program  40% off fashion and beauty products sold and shipped by Zalando, 30% off Zalando Lounge, discounts from external partners  2 paid volunteering days a year  Hybrid working model with 60% (or more) remote per week, actual practice is up to each team to best support their collaboration  Work from abroad for up to 30 working days a year  27 days of vacation a year (for Zalando SE)  Relocation assistance available (subject to prior agreement)  Family services, including counseling and support  Health and wellbeing options (including Gympass)  Mental health support and coaching available Learn all about Zalando and our values here https //jobs.zalando.com/en/?gh_src=22377bdd1us"
+    },
+    {
+        "job_id": 107,
+        "overview": {
+            "title": "IT Systems Administrator and Support Level 2",
+            "area": "in NAMER",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47404-it-systems-administrator-and-support-level-2"
+        },
+        "require": {
+            "skills": [
+                "outlook",
+                "cloud",
+                "powershell",
+                "excel",
+                "powerpoint"
+            ],
+            "industries": [
+                "internet publishing"
+            ]
+        },
+        "compare": {
+            "compare_name": "PaceMate®",
+            "compare_url": "https://jaabz.com/companies/9013-pacemate"
+        },
+        "details": "PaceMate® IT Systems Administrator and Support Level (full-time, 100% remote job)Primary Location: U.S. Job SummaryThe PaceMate® The IT Systems Administrator and Support Level 2 will be a full-time professional who will be responsible for providing technical assistance and support escalations to end-users with computer systems, hardware, or software issues. This role involves responding to escalations from level 1 technicians and guiding them through step-by-step solutions. The Systems Administrator shall assist in implementations and changes to IT systems. Critical thinking and decision making are required to ensure that effective and efficient solutions are deployed. Must be able to evaluate business requirements and make decisions as to the most effective and efficient solutions.PaceMate LIVE ®is the only cardiac remote monitoring platform offering integration with all EHRs and all cardiac device types in one dashboard, providing all patient data live from day one, and enabling intelligent patient prioritization with its unique Auto-Triage™ feature that focuses on the actionable first.Joining the PaceMate® team means becoming a vital part of a groupthat is dedicated to using technology to benefit patients, caregivers, and hospital administrators while driving healthy turnkey solutions that identify lost revenues and inefficiencies.PaceMate® offers full-time employees a robust compensation and benefit package including health and prescription coverage, dental, vision, long-term disability, short-term disability, AD&D, flexible spending account, healthcare savings account, 401k retirement savings, discount program, employee assistance program, financial wellness program, paid time off, legal insurance, hospital indemnity, critical illness, and accident coverage.Essential FunctionsProvide technical support and troubleshooting assistance to level 1 techniciansIndependently diagnose and resolve software, hardware, and network-related issues promptly and effectively. Support and administration of Mac OS, and iPad OS via Microsoft Intune policies and configurations. Triage and escalate complex issues to appropriate IT support teams and follow up on problem resolution as necessary. Document, track, and monitor problems to ensure timely resolution and maintain accurate records of support requests and solutions. Assist in maintaining and updating technical documentation and knowledge base articles for user reference. Collaborate with IT team members to improve systems, procedures, and overall efficiency. Lead training and guidance to end-users on new technologies and applications. Participate in administration of Microsoft Office 365, Intune, Entra and Enterprise applications including Single Sign-on and provisioning. Develop and administer an on-call rotation of IT resources for PaceMate employees, IE call line and email support system for escalated items. Other duties as assignedTechnology Stack Requirements: Bold are requiredWindows 10/11Mac OSOffice 365: Essential for a wide range of office-related tasks and collaborationMS Azure: Microsoft's cloud service - vital for cloud-based solutions and infrastructureMS Intune: Used for device management in an enterprise environment, particularly for managing Windows computer, mobile devices and applicationsProficient with PowerShell scriptingESET A/V: Refers to ESET's antivirus software - crucial for system security and protectionBarracuda: Barracuda's Email Gateway Defense (Email security), & Cloud ArchivingKaseya (VSA, BMS): Tools for remote monitoring and management, and business managementZScaller: Security as a service providing secure access to applications and servicesExperience in the product is highly desirableResponsibilities For Work Environment:Remote position: Requires a dedicated workspace with privacy and a quiet environment due to phone-based supportReliable high-speed internet: A must for seamless remote workSoft skills: Need for a pleasant demeanor, multitasking ability, and staying composed under pressure, as they will be the primary interface for the IT departmentPaceMate will supply all the technical equipment needed for this positionEducation, Training, And Experience RequirementsBachelor’s degree required; science/health-related field is preferred. -or an equivalent combination of education and experience etMinimum 2-3 years’ experience in technical support roles within the cardiac device industry preferredWorking knowledge of cardiac device and remote monitoring best practice experience a strong plus. Excellent written, electronic, and oral communication and presentation skills. Ability to manage multiple priorities, while maintaining attention to detail. Desire to learn and implement new technologies. Experience working effectively within a remote, cross-departmental environment, specifically in a healthcare startup setting preferred. Ability to prioritize tasks and resources, meet deadlines, and be flexible to changing priorities. Excellent computer skills (Microsoft Office Suite, Word, Excel, Adobe PDF, PowerPoint, Outlook, Teams, and Electronic Health Record platforms). Required EquipmentMust have stable, reliable internet access.REPORTING RELATIONSHIPSSupervised by: Director of Technical ServicesSupervises: NoneCompany DescriptionPaceMate® is a pioneering force in cardiac remote monitoring and data management. We’re driven by a mission to modernize digital healthcare and envision a future of connected personalized cardiac care. Since 2015, PaceMate has been simplifying and streamlining device clinic operations with one easy-to-use platform—PaceMateLIVE®. As the industry’s only comprehensive cardiac remote monitoring solution, PaceMateLIVE® uniquely pairs device and EHR data and prioritizes patient care intelligently. Visit PaceMate.com to see how together—We never miss a beat.®About PaceMateRecognized as a Top 100 Healthcare Technology Company by Healthcare Technology Report, PaceMate offers the most comprehensive remote cardiac monitoring solution in the industry. PaceMateLIVE is the only clinical dashboard with user-friendly integrations for all implantable cardiac devices, ambulatory monitors, consumer ECGs, and heart failure products. PaceMate’s Auto-Triage™ prioritizes patients based on clinician-customized standards—not device alerts—resulting in a substantial reduction in alert burden. With the most live connections through EHR-partnered integrations across Epic, Cerner, and athenahealth, PaceMate offers a true, vetted, and validated industry-leading solution for interoperability: ensuring bi-directional data transfer for more accurate reporting, streamlined workflows, and one-click billing. PaceMate’s software-only, concierge on-demand, and full-service offerings deliver a flexible, customized solution for cardiac practices. Visit PaceMate.com to learn how one platform is transforming the future of digital health.Powered by JazzHRVXHgDxEsFt"
+    },
+    {
+        "job_id": 108,
+        "overview": {
+            "title": "Wobot AI - System Engineer - Network Protocols",
+            "area": "in GREATER KOLKATA AREA",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47407-wobot-ai-system-engineer-network-protocols"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "ruby",
+                "perl",
+                "ai",
+                "vpn",
+                "dns",
+                "dhcp",
+                "ui",
+                "ux",
+                "linux"
+            ],
+            "industries": [
+                "technology",
+                "information and internet",
+                "software development",
+                "and technology",
+                "information and media"
+            ]
+        },
+        "compare": {
+            "compare_name": "Wobot AI",
+            "compare_url": "https://jaabz.com/companies/6687-wobot-ai"
+        },
+        "details": "Job Description And Responsibilities Deploy, configure, and maintain edge devices in diverse environments, ensuring they meet performance and operational requirements. Conduct routine system upgrades, firmware updates, and maintenance to enhance security and functionality. Perform system and network troubleshooting to identify and resolve hardware, software, or connectivity issues. Configure and manage secure VPN connections for data transfer between edge devices and central servers. Design and execute benchmarking tests to evaluate the performance of edge devices, networks, and systems under various conditions.Skills Required Strong proficiency in Linux-based systems administration, networking protocols (TCP/IP, DNS, DHCP), and VPN technologies. Knowledge of Python is an advantage. Excellent problem-solving skills, attention to detail, and ability to document processes and findings. Good scripting skills (e.g., shell scripts, Perl, Ruby, Python) Experience with monitoring systemsHow We Work We use Microsoft Teams for daily communication, including standups and team meetings. Our culture values open discussion, ownership, and a founder mindset. We prioritize exceptional design, UI/UX, thorough documentation, detailed to-do lists, and data-driven decision-making. Team bonding is fostered through bi-monthly townhalls, destressing sessions with a certified healer, and biannual company retreats. We offer a fully remote workplace, comprehensive health insurance, attractive equity options for top performers, mental health consultations, company-sponsored upskilling courses, designated growth hours, 40 hours annually for community causes, and access to a financial advisor. Wobot is an Equal Opportunity Employer(ref:hirist.tech)"
+    },
+    {
+        "job_id": 109,
+        "overview": {
+            "title": "IT Helpdesk Engineer",
+            "area": "in MALTA",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47408-it-helpdesk-engineer"
+        },
+        "require": {
+            "skills": [
+                "ios",
+                "wan",
+                "lan",
+                "outlook",
+                "switches",
+                "active directory",
+                "routers",
+                "powershell",
+                "jira",
+                "excel",
+                "powerpoint"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "ARRISE powering Pragmatic Play",
+            "compare_url": "https://jaabz.com/companies/9014-arrise-powering-pragmatic-play"
+        },
+        "details": "DescriptionAbout Us:ARRISE sets the benchmark for service delivery and excellence in the iGaming industry. Playing a key role in the success of its clients, which include Pragmatic Play, a brand relied upon by the world’s biggest online casinos for its cutting-edge products, ARRISE helps to deliver exceptional gaming experiences to millions of players worldwide.Our global team of over 6,000 talented and driven professionals are shaping the future of iGaming. Headquartered in Gibraltar, we have offices spanning Canada, India, the Isle of Man, Latvia, Malta, Romania, Serbia, Bulgaria, and the UAE, and more exciting destinations on the horizon.At ARRISE, we take pride in creating growth opportunities at all levels, constantly investing in our people while welcoming new colleagues and forging strategic partnerships that open new opportunities for success.To achieve this, we bet on ourselves. We know that success is a collective effort, and our team is driven by ambition, collaboration, and a shared commitment to grow and succeed—while embracing every step of the journey.Be part of the future of iGaming with 6,000 ARRISERS! See a job that excites you? Apply now, and our friendly recruitment team will connect with you soon. Your journey starts here!The role:As an IT Helpdesk Engineer you will be the single point of contact for calls and emails from employees working in the Malta Office regarding IT issues and queries. Your day to day will involve 1st and 2nd line customer support including troubleshooting of IT related problems from in-house software to hardware, such as mobile phones, Laptops, PCs and Printers.You will take ownership of user issues, follow up on their status on behalf of the users, and provide timely updates on progress. Throughout, you will maintain a high standard of customer service for all support queries and adhere to established service management principles.Responsibilities:Infrastructure support and maintenance — Active Directory, Office 356, Exchange Online, SharePoint Online, Intune, local area networkSupport of IT purchases and maintain an inventory of IT assets and equipment Log all requests in JiraPush all troubleshooters available towards solving successfully and in an ASAP manner all reported issues coming from customersMaintain a high degree of customer service for all support queries and adhere to all service management principlesProvide basic in-house training in MS Office applications used within the Association (Word, Excel, Outlook, PowerPoint)Publishing support documentation to assist staff with requests for information & provide staff training if requiredArrange for external technical support where problems cannot be resolved in houseRequirements:Fluency in English is essential; knowledge of Maltese is considered an assetProven track record in a Helpdesk, System Administrator, or similar technical roleStrong skills with Office 365, AD Users and Computers are mandatory, PowerShell is a plusWindows, MacOS, iOS experienceExperience with networks (LAN, WAN), routers & switchesFamiliarity with various operating systems and platformsExcellent communication and collaboration skillsWell-organized and problem-solving abilityProactivity and ability to work in a fully remote environmentAdaptability and flexibility"
+    },
+    {
+        "job_id": 110,
+        "overview": {
+            "title": "Database Administrator",
+            "area": "in AUSTRIA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47411-database-administrator"
+        },
+        "require": {
+            "skills": [
+                "mysql",
+                "mariadb",
+                "ios",
+                "android",
+                "paas",
+                "sql"
+            ],
+            "industries": [
+                "information services and technology",
+                "information and media"
+            ]
+        },
+        "compare": {
+            "compare_name": "CLC Digital",
+            "compare_url": "https://jaabz.com/companies/738-clc-digital"
+        },
+        "details": "Looking for your next DBA role, where you can apply your passion for database administration on a daily basis? ❤️‍🔥 Then read on! ⬇️👇🏡 Based in Vienna, our client has 80+ employees across Europe. Established in 2011, they rank among the top 20 PWA mobile sites worldwide and they won the 'best app' contest many years in a row. They offer location-based services, helping users find and publish advertising offers and campaigns that can be used free of charge via their iOS, Android and Web apps.🥷 Currently, they’re looking to hire a Senior/Associate Database Administrator to join their team!🌍 You can be located in either Germany or Austria & you can work 100% remote if you prefer!🔑 What would be your key responsibilities?Basically, as their new DBA, you’ll manage the 🫀 heart of their core product.In particular:You’ll manage MySQL 5.7 and MariaDB (MaxScale) databases for high performance and security.You’ll troubleshoot and optimize database performance.You’ll implement security policies and manage Azure PaaS databases.You’ll conduct capacity planning and ensure data integrity.You’ll document database configurations and procedures.🔍 What are they looking for in this role?3-5+ years of experience as a Database Administrator.Expertise in MySQL and MariaDB (MaxScale) database administration.Strong skills in database performance tuning, optimization and security.Familiarity with Azure PaaS management is beneficial.Proficiency in SQL query optimization and troubleshooting..NET and infrastructure skills would be considered as an advantage.Great work ethic and organization, primarily in a remote setting.💼 What does their benefits package Include for you?Our client promotes an inclusive environment with a flat hierarchy where everyone’s voice is valued and where all contributions are welcomed. Their Vienna office is modern & pet-friendly, but they also provide an option for 100% remote work if that’s your preference.They value work-life balance, with full freedom in work and great team events. They have big referral bonuses, education budgets, and MyClubs access.💰 Annual gross compensation package: depending on your seniority, it can be up to ~70k EUR, or up to ~80-85k EUR for a more senior candidate.If you find this opportunity interesting, and as a good match for your skill-set, apply today!"
+    },
+    {
+        "job_id": 111,
+        "overview": {
+            "title": "Robotic Process Automation (RPA) Administrator",
+            "area": "in UNITED KINGDOM",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46678-robotic-process-automation-rpa-administrator"
+        },
+        "require": {
+            "skills": [
+                ".net",
+                "data analysis"
+            ],
+            "industries": [
+                "hospitals and health care"
+            ]
+        },
+        "compare": {
+            "compare_name": "Harrogate and District NHS Foundation Trust",
+            "compare_url": "https://jaabz.com/companies/5785-harrogate-and-district-nhs-foundation-trust"
+        },
+        "details": "This is an exciting opportunity to join our new and rapidly growing Robotic Process Automation (RPA Team).The team provide an RPA service for the whole organisation, delivering a range of automated processes that supports both clinical and corporate services through system integrations.The RPA Administrator will be responsible for providing administrative support to the RPA Manager for a pipeline of automated processes. Organising meetings and workshops including preparing agendas, circulating and distributing papers Taking notes and minutes of meetings Report, track and coordinate activity plans for each new automation project. Maintaining electronic project documentation, action logs and files Monitoring, progressing and reporting plans and actions with team members and other stakeholders Collate and distribute monthly highlight reports and monthly dashboards for reporting progress of individual project streams Supporting the triage and escalation of RPA issues Responsible for collection, data analysis, validation, and presentation of information, making interpretations from sometimes complex / ambiguous information Preparation of reports, presentations, letters and other documents to a very high standard Provide support to the Waiting List Validation Patient Text Service. Provide general administrative support in a timely way as required by workstream leads Support the delivery of strategic plans and realisation of associated objectives and benefits Provide support and input for projects and ad hoc tasks as requiredHarrogate and District NHS Foundation Trust (HDFT) cares for the population in Harrogate and the local area, as well as across North Yorkshire, Leeds and parts of the North East.At HDFT we provide outstanding care to both our patients and our staff and we value Kindness, Integrity, Teamwork and Equality. If you’re looking for an interesting and rewarding career in the NHS, where you can make a real difference to patients’ lives, HDFT could be the place for you!We Offer ColleaguesA supportive culture so colleagues can bring their whole selves to work.Staff Recognition - as well as regular appraisals, we recognise achievements with our Making a Difference & Team of the Month Awards, along with annual Colleague Recognition Awards. Employee Support and wellbeing – we offer a wide range of staff benefits including an Employee Assistance Programme, counselling service and a fast-track Physiotherapy service. Please NoteDue to high levels of interest, posts may close early if we reach a sufficient number of applicationsVisa sponsorship is only available for certain roles. Please ensure the role you are interested in meets the criteria for a visa before submitting your application. Please also be aware that the Trust does not offer relocation packages for Agenda for Change roles. All job offers are subject to satisfactory pre-employment checks.For further details / informal visits contact: Name: Sarah Whitton Job title: Robotic Process Automation Manager Email address: sarah.whitton@nhs.net Telephone number: 07989 605108Please feel free to contact Sarah Whitton for an informal chat."
+    },
+    {
+        "job_id": 112,
+        "overview": {
+            "title": "IT Specialist (Access Control and Time Management)",
+            "area": "in POLAND",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46767-it-specialist-access-control-and-time-management"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "dhcp",
+                "payroll"
+            ],
+            "industries": [
+                "motor vehicle manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "MAHLE",
+            "compare_url": "https://jaabz.com/companies/4441-mahle"
+        },
+        "details": "Your Contribution Perform configuration (customizing) of KABA time clocks, work as needed to support new and existing functionality, analyze configuration issues.  Troubleshoot issues with Time clocks, network connectivity, end to end time punch tracking, device to server connectivity etc.  Perform Access control configuration and troubleshooting such as Card and / or Biometric authorization configuration utilizing KABA and other devices located all around the world for MAHLE  Participate in project management within the IT HCM area that includes planning and time forecasting for procurement of devices, badges etc.  Identify core issues, root causes by analyzing various incidents such as device downtime events so as to plan work arounds, propose alternative solutions etc.  Assist in Auditing various policies and violations, participate and support TISAX and other such practices that may include access to various MAHLE locations Your Experience & Qualifications Good knowledge in terms of Computer networking such as DHCP, IP & MAC addresses etc.  At least 2+ years of experience in IT support systems  Good knowledge in KABA Time clocks, processes around Time tracking using SAP is a plus  Very Good English skills  Good knowledge in various SAP HCM modules such as Time & Payroll is a plus  Experience in working with Functional, Technical Design & Testing documentation.  Ability to understand requirements, prioritize tasks based on business impact of IT systems. Closing date for applications is 30th November 2024 Our Offering  Attractive salary package (incl. private medical care, Multisport, group insurance, Edenred prepaid cards)  Becoming a member of a fast-growing team in an innovative company with stable market position  Possibility to work for a well-known brand, a leader in Automotive industry whose products are highly recognized worldwide  Relocation bonus for candidates who are based more than 100 km from Wrocław  Online foreign language courses  Referral bonus program  Flexible work schedule and possible working from home solution (home office) We will provide a collaborative environment working on exciting assignments, along with personal & career development opportunities.We encourage you to apply if it feels like a good fit for you or to review our other openings. You may just be the right candidate for this or other role.After inviting you to the recruitment process, the next step will typically be a screening call followed by video or personal Interview(s).For more information about MAHLE and what a career with us looks like for you, click here and to learn more about our foundation owned technology group click here .#TeamMAHLE is diverse – and we see that as a great advantage! We welcome applications with diverse experiences, backgrounds, and identities."
+    },
+    {
+        "job_id": 113,
+        "overview": {
+            "title": "Customer Service Manager (Japanese Speaker)",
+            "area": "in MALAYSIA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46784-customer-service-manager-japanese-speaker"
+        },
+        "require": {
+            "skills": [
+                "sla",
+                "itil",
+                "configuration management"
+            ],
+            "industries": [
+                "it services and it consulting",
+                "technology",
+                "information and media",
+                "and it system training and support"
+            ]
+        },
+        "compare": {
+            "compare_name": "Orange Business",
+            "compare_url": "https://jaabz.com/companies/7646-orange-business"
+        },
+        "details": "Overall CSM ResponsibilityTo have overall responsibility for Quality of Service and Customer satisfaction for all implemented Orange Business Services in-sourced and outsourced services and solutions on assigned customer(s). (measure service provided against defined Service Level Agreements)To be the Malaysia and International customer’s primary point of contact within Orange Business Services, for all Service related issues, with the exception of Incident Management, where the CSM in case of major incidents could act as a secondary escalation point.To proactively identify existing customer needs, and opportunities to grow the customer relationship with Orange. Work with the account team to up-sell Service Management and/or other Orange products and services.To maintain adequate knowledge of Orange Business Services solutions and servicesService Level ManagementThe CSM prepares & manages Service Review Meetings with the customer on a regular basis and issues minutes. Meetings are held on both a monthly and annual basis. Within time and budget constraints, the meeting should be held in person at the customer site.Service Improvement Program (including assistance in handling chronic incidents and incorporating necessary actions from the root cause analysis into the SIP). CSM manages all improvement actions triggered by:Quality Connect Survey (related to any and all functional areas) Customer complaints (including those related to customer invoices)CSM (proactive action identification)Analysis of chronic incidentsThe CSM ensures that:The actions are well defined, have target date and an owner within Orange Business ServicesService Level ManagementProgress is being made on the actions and that action owners provide status on a regular basisThe problem is resolved in the shortest time to achieve customer satisfactionActions logged and managed in Service Improvement Program (SIP) databaseAction status presented by CSM to customer during monthly and annual service review meeting and in between as updates become available.The CSM prepares the monthly customer report (SLA compliance, incidents, SIP status).If the customer has subscribed to Extended Service Delivery, reporting includes SLA & performance reporting as well as report analysis and trending.If the Customer has subscribed to Extended Service Support, incident reporting is included.The CSM requests My Service Space/Oblicore reporting (via Service Request Form) for the customer.CSM reviews any internal root cause analysis (RCA) applicable to their customer, and generates a customer- facing RCA to be communicated to the customer.Any actions resulting from the RCA are included in the customer’s SIP and followed up by the CSMThe CSM ensures the resolution of non-commercial customer queries and escalations, including those related to billing. Commercial queries should be addressed to the Account Manager.Availability ManagementCSM informs the customer in advance of any scheduled maintenance initiated by Orange Business Services which impacts the customer.Change ManagementIf the customer subscribed to Extended Service Support, the CSM handles:Communication: inform customer of Orange scheduled maintenance and communicate regarding customer requested changesChange coordination: CSM enters change requests into Change Management tool (MachX) and monitors progress of the change executionNB: For clear and significant impact changes the CSM is responsible for scheduling, organizing and leading the Customer Advisory Board (CAB).Change ManagementCustomer notification: CSM regularly updates customer during change process and after change implementationReporting: CSM provides monthly reportBilling: CSM to ensure all billable changes are accounted for (NB: if a customer subscribes to VPO Option, the role of Change management would be transferred to VPO)Configuration ManagementCSM ensures that data integrity issues concerning customer information in all systems/tools are corrected.If error is found, CSM should open a Data Integrity Help Desk ticket for correction.CSM provides the customer with up-to-date documentation (including the Customer Operations Guide) which takes into account changes to a Customer’s solution due to organic growth and Moves, Adds & Changes.CSM ensures all up-to-date documentation is posted on GCDR (Global Customer Document Repository), which is available to all Orange Business Services employees.At a minimum, the 5+ required documents should be posted:1: Customer Operations Guide (COG)2: Service Level Agreement (SLA)3: Topology Diagram4: Customer account contacts list5. Customer’s Business Objectives & Risks+: CSA Business Continuity Plan (if CSA is assigned)Financial ManagementHave awareness of overall and service management profitability of their customer. Manage respective customer P&L, if in the scope of SMIS.Continuity ManagementCSM is to organize a backup of his main deliverables towards the customer.Include Service Continuity Plan based on business plans, SLA and risk assessments in the COG (after having been defined and agreed with the customer).Ensure regular tests of Service Continuity plans, where agreed with the customer About youLanguage Skills: Must speaks English and Japanese Technical Skills: good knowledge of Network, IT Services, Mobility, Voice and/or integration solutions and technologiesSoft Skills: good communication, negotiation, presentation, organization skillsCan work independently, shows initiative and proactivityCan work well under pressure and can handle escalations calmly and competently. Additional informationDegree level or equivalent (Business or Science Degree); ITIL certificationCustomer Service and Project Management experienceMinimum of 5 years of work experience in customer-facing organizations within the telecom or IT industryVirtual team management experience good level of practiced technical knowledgeThis is a local role in (country) and any successful applicant from outside (country) will be offered a local package. No mobility/ relocation assistance will be provided. DepartmentCustomer Services & Operations"
+    },
+    {
+        "job_id": 114,
+        "overview": {
+            "title": "Systems Administrator",
+            "area": "in CANADA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46862-systems-administrator"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "google cloud platform",
+                "saas",
+                "dns",
+                "dhcp",
+                "network+",
+                "cloud",
+                "powershell",
+                "slack",
+                "zoom"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Kognitiv Inc.",
+            "compare_url": "https://jaabz.com/companies/7336-kognitiv-inc"
+        },
+        "details": "Kognitiv Inc. seeks to be the best in the Workday® ecosystem in both customer and employee satisfaction. We believe happy employees go hand-in-hand with happy customers. We truly believe that if our employees feel engaged, challenged, and empowered every day, they will provide top-notch service for our customers. We encourage our employees to 'act like an owner' each and every day in the work they do and their contributions to our fast growing organization.We are looking for a proactive and experienced Systems Administrator with minimum 5+yrs of experience to oversee and enhance our IT infrastructure. In this role, you will manage corporate applications, implement security measures, deploy new technologies, and provide technical support. You’ll work closely with internal teams and external partners to ensure our IT systems run smoothly and securely.Key ResponsibilitiesCorporate Application Management: Administer and optimize our suite of corporate applications, monitoring performance and implementing upgrades as needed.Technical Support: Provide timely support and troubleshooting for end users, addressing technical issues to maintain operational efficiency.Technology Implementation: Participate in the evaluation, deployment, and enhancement of new corporate and business unit technologies.Documentation: Develop and maintain clear, detailed documentation for systems, processes, and procedures.Collaboration: Coordinate with business system owners, key vendors, and our outsourced IT Managed Service Provider (MSP) to optimize service delivery.Process Improvement: Continuously refine IT processes and procedures to improve efficiency and user satisfaction.Security and Compliance: Conduct security investigations, support audit and risk management activities, and recommend security enhancements to protect our systems.User Education: Assist in developing training resources and initiatives to enhance end-user knowledge and IT system security.QualificationsBachelor’s degree in Computer Science, Information Technology, or a related field or proven experience in a Systems Administrator or similar role.Strong knowledge of Windows and macOS operating systemsStrong experience on Google Workspace.Experience with Mobile Device Management (MDM) solutions, preferably JumpCloudStrong understanding of networking fundamentals (TCP/IP, DNS, DHCP)Experience administering key cloud applications, such as Okta, Google Workspace, ZScaler or Zero Trust Network Access (ZTNA)SaaS application administration experienceStrong problem-solving skills, attention to detail, effective communication, and the ability to work independently within a fully remote team.Must have skill set -Proficiency working with Google workspaces Zero Trust Network AccessMobile Device Management (MDM)Data lost prevention (DLP)Preferred QualificationsRelevant certifications, such as CompTIA Cloud+, Network+, Security+, or Google CertificationExperience with scripting languages/automation tools (e.g., PowerShell, Python, Zapier)Familiarity with the following applications: JumpCloud, Zoom, Slack, Smartsheet, Google Cloud Platform, Data Loss Prevention (DLP) softwareKognitiv is committed to a transparent and equitable compensation structure. Our decisions on employment offers and compensation levels are based on factors such as skill set, experience, education, market data, internal equity, certifications, geography, and other business and organizational needs. The base pay range considers a wide range of factors, but it's important to note it's not a guarantee. Bonus and incentive eligibility vary by role. For details on our comprehensive benefits package, please visit our careers website at careers.kognitivinc.com/benefits.Kognitiv is an Equal Opportunity Employer. All applicants will receive consideration for employment without regard to age, ancestry, color, family or medical care leave, gender identity or expression, genetic information, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran status, race, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable laws, regulations and ordinances. Kognitiv will consider for employment qualified applicants with arrest or conviction records in a manner consistent with the requirements of the law, including any applicable fair chance law.Applicants for employment in the country in which they are applying (Employing Country) must have work authorization that does not now or in the future require sponsorship of a visa for employment authorization in the Employing Country and with Kognitiv.Candidates who are currently employed by a client of Kognitiv or an affiliated Kognitiv business may not be eligible for consideration.This job postings' application deadline is an estimate, but ultimately the fill date is flexible and the job will remain open until filled. Any updates on deadlines will be communicated through this job posting.Estimated Application Deadline:2025-01-03"
+    },
+    {
+        "job_id": 115,
+        "overview": {
+            "title": "Junior IT Risk Assessment Manager",
+            "area": "in GERMANY",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46985-junior-it-risk-assessment-manager"
+        },
+        "require": {
+            "skills": [
+                "dss",
+                "pci dss",
+                "jira",
+                "confluence"
+            ],
+            "industries": [
+                "financial services"
+            ]
+        },
+        "compare": {
+            "compare_name": "n26",
+            "compare_url": "https://jaabz.com/companies/911-n26"
+        },
+        "details": "About The OpportunityJoin us as a Junior IT Risk Assessment Officer, where you’ll be an essential part of our Information Risk Management (IRM) team, guiding N26 through the evolving world of IT Compliance. We’re setting the standard for innovation and excellence in FinTech compliance, embedding compliance into N26’s culture to ensure that every control, policy, and risk assessment strengthens our position as a leader in the industry. As part of our team, you’ll be at the forefront of building a compliance culture that’s innovative, scalable, and seamlessly integrated into our operations, making compliance a key driver of N26’s competitive advantage.In This Role, You WillContribute to defining and executing our Risk Management & Reporting strategy, with a focus on Information Security. Conduct ICT Risk Assessments on third-party tools and services, supporting N26’s secure and compliant global operations. Collaborate closely with Product Owners, Security Engineers, and third-party vendors to integrate risk assessments into daily workflows. Provide technical oversight on ICT risks, continuously improving the quality and relevance of our controls. Perform quality reviews to ensure adherence to standards and enhance our control environment. Support audits, coordinating actions and evidence gathering to ensure readiness and transparency. What You Need To Be SuccessfulA solid understanding of Information & Communication Technologies (ICT). An action-oriented mindset, with a drive to bring compliance into daily operations. Strong communication skills, with the ability to engage both peers and stakeholders at all levels. Experience in dynamic, technology-driven environments or a fast-paced business like a startup is a plus. Familiarity with SOC reports, ISO 27001, PCI DSS, or related standards is beneficial, especially in a financial services context. SkillsProficiency in Jira, Confluence, and Google Workspace (Docs, Sheets, Slides). An analytical approach to documentation, process evaluation, and security assessments. Strong English language skills; German is a plus. A hands-on mentality, eager to suggest and implement process improvements. What’s In It For YouAccelerate your career growth by joining one of Europe’s most talked about disruptors 🚀. Employee benefits that range from a competitive personal development budget, work from home budget, discounts to fitness & wellness memberships, language apps and public transportation. As an N26 employee you will have access to a Premium subscription on your personal N26 bank account. As well as subscriptions for friends and family members. Vacation days vary depending on your location of work. Additional day of annual leave for each year of service. A high degree of autonomy and access to cutting edge technologies - all while working with a friendly team of peers of diverse nationalities, life experiences and family statuses. A relocation package with visa support for those who need it. Who we areN26 has reimagined banking for today’s digital world. Technology and design empower everything we do and it’s how we are building the global banking platform the world loves to use.We've eliminated physical branches, paperwork, and hidden fees for an elegant digital experience and supreme savings. Giving people the power to live and bank their way is what gets us out of bed in the morning and inspires the work that we do.We are headquartered in Berlin with offices in multiple cities across Europe, including Vienna and Barcelona, and a 1,500-strong team of more than 80 nationalities.Sounds good? Apply now for this position.Equal OpportunitiesWe recognize that our strength lies in our people and the varied perspectives they bring to our workforce. We strive to build talented and diverse teams to drive our business success and empower our people to reach their full potential.We genuinely welcome and encourage applications from people of all backgrounds, cultures, genders, sexual orientations, abilities, neurodiversities, and ages. We're committed to creating an inclusive workspace where everyone feels valued and respected, free from harassment and discrimination. If there's anything you need to make the application process work for you, please let us know by reaching out to candidate.exp@n26.com.Visit our website to learn more about Diversity, Equity, & Inclusion at N26."
+    },
+    {
+        "job_id": 116,
+        "overview": {
+            "title": "IT Support Specialist",
+            "area": "in MEXICO",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46866-it-support-specialist"
+        },
+        "require": {
+            "skills": [
+                "artificial intelligence",
+                "ai",
+                "a+",
+                "blockchain"
+            ],
+            "industries": [
+                "financial services"
+            ]
+        },
+        "compare": {
+            "compare_name": "Félix",
+            "compare_url": "https://jaabz.com/companies/4296-felix"
+        },
+        "details": "About UsFélix is a chat-based platform that enables Latinos in the US to send money home, pioneering remittance services via WhatsApp. We combine Blockchain and Artificial Intelligence to disrupt how remittances are done today and build the future of cross-border payments.By joining Felix you will be part of the most innovative company in the cross-border payment industry. We recently received investment from top VCs from Silicon Valley, Europe, and Latam, as well as we won Blockchain and AI innovation and application awards at the Wharton Business School. You will be joining the journey to build the financial platform and become the companion for all Latinos in the United States!About The RoleWe are now seeking an organized and proactive IT Support Specialist to join our fully remote, distributed team. This role is crucial for maintaining smooth operations across our organization, which primarily relies on Mac devices with some Windows systems. The ideal candidate will be experienced in remote IT support, knowledgeable about managing device and user provisioning, and skilled at troubleshooting a range of technical issues.You will be responsible for supporting our distributed workforce by managing user onboarding and offboarding, responding to IT support requests, and maintaining our IT infrastructure. You’ll also help ensure that our systems remain secure and compliant by monitoring alerts and providing assistance with any security-related issues. This is an excellent opportunity for someone who enjoys tackling diverse IT challenges and supporting a remote-first environment.ResponsibilitiesUser Provisioning and Management: Set up new user accounts, provision devices, and ensure all tools are configured for new hires using Rippling as the Mobile Device Management (MDM) solution and Google Workspace as our Identity Provider (IDP).Onboarding and Offboarding: Lead the technical onboarding for new team members, providing guidance on device setup and software usage. Manage the offboarding process to ensure secure termination of accounts and retrieval or deactivation of devices.Technical Troubleshooting: Diagnose and resolve hardware and software issues for Mac and Windows users, addressing concerns such as lost passwords, software malfunctions, and connectivity issues.Device and Security Management: Oversee device compliance and monitor antivirus alerts, ensuring our systems are secure and devices remain up-to-date and protected against threats.User Support: Provide day-to-day support via our ticketing system, resolving issues efficiently and maintaining high levels of customer satisfaction.Documentation: Maintain accurate documentation of processes, including IT procedures for onboarding/offboarding, troubleshooting guides, and security protocols.RequirementsExperience: 2+ years of experience in IT support, preferably in a remote or distributed work environment.Technical Skills:Proficiency in managing MacOS and Windows environments.Experience with Google Workspace as an Identity Provider (IDP).Familiarity with Rippling or other MDM solutions.Security Awareness: Knowledge of antivirus solutions, monitoring alerts, and maintaining device compliance.Customer Service Skills: Strong communication skills, with the ability to work efficiently with end-users to resolve technical issues remotely.Problem-Solving Skills: Ability to troubleshoot and resolve technical issues across various platforms and devices.Organization: Capable of managing multiple tasks, prioritizing effectively, and documenting processes thoroughly.Additional Certifications (preferred but not required): CompTIA A+, Google IT Support Professional Certificate, or related IT support certifications.What We OfferCompetitive salaryInitial stock options grantAnnual performance bonusHealth, dental, and vision plans Fully remote work environmentContinuous learning opportunities Unlimited PTOPaid parental leaveEmpowering opportunities for growth in a dynamic entrepreneurial environmentEqual Opportunity EmployerAt Félix, we are committed to providing equal employment opportunities to all qualified employees and applicants without regard to race, religion, nationality, sex, sexual orientation, gender identity, age, or disability. This policy applies to all terms and conditions of employment, including recruitment, hiring, placement, promotion, training, compensation, benefits, and termination.Want to learn more about our privacy practices? Check out our Privacy Policy."
+    },
+    {
+        "job_id": 117,
+        "overview": {
+            "title": "Senior IT Manager, Atlassian (m,f,x)",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46984-senior-it-manager-atlassian-mfx"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "groovy",
+                "saas",
+                "cloud",
+                "jira",
+                "confluence",
+                "technical expertise"
+            ],
+            "industries": [
+                "manufacturing",
+                "consumer services",
+                "and food and beverage services"
+            ]
+        },
+        "compare": {
+            "compare_name": "HelloFresh",
+            "compare_url": "https://jaabz.com/companies/693-hellofresh"
+        },
+        "details": "The RoleHelloFresh is seeking a highly motivated and experienced Senior Atlassian Cloud Engineer to optimize our Atlassian tools and processes. You will be responsible for managing our Atlassian cloud instance, ensuring its performance, security, and scalability. You will work closely with stakeholders across the organization to understand their needs and implement solutions that improve efficiency and productivity.IT plays an important role in everything we do at HelloFresh, our portfolio spans three pillars that work as one cohesive unit to enhance our technology stack. Through exploration of emerging technologies and automating existing solutions, we are continually optimizing and reducing costs to support our ambitious growth.The IT Services Team manages a robust portfolio of 100+ SaaS tools and applications, all the while ensuring compliance and cost efficiency are top of mind by making data driven decisions to support our long-term orientation.What You’ll DoManage and maintain our Atlassian cloud instance (Jira, Confluence, Jira Service Management), among others, monitoring performance and ensuring optimal cost-efficiency.Implement and enforce Atlassian best practices , standards and security.Demonstrated ability to plan and deliver complex IT projects, adapting swiftly to evolving business needs.Develop and maintain integrations with other systems using APIs Deliver innovative, long-term and scalable solutions with scripting and solution design skills.Deliver exceptional customer support and technical expertiseStay on top of the latest Atlassian technologies, changes, trends and challenges.What You'll BringProven experience managing a large-scale Atlassian cloud instanceStrong understanding of Jira, Confluence, and Jira Service ManagementExperience with Rest API integration and automationProficiency in scripting languages (e.g., Python, Groovy).Strong problem-solving and analytical skillsAtlassian Professional Certifications (ACP-120, organization administration) are a plusWhat We OfferJoin one of Europe's fastest-growing tech powerhouses in a dynamic phase of expansion.Immerse yourself in a diverse global community of 90+ nationalities.Enjoy a competitive compensation package that goes beyond the norm, with perks like a HelloFresh- subsidized Pension Scheme , Berlin relocation support, and a Hybrid working model.Elevate your lifestyle with exclusive discounts on your weekly HelloFresh box and office meals.Plus, we've got your well-being covered with mental health support, transportation perks, and working-parent-friendly benefits. From our 24/7 gym access ,wellbeing platforms like Headspace and Spill , to sabbatical leave options a, HelloFresh is not just a workplace; it's a lifestyle of perks and possibilities!About HelloFreshHelloFresh is on a mission to change the way people eat, forever!Since our 2011 founding in Europe’s vibrant tech hub, Berlin, we’ve become the world's leading meal kit provider, delivering to over 4.2 million households worldwide in 14 countries across 3 continents.Our Engineering, Data, Product and Security teams are located in Berlin and New York and are critical to what we do. From procurement tools to conversion rate optimization, live pricing tools, payment services and add-on upselling features, we work on a wide variety of challenging problems. The result is a high output where we constantly build and release features and engines that make our business thrive, allowing us to deliver real financial impact.Our more than 17,000 employees from over 70+ nationalities are the heart and soul of our diverse, fast-paced and dynamic environment where innovation and smart, fast action is encouraged.We will encourage you to make an immediate impact in your area of work as well as empower you to grow your career with us.You can get a taste of what we've been working on by checking out our tech blog.Are you up for the challenge?Please submit your complete application below including your salary expectations and earliest starting date.After submitting an application our team will review this and get back to you within 5 business days.For insight into our interview process take a look at our recent post here.We are HelloFreshAt HelloFresh we embrace and welcome diversity and we currently employ over 7,000 individuals globally who contribute to this. We employ individuals based on their ability to perform a job rather than on the basis of their: race, national origin, color, caste, social origin or position, gender, gender expression, sexual orientation, religion, age, disability, political opinion, marital status or any other characteristic. We encourage everyone to apply and will give everyone equal consideration. We are an equal opportunity employer – everyone is welcome at our table.JR102409"
+    },
+    {
+        "job_id": 118,
+        "overview": {
+            "title": "Database Administrator (DBA)",
+            "area": "in SERBIA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/46872-database-administrator-dba"
+        },
+        "require": {
+            "skills": [
+                "mysql",
+                "postgresql",
+                "oracle",
+                "server",
+                "high availability",
+                "windows server",
+                "saas",
+                "aws",
+                "linux",
+                "cloud",
+                "sql",
+                "spark"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "BillingPlatform",
+            "compare_url": "https://jaabz.com/companies/6941-billingplatform"
+        },
+        "details": "DBABillingPlatform is an industry-leading, fast-growing SaaS company. Our award-winning, cloud-based revenue lifecycle management platform is leveraged by leading global enterprises to automate and streamline the entire quote-to-cash process. At BillingPlatform, our employees are our most valuable asset, and we believe deeply in a culture of collaboration, accountability, innovation, and transparency. We seek bright, enthusiastic, and creative professionals looking to be part of our incredible team focused on challenging the status quo and driving transformational value to customers.Backed by leading private equity firms, FTV Capital and Columbia Capital, we have achieved remarkable industry recognition for growth including being listed for four consecutive years on Deloitte’s Technology Fast 500™ list of fastest growing technology companies and ranked on the Inc 5000 list for three years running. Our ability to innovate market-leading solutions has been validated by all major industry analyst firms, including being recognized as the Leader in Forrester’s “The Forrester Wave™: SaaS Recurring Billing Solutions,” earning the highest overall rating in the MGI 360™ Ratings Report for Agile Billing, ranked as the Overall Leader and an “Exemplary Vendor” in Ventana Research’s Subscription Management Value Index report, and positioned as the Leader in Quadrant Knowledge Solutions SPARK Matrix™ Report for Subscription and Billing Management. We were also honored by Best in Biz Awards for the fourth consecutive year and by SIIA as the Best Subscription Billing Solution in the 2023 CODiE awards. To learn more about us, visit billingplatform.com.DescriptionBillingPlatform is looking for a skilled Database Administrator (DBA) with a strong background in Oracle and a proactive, solutions-driven mindset. This role requires someone with excellent problem-solving abilities who can quickly analyze systems, troubleshoot functionality, and implement effective solutions. Key responsibilities include designing and developing new features, reviewing and optimizing existing code, and executing proposed improvements to enhance system performance.Responsibilities:Build database systems of high availability and quality depending on each end user’s specialized roleDesign and implement database in accordance to end users' information needs and viewsUse high-speed transaction recovery techniques and backup dataMinimize database downtime and manage parameters to provide fast query responsesProvide proactive and reactive data management support and training to usersDetermine, enforce, and document database policies, procedures, and standardsPerform tests and evaluations regularly to ensure data security, privacy, and integrityMonitor database performance, implement changes, and apply new patches and versions when requiredProven working experience as a DBAHands-on experience with database standards and end-user applicationsExcellent knowledge of data backup, recovery, security, integrity, and SQLFamiliarity with database design, documentation, and codingPrevious experience with DBA case tools (frontend/backend) and third-party toolsProblem-solving skills and ability to think algorithmicallyQualifications:Bachelor’s degree in computer science or a related fieldOracle certifications preferredExperience with Linux and Windows Server environmentsExtensive experience with database technologies (MySQL, MS SQL, PostgreSQL Oracle, MongoDB)Experience with cloud services (AWS, Microsoft Azure) a plusWhat to expect:Join a team engaged in impactful global initiativesPlay a key role in a growing SaaS company that values personal growth, accountability, and teamworkExperience a culture of open collaboration and proactive problem-solvingFully remote positionCompetitive compensationBillingPlatform provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state or local law."
+    },
+    {
+        "job_id": 119,
+        "overview": {
+            "title": "Senior Linux System Administrator",
+            "area": "in SAN FRANCISCO BAY AREA",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/46876-senior-linux-system-administrator"
+        },
+        "require": {
+            "skills": [
+                "san",
+                "aws",
+                "linux"
+            ],
+            "industries": [
+                "higher education",
+                "education administration programs",
+                "and education"
+            ]
+        },
+        "compare": {
+            "compare_name": "Blackstone Talent Group",
+            "compare_url": "https://jaabz.com/companies/5661-blackstone-talent-group"
+        },
+        "details": "Senior Linux Systems Administrator Position Details:Location: Oakland, CA (100% Remote) Must Live In CA Type: 6 Month Contract (Can Be Extended)Must have GC or USC or H4 or H1 or TN Visas ONLY (No OPT/EAD)Pay Rate: $65-78W2Our client is one of the largest and most acclaimed institutions of higher learning in the world, is dedicated to excellence in teaching, research and public service. They are the headquarters to the 10 campuses, six academic medical centers and three national laboratories and enrolls premier students from California, the nation and the world.Job Responsibilities:Deploy AWS SSM agent to all Linux hostsGet all Linux hosts setup and working with AWS patch managerTest and roll out AWS patch manager to all Linux hostsRequired skills:8+ years of RedHat Linux OS administration experience (required)Experience performing RHEL OS Patching (required)AWS EC2 experience (preferred)AWS patch manager experience (preferred)Expert on RHEL OS patchingExpert on AWS patch managerSr. Level RHEL administration skillsBlackstone Talent Group is a division of Blackstone Technology Group, a global IT services and solutions firm that implements technological solutions across commercial industry verticals and the US Federal Government. Blackstone’s global talent augmentation practice was founded in 1998. Blackstone Talent Group has offices in San Francisco, Denver, Houston, Colorado Springs, and Washington, DC. We specialize in providing clients the best talent across a variety of industries and sectors."
+    },
+    {
+        "job_id": 120,
+        "overview": {
+            "title": "IT Analyst Full-Time (Oil & Gas)",
+            "area": "in GREATER HOUSTON",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46994-it-analyst-full-time-oil-gas"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "devops",
+                "cloud",
+                "scrum",
+                "blockchain"
+            ],
+            "industries": [
+                "oil and gas"
+            ]
+        },
+        "compare": {
+            "compare_name": "Oxy",
+            "compare_url": "https://jaabz.com/companies/5618-oxy"
+        },
+        "details": "Oxy is an international energy company with assets primarily in the United States, the Middle East andNorth Africa. We are one of the largest oil producers in the U.S., including a leading producer in the Permian andDJ basins, and offshore Gulf of Mexico. Our midstream and marketing segment provides flow assurance andmaximizes the value of our oil and gas. Our chemical subsidiary OxyChem manufactures the building blocks forlife-enhancing products. Our Oxy Low Carbon Ventures subsidiary is advancing leading-edge technologies andbusiness solutions that economically grow our business while reducing emissions. We are committed to using our global leadership in carbon management to advance a lower-carbon world. Visit oxy.com for more information.Oxy strives to attract and retain talented employees by investing in their professional development and providing rewarding opportunities for personal growth. Our goal is to meet the highest employer standards by ensuring the health and safety of our employees, protecting the environment, and positively impacting our communities where we do business.DescriptionThe pace of technology change has never been this fast before and will never be this slow again.  As a result, Oxy is forming a new team to address emerging technologies like Virtual Reality, Drones, Cloud, IoT and Blockchain. Ideal candidates will… Have a passion for technology, being current on and understanding the latest IT trends  Use design thinking to form strategies and create roadmaps for how best to incorporate the latest technologies into the work place  Be able to present complex topics to senior leaders in an easy to understand way  Have creative approaches to how best to leverage technology  Will have a good grasp of Scrum, Lean, DevOps, Kanban  Will have a software development background with experience utilizing tools like .NET, Python, R-Script, ASP, etc … QualificationsQualifications BS or MS degree in Computer Science (CS), Management Information Systems (MIS), Computer Engineering (CE), Mathematics or Electrical Engineering (EE)  Must have a graduation date of December 2024 – May 2025  Must maintain a cumulative GPA of 3.0 on 4.0 scale  Excellent (and demonstrated ) written and oral communication, interpersonal, time management, multi-tasking, and analytical skills  Team player and able to interact with employees at all levels of the organization Location Houston, Texas Benefits Competitive salary  Begin investing to your 401(K) and Retirement on your first day with combined 14% company matching  Relocation Assistance and/or fully-furnished Corporate Housing provided, if applicable  9/80 Work Schedule. Enjoy a 3-day weekend every other week! ]  Hybrid work schedule  Pregnancy/Bonding Leave and Family Care Leav e JobInformation TechnologyPrimary LocationUnited States-Texas-HoustonOrganizationOPCScheduleFull-time"
+    },
+    {
+        "job_id": 121,
+        "overview": {
+            "title": "IT Service Desk Technician or Analyst (York)",
+            "area": "in UNITED KINGDOM",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47028-it-service-desk-technician-or-analyst-york"
+        },
+        "require": {
+            "skills": [
+                ".net",
+                "sam"
+            ],
+            "industries": [
+                "hospitals and health care"
+            ]
+        },
+        "compare": {
+            "compare_name": "York and Scarborough Teaching Hospitals NHS Foundation Trust",
+            "compare_url": "https://jaabz.com/companies/1873-york-and-scarborough-teaching-hospitals-nhs-foundation-trust"
+        },
+        "details": "Due to internal promotion we have an exciting gateway opportunity for a dynamic individual to join us as an Analyst on our IT Service Desk who provide first line support to NHS Staff at York & Scarborough Trust.You will be joining a dedicated and hardworking team that is the first point of contact for a diverse network of 10,000 NHS users covering multiple Health Service locations throughout York and Scarborough.The NHS is committed to offering learning and development opportunities for all employees. No matter where you start within the NHS, you will have access to extra training and be given every chance to progress within the organizationThe post is 37.5 hours per week between 8-5 Mon-Fri based at our offices in York. Appointment to a band 3 IT Service Desk Technician or band 4 IT Service Desk Analyst role depending on experience and skills. Band 3 IT Service Desk Technician role is a development role and a great opportunity to gain all required skills. After achieving all KPIs you will become a band 4 IT Service Desk Analyst.The main duty is providing a first line IT helpdesk service to NHS staff, this will involve:Receiving user contacts into the desk via telephone or e-mail. Recording the details of these contacts into the helpdesk call logging tool.Attempting to provide resolutions to a wide variety of technical faults ranging from simple password resets to more complex and novel incidents that cover multiple internal and external IT systems.Following established incident management procedures.Maintain working relationships with technical teams across multiple sites.Challenge & Improve on established incident management procedures.Investigate complex problems and identify possible solutions.Produce and update knowledge & training documentation.Being in regular contact with users of varying levels of IT literacy, and also with technical colleagues within the department, and other IT helpdesks.The ability to keep calm and work under pressure is essential in order to efficiently handle peaks in demand, and reassure users their problem will be dealt with.Successful candidates will ideally have at least 1 years’ experience in an IT Support or Customer Service environment, where they are primarily dealing with people via telephone and e-mail.Our benefitsWe offer a range of benefits to support our staff including: Access to the NHS Pension Scheme, providing generous benefits upon retirement, as well as a lump sum and pension for dependants 27 days holiday rising to 33 days (depending on NHS Trust service) A variety of different types of paid and unpaid leave covering emergency and planned leave Confidential advice and support on personal, work, family and relationship issues, 24/7, from our Employee Assistance Programme NHS Car Lease scheme and Cycle to Work scheme An extensive range of learning and development opportunities Discounts on restaurants, getaways, shopping, motoring, cinema and finance from a range of providers A generous relocation package of up to 30% of salary (capped at £18k) to support with relocation expenses. For hard to fill positions where relocation would be an expectation to undertake the role fully. If you would like to discuss a potential relocation package, please speak to the recruiting department/managerFor further information on the fantastic range of benefits we offer please visit the Trust's dedicated Staff Benefits pages.For further details / informal visits contact: Name: Sam Coombs Job title: Service Operations & Transition Manager Email address: sam.coombs3@nhs.net"
+    },
+    {
+        "job_id": 122,
+        "overview": {
+            "title": "VMware Administrator",
+            "area": "in SPAIN",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47031-vmware-administrator"
+        },
+        "require": {
+            "skills": [
+                "openstack",
+                "vmware",
+                "virtualization",
+                "nutanix",
+                "vcenter",
+                "esxi",
+                "vdi",
+                "kubernetes",
+                "docker"
+            ],
+            "industries": [
+                "software development",
+                "computer and network security",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "GMV",
+            "compare_url": "https://jaabz.com/companies/183-gmv"
+        },
+        "details": "If the washing machine program is the only one you can’t figure out.... Your place is with us!We are expanding our IT teams to take on projects focused on implementing and managing virtualization solutions, primarily using VMware.We´ll get to the point; we'll tell you what's not on the web. If you want to know more about us go to GMV website.WHAT CHALLENGE WILL YOU BE TAKING ON?In our team, you will be involved in the design and deployment of virtualized environments to support the company's operational needs. Your main responsibilities would include:Managing and monitoring virtual resources to ensure optimal performance.Providing technical support and troubleshooting issues related to virtualization.Evaluating and recommending other virtualization technologies to complement and improve the existing infrastructure.Administering VDI environments.Project support and Level 2 support for tickets related to virtualizationWHAT DO WE NEED IN OUR TEAM?For this position, we are looking for virtualization experts with training and interest in:VMware ESXi / vCenterVMware Horizon ViewProxmoxNutanix, OpenStack, KVMDocker/KubernetesVeeam Backup / NakivoWHAT DO WE OFFER?🕑 Hybrid working model and 8 weeks per year of teleworking outside your usual geographical area.💻 Flexible start and finish times, and intensive working hours Fridays and in summer.🚀 Personalized career plan development, training and language learning support.🌍 National and international mobility. Do you come from another country? We can offer you a relocation package.💰 Competitive compensation with ongoing reviews, flexible compensation and discount on brands.💪Wellbeing program: Health, dental and accident insurance; free fruit and coffee, physical, mental and financialhealth training, and much more!⚠️ In our recruitment processes you will always have telephone and personal contact, face-to-face or online, with our talent acquisition team. In addition, bank transfers and bank cards will never be requested. If you are contacted through any other process, please write to our team at privacy@gmv.com❤️We promote equal opportunities in recruitment, and we are committed to inclusion and diversity.WHAT ARE YOU WAITING FOR? JOIN USIf you have any questions please do not hesitate to contact Sandra Bravo Crespo, in charge of this vacancy.Sandra Bravo Crespo"
+    },
+    {
+        "job_id": 123,
+        "overview": {
+            "title": "IT Specialist (Data Management)",
+            "area": "in SOUTH AFRICA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47033-it-specialist-data-management"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "oracle",
+                "c++",
+                "c",
+                "storage",
+                "linux",
+                "sql"
+            ],
+            "industries": [
+                "government administration"
+            ]
+        },
+        "compare": {
+            "compare_name": "U.S. Department of the Interior",
+            "compare_url": "https://jaabz.com/companies/3488-us-department-of-the-interior"
+        },
+        "details": "Help HelpDutiesServes as a member of a team responsible for the planning, development, implementation, and administration of critical systems and system components.Develops requirements for system acquisition, installation, configuration, upgrade, and integration of database software, storage systems, and operating systems.Uses industry standard query languages to develop queries and scripts that produce standard and specialized reports.Provides technical support to database users and developers on account access procedures.Documents, monitors, and administers backup systems and performs recovery procedures when required.Prepares database documentation in accordance with policy and standards. Documentation may include functional descriptions, systems configuration diagrams, maintenance procedures, test and implementation plans, cost analysis, performance analysis, specifications documents, contingency and disaster recovery plans, and standard operating procedures.Help HelpRequirementsConditions of EmploymentYou must be a U.S. Citizen or U.S. National.You must be suitable for federal employment, determined by a background investigation.You must submit a resume and supporting documentation (see Required Documents).You must submit eligibility documents for veterans consideration (see Required Documents).You must meet any minimum education and/or experience requirements (see Qualifications).You may occassionaly be required to work overtime.QualificationsBASIC REQUIREMENT:Experience must Be IT Related; The Experience May Be Demonstrated By Paid Or Unpaid Experience And/or Completion Of Specific, Intensive Training (for Example, IT Certification), As Appropriate. For All Positions Individuals Must Have IT-related Experience Demonstrating Each Of The Four Competencies Listed Below: Attention to Detail - Is thorough when performing work and conscientious about attending to detail. Customer Service - Works with clients and customers (that is, any individuals who use or receive the services or products that your work unit produces, including the general public, individuals who work in the agency, other agencies, or organizations outside the Government) to assess their needs, provide information or assistance, resolve their problems, or satisfy their expectations; knows about available products and services; is committed to providing quality products and services. Oral Communication - Expresses information (for example, ideas or facts) to individuals or groups effectively, taking into account the audience and nature of the information (for example, technical, sensitive, controversial); makes clear and convincing oral presentations; listens to others, attends to nonverbal cues, and responds appropriately. Problem Solving - Identifies problems; determines accuracy and relevance of information; uses sound judgment to generate and evaluate alternatives, and to make recommendations.ADDITIONAL REQUIREMENT: In addition to meeting the basic requirement, you must also meet the qualifications below. In order to be rated as qualified for this position, the HR Office must be able to determine that you meet the specialized experience requirement - this information must be clearly supported in the resume.GS-12: Specialized Experience: One year of specialized experience comparable in scope and responsibility to the GS-11 grade level in the Federal service or its non-Federal equivalent that included experience in 3 out of 4 areas: Insall and configure database software and/or operating systems; utilize multiple programming and coding languages such as Standard Query Languages (SQL), Python, C++ to develop queries and scripts; provide technical support to database users and/or developers; and develop and maintain applications on operating systems such as OpenVMS, Oracle, and Linux.Experience refers to paid and unpaid experience, including volunteer work done through National Service programs (e.g., Peace Corps, AmeriCorps) and other organizations (e.g., professional; philanthropic; religious; spiritual; community, student, social). Volunteer work helps build critical competencies, knowledge, and skills and can provide valuable training and experience that translates directly to paid employment. You will receive credit for all qualifying experience, including volunteer experience.You must meet all Eligibility and Qualification requirements, including any selective placement factors if applicable, by 12/02/2024.EducationThis position does not allow substituting education for experience.Additional informationYou may be required to serve an initial probationary period. Current, permanent Federal employees who are selected from this announcement may be required to serve a probationary period.Reclamation has determined that the duties of this position are suitable for telework and you may be allowed to telework with supervisory approval.If otherwise eligible and qualified, you may be offered a recruitment or relocation incentive. The decision to offer an incentive will be made on a case-by-case basis and is neither promised nor guaranteed. For information visit: Recruitment Incentive or Relocation Incentive.If otherwise eligible and qualified, you may request consideration for a Superior Qualifications Appointment. For information, visit: OPM Fact Sheet.Related non-Federal experience or related experience as retired members of the uniformed services may be credited towards computing entitlement to leave accrual, at managerial discretion, providing that experience meets certain criteria. This provision allows new employees to earn annual leave at a higher rate than would otherwise be allowed. (5 Code of Federal Regulations, 630). For additional information, please visit: Creditable Service for Annual LeaveDOI uses E-Verify to confirm the employment eligibility of all newly hired employees. To learn more about E-Verify, including applicant rights and responsibilities, please visit https://www.e-verify.gov/This position is designated as a MODERATE RISK Public Trust position. It requires a fully completed and favorably adjudicated Public Trust Suitability Background Investigation (T2S or T2RS or equivalent) that is current (within the last 5 years). This is a condition of employment.Male applicants born after December 31, 1959 must certify registration with the Selective Service System or that the applicant is exempt from having to do so under the Selective Service Law. Go to: https://www.sss.govThis is a non-bargaining unit position.Additional vacancies may be filled using this job announcement.Reasonable Accommodation (RA) Requests: If you believe you have a disability (i.e., physical or mental), covered by the Rehabilitation Act of 1973 as amended that would interfere with completing the USA Hire Competency Based Assessments, you will be granted the opportunity to request a RA in your online application. Requests for RA for the USA Hire Competency Based Assessments and appropriate supporting documentation for RA must be received prior to starting the USA Hire Competency Based Assessments. Decisions on requests for RA are made on a case-by-case basis. If you meet the minimum qualifications of the position, after notification of the adjudication of your request, you will receive an email invitation to complete the USA Hire Competency Based Assessments, based on your adjudication decision. You must complete all assessments within 48 hours of receiving the URL to access the USA Hire Competency Based Assessments, if you received the link after the close of the announcement. To determine if you need a RA, please review the Procedures for Requesting a Reasonable Accommodation for Online Assessments here.Read more Help Help A career with the U.S. government provides employees with a comprehensive benefits package. As a federal employee, you and your family will have access to a range of benefits that are designed to make your federal career very rewarding. Opens in a new windowLearn more about federal benefits.Review our benefitsEligibility for benefits depends on the type of position you hold and whether your position is full-time, part-time or intermittent. Contact the hiring agency for more information on the specific benefits offered.How You Will Be EvaluatedYou will be evaluated for this job based on how well you meet the qualifications above.Category rating and selection procedures will be used to evaluate applications from this announcement. If an applicant meets the basic qualification requirements, his/her on-line responses to the vacancy assessment questionnaire will be used to determine the quality and extent of his/her experience, education, training, etc., for placement in one of the following categories: 1) Best Qualified, and 2) Qualified. Qualified candidates will be assigned a numerical score on a scale of 70-100. The Category Rating Process does not add veterans' preference points or apply the 'rule of three' but protects the rights of Veterans by placing them ahead of non-preference eligibles within each quality category. Veterans' preference eligibles who meet the minimum qualification requirements and who have a compensable service-connected disability of at least 10 percent will be listed in the highest quality category (except in the case of scientific or professional positions at the GS-09 level or higher).You Will Be Evaluated Based On How Well You Meet The Qualifications Listed In This Vacancy Announcement. Your Qualifications Will Be Evaluated Based On Your Application Materials (e.g., Resume, Supporting Documents), Your Responses On The Application Questionnaire, And Your Responses To All Assessments Required For This Position. You Will Be Assessed On The Following Competencies (knowledge, Skills, Abilities, And Other Characteristics):AccountabilityAttention to DetailCustomer ServiceDatabase AdministrationDatabase Management SystemsDecision MakingFlexibilityInfluencing/NegotiatingIntegrity/HonestyInterpersonal SkillsLearningReading ComprehensionReasoningSelf-ManagementStress ToleranceTeamworkTechnical CompetenceThe USA Hire Assessment includes a cut score based on the minimum level of required proficiency in critical general competencies. You must meet or exceed the cut score to be considered. You will not be considered for the position if you score below the cut score or fail to complete the assessment. Overstating your qualifications and/or experience in your application materials or application questionnaire may result in your removal from consideration. Cheating on the assessment may also result in your removal from consideration.The application questionnaire can be previewed here: https://apply.usastaffing.gov/ViewQuestionnaire/12610956Applicants who apply under this job opportunity announcement agree to have their application, associated documents and applicable personal information shared with other Bureaus/Offices within the Department of the Interior (DOI) who have vacancies with the same occupational series, grade, full performance level and in the same geographic location(s). Applying to this announcement does not replace the need to apply to other job opportunity announcements for which you wish to receive consideration. You may choose to opt in of having your information shared with other agencies when applying for this position. If an agency requests a copy of a certificate you are on, you will be notified."
+    },
+    {
+        "job_id": 124,
+        "overview": {
+            "title": "Senior Project & Business Process Analyst - Digital PMO",
+            "area": "in CANADA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47038-senior-project-business-process-analyst-digital-pmo"
+        },
+        "require": {
+            "skills": [
+                "itil",
+                "data visualization",
+                "data analysis"
+            ],
+            "industries": [
+                "hospitals and health care"
+            ]
+        },
+        "compare": {
+            "compare_name": "University Health Network",
+            "compare_url": "https://jaabz.com/companies/1816-university-health-network"
+        },
+        "details": "Company DescriptionThe University Health Network, where “above all else the needs of patients come first”, encompasses Toronto General Hospital, Toronto Western Hospital, Princess Margaret Cancer Centre, Toronto Rehabilitation Institute and the Michener Institute of Education. The breadth of research, the complexity of the cases treated, and the magnitude of its educational enterprise has made UHN a national and international resource for patient care, research and education. With a long tradition of ground breaking firsts and a purpose of “Transforming lives and communities through excellence in care, discovery and learning”, the University Health Network (UHN), Canada’s largest research teaching hospital, brings together over 16,000 employees, more than 1,200 physicians, 8,000+ students, and many volunteers. UHN is a caring, creative place where amazing people are amazing the world.Job DescriptionUnion: Non-UnionSite: West Park Healthcare CentreDepartment: Digital PMOReports to: Director, Information TechnologyWork Model: Hybrid - Onsite 3 days per weekGrade: H0:07Hours: 37.5 per weekSalary: $76,877 to $96,096 annually (To commensurate with experience and consistent with UHN compensation policy)Status: Permanent, Full TimeClosing Date: November 25, 2024Position SummaryThe Digital Project Management Office (PMO) team plans and implements key strategic Digital programs and projects to deliver outcomes benefiting UHN and the health system. We apply best practices for managing projects, change, and risk to ensure high quality deliverables, effective coordination of resources, and transparent progress reporting. Members of the PMO work in close partnership with a broad range of stakeholders, bringing the right teams together to streamline the demand, end-to-end delivery, and operational services in order to mobilize change and achieve value.An exciting opportunity is available to showcase your talents as a Senior Project Analyst supporting the Digital Infrastructure portfolio. This position will deliver solutions that are data-driven, bring value to our stakeholders, and achieve UHN’s business objectives. We are seeking a results-driven, innovative individual who can take initiative to help implement various types of digital projects that support clinicians, researchers, and corporate areas.This position will lead a variety of initiatives with simple to moderately complex scope, with the overall focus on transition of West Park Healthcare Centre’s applications and systems into those of UHN. The successful candidate must possess strong project management skills (e.g. schedule development, milestone tracking, status reporting, risk management, budget management, etc.); and, can expect to work closely with a broad range of stakeholders. Effective communication and change management skills are essential. The successful proponent will be responsible for leading a variety of technical, process change, Some examples may include, but are not limited to the following: documentation and planning for application migrations, supporting process and technology changes, conducting analyses of information system usage and mapping to new workflows, oversight of digital IT asset relocation projects, etc.DutiesWork closely with the Project Manager, and other project (team) leads to formulate project parameters so as to establish scope, key deliverables, budgets, accountabilities, schedules, timelines, resources, monitoring, and post project audit/evaluationAnalyze business needs, problems and opportunities Evaluate and validate solution value and benefits to the organization, supporting business case development and return on investment analysis Facilitate process and design workshops with multidisciplinary groups to identify, validate, and document business requirements Conduct workflow review and process redesign, and support continuous improvement processes Coordinate system design, build and testing Design data collection processes, collect and analyze data, lead data reporting and data visualization activities Apply rigorous project management techniques to assist in the management of project plans, schedules, status reports, and budgets Develop and build detailed playbooks to support migration and/or downtime planningApply sound change management techniques for effective stakeholder engagement and communications, training, and implementation support Develop adequate level of knowledge of the subject matter and digital systems being implemented to effectively move projects forward Lead simple to moderately complex projects of varying scope, including planning, and monitoring project progress through tracking project milestones, risks and issues to deliver project within the planned budget, schedule, and with a high level of quality Regularly contribute towards team and project process improvementsQualificationsUndergraduate Degree in Health Informatics or Administration, Technology, Science, Business, or related field required Minimum 3 years of Project Management, Business Process/Analysis, and Data Analysis experience or equivalent required Sound knowledge of project management standards (project planning, implementation, evaluation, risk assessment, benefits realization) required Experience leading project workstreams or small projects independently, and either supervising or influencing project team members requiredExperience developing/coordinating the development of business requirementsExperience in leading and conducting workflow mapping and analysisExperience in delivering management-level presentations, training and/or end user support is required Experience coordinating/leading application testing preferred Experience in planning and executing network migrations and/or downtimesExperience in applying change management methodologies and tools an asset Experience with hardware and/or software vendor relations an asset Project Management Professional (PMP) or Change Management certification an asset Familiarity with healthcare information systems, interfaces, HL7, ITIL, data centre, network infrastructure, and/or enterprise architecture an asset Experience with Epic system an asset, including use, build and/or vendor certifiedAdditional InformationWhy join UHN?In addition to working alongside some of the most talented and inspiring healthcare professionals in the world, UHN offers a wide range of benefits, programs and perks. It is the comprehensiveness of these offerings that makes it a differentiating factor, allowing you to find value where it matters most to you, now and throughout your career at UHN.Competitive offer packagesGovernment organization and a member of the Healthcare of Ontario Pension Plan (HOOPP https://hoopp.com/)Close access to Transit and UHN shuttle serviceA flexible work environmentOpportunities for development and promotions within a large organizationAdditional perks (multiple corporate discounts including: travel, restaurants, parking, phone plans, auto insurance discounts, on-site gyms, etc.)Current UHN employees must have successfully completed their probationary period, have a good employee record along with satisfactory attendance in accordance with UHN's attendance management program, to be eligible for consideration.All applications must be submitted before the posting close date.UHN uses email to communicate with selected candidates. Please ensure you check your email regularly.Please be advised that a Criminal Record Check may be required of the successful candidate. Should it be determined that any information provided by a candidate be misleading, inaccurate or incorrect, UHN reserves the right to discontinue with the consideration of their application.UHN is an equal opportunity employer committed to an inclusive recruitment process and workplace. Requests for accommodation can be made at any stage of the recruitment process. Applicants need to make their requirements known.We thank all applicants for their interest, however, only those selected for further consideration will be contacted."
+    },
+    {
+        "job_id": 125,
+        "overview": {
+            "title": "Senior Events Manager",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47040-senior-events-manager"
+        },
+        "require": {
+            "skills": [
+                "storage",
+                "slack"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "European Bioinformatics Institute | EMBL-EBI",
+            "compare_url": "https://jaabz.com/companies/755-european-bioinformatics-institute-embl-ebi"
+        },
+        "details": "Training is a core activity across EMBL-EBI, involving almost every part of the organisation and coordinated by a team of 21 people. The Training Team delivers a world-recognised programme that encompasses training delivered virtually and face-to-face to a global audience alongside self-paced online learning, up-skilling of trainers and scientific visitors. Scientific Training Officers and Systems Administrators work with the Scientific Training Leads to produce and deliver scientific course content; Events Organisers, Event Managers and Marketing Officers work with the Events Programme Lead to organise course logistics and promote the programme, and Project Managers work with the Head of Training to deliver innovative projects to build capacity and Infrastructure for Bioinformatics and Data science. The EMBL-EBI programme also sits under the umbrella of the EMBL International Centre for Advanced Training (EICAT) where we work closely with colleagues across all EMBL sites to deliver the EMBL Course and Conference Programme.Your RoleAs Senior Events Manager, reporting to the Operations Lead, your primary goal will be to contribute to the smooth running and high standards of EMBL-EBI’s diverse and highly acclaimed programme of training and industry events. You will manage the day-to-day operations of a team of 4-6 staff who are responsible for the end-to-end delivery of training events.The role is likely to involve some out-of-hours work, including occasional work at weekends and the possibility of some overseas travel.To view a copy of the full job description and main duties, please click here.You HaveYou will be ready to take on a managerial role, and will be able to delegate to and coach others, with proven organisational and project management skills.In Addition, You Will HaveExperience in mentoring and supervising colleaguesProven, relevant experience in organising in-person and virtual events (ideally ranging from ten to more than 100 participants) and managing multiple simultaneous projectsA strong service ethic with a focus on qualityExcellent organisational, interpersonal and communication skills and a proven ability to prioritise tasks in an international, complex and diverse working environment. Resourcefulness, self-motivation and resilience, demonstrating an ability to work independently and to tight deadlines, keeping calm under pressureA good working knowledge of office applications (e.g., Microsoft Office or Google Workspace), and communication tools (email, Slack or equivalent), online tools for virtual conferencing, and a willingness to learn other tools as needed. Experience with databases and event registration software (e.g. Eventsforce). Excellent written and spoken English language skillsAmbition to work in an international environmentAn ability to work with multiple stakeholders and international partners, demonstrating an inclusive and respectful approach regardless of the career stage or other characteristics of those you interact with. You might also haveA qualification in event management or business administration would be an asset. Why join usDo something meaningfulAt EMBL-EBI you can apply your talent and passion to accelerate science and tackle some of humankind's greatest challenges. EMBL-EBI, part of the European Molecular Biology Laboratory, is a worldwide leader in the storage, analysis and dissemination of large biological datasets. We provide the global research community with access to publicly available databases and tools which are crucial for the advancement of healthcare, food security, and biodiversity.Join a culture of innovationWe are located on the Wellcome Genome Campus, alongside other prominent research and biotech organisations, and surrounded by beautiful Cambridgeshire countryside. This is a highly collaborative and inclusive community where our employees enjoy a relaxed atmosphere. We are committed to ensuring our employees feel valued, supported and empowered to reach their professional potential.Enjoy Lots Of BenefitsFinancial incentives: Monthly family, child and non-resident allowances, annual salary review, pension scheme, death benefit, long-term care, accident-at-work and unemployment insurancesFlexible working arrangementsPrivate medical insurance for you and your immediate family (including all prescriptions and generous dental & optical cover)Generous time off: 30 days annual leave per year, in addition to eight bank holidaysRelocation package including installation grant (if required)Campus life: Free shuttle bus to and from work, on-site library, subsidised on-site gym and cafeteria, casual dress code, extensive sports and social club activities (on campus and remotely)Family benefits: On-site nursery, 10 days of child sick leave, generous parental leave, holiday clubs on campus and monthly family and child allowancesBenefits for non-UK residents: Visa exemption, education grant for private schooling, financial support to travel back to your home country every second year and a monthly non-resident allowance. For more details please see our employee benefits page.What Else You Need To KnowContract duration: This position is a 3 year contract, renewable to a maximum of 9 years. We are looking ideally for someone who can join in February 2025. International applicants: We recruit internationally and successful candidates are offered visa exemptions. Read more on our page for international applicants. Diversity and inclusion: At EMBL-EBI, we strongly believe that inclusive and diverse teams benefit from higher levels of innovation and creative thought. We encourage applications from women, LGBTQ+ and individuals from all nationalities. EMBL is a signatory of DORA. Find out how we implement best practices in research assessment in our recruitment processes here. Job location: This role is based in Hinxton, near Cambridge, UK. You will be required to relocate if you are based overseas and you will receive a generous relocation package to support you. How to apply: To apply please submit a cover letter and a CV through our online system. Interviews: this will be held week commencing mid-Jan (likely 24 January 2025). Details will be confirmed with selected candidates."
+    }
+]

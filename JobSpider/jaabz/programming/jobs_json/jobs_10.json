@@ -1,0 +1,797 @@
+[
+    {
+        "job_id": 226,
+        "overview": {
+            "title": "Senior Front-End Developer",
+            "area": "in MEXICO",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation & Remote",
+            "release_time": "2024-04-05 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/64-senior-front-end-developer"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "linux",
+                "data structures"
+            ],
+            "industries": [
+                "computer and network security",
+                "software development",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Digital",
+            "compare_url": "https://jaabz.com/companies/47-ge-digital"
+        }
+    },
+    {
+        "job_id": 227,
+        "overview": {
+            "title": "Backend Developer - Calc Team (.NET/C#)",
+            "area": "in ALBANIA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48600-backend-developer-calc-team-netc"
+        },
+        "require": {
+            "skills": [
+                "redis",
+                "c#",
+                "c",
+                "devops",
+                "sql",
+                "excel",
+                "payroll"
+            ],
+            "industries": [
+                "human resources services"
+            ]
+        },
+        "compare": {
+            "compare_name": "Deel",
+            "compare_url": "https://jaabz.com/companies/2188-deel"
+        }
+    },
+    {
+        "job_id": 228,
+        "overview": {
+            "title": "Senior Backend Engineer - Payments",
+            "area": "in SPAIN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48623-senior-backend-engineer-payments"
+        },
+        "require": {
+            "skills": [
+                "spring boot",
+                "jvm",
+                "aws",
+                "microservices",
+                "cloud",
+                "kotlin"
+            ],
+            "industries": [
+                "financial services"
+            ]
+        },
+        "compare": {
+            "compare_name": "n26",
+            "compare_url": "https://jaabz.com/companies/911-n26"
+        }
+    },
+    {
+        "job_id": 229,
+        "overview": {
+            "title": "Senior Java Developer",
+            "area": "in CANADA",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48603-senior-java-developer"
+        },
+        "require": {
+            "skills": [
+                "java",
+                "nosql",
+                "restful apis",
+                "mysql",
+                "spring boot",
+                "dynamodb",
+                "s3",
+                "sqs",
+                "ecs",
+                "docker",
+                "jenkins",
+                "microservices"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "NEARSOURCE TECHNOLOGIES",
+            "compare_url": "https://jaabz.com/companies/7264-nearsource-technologies"
+        }
+    },
+    {
+        "job_id": 230,
+        "overview": {
+            "title": "Senior PHP Developer",
+            "area": "in CYPRUS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48625-senior-php-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "php",
+                "mysql",
+                "rabbitmq",
+                "symfony",
+                "laravel",
+                "oop",
+                "docker",
+                "kafka",
+                "sql",
+                "crm"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "Brainsome",
+            "compare_url": "https://jaabz.com/companies/5003-brainsome"
+        }
+    },
+    {
+        "job_id": 231,
+        "overview": {
+            "title": "Full-Stack Developer",
+            "area": "in CANADA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48604-full-stack-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "css",
+                "react",
+                "typescript",
+                "sql server",
+                "jquery",
+                "c#",
+                ".net",
+                "asp.net",
+                "oop",
+                "c",
+                "server",
+                "git",
+                "aws",
+                "docker",
+                "cloud",
+                "scrum",
+                "sql"
+            ],
+            "industries": [
+                "e-learning"
+            ]
+        },
+        "compare": {
+            "compare_name": "Absorb Software",
+            "compare_url": "https://jaabz.com/companies/2385-absorb-software"
+        }
+    },
+    {
+        "job_id": 232,
+        "overview": {
+            "title": "Backend Engineer (Card Activation)",
+            "area": "in HUNGARY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48626-backend-engineer-card-activation"
+        },
+        "require": {
+            "skills": [
+                "golang",
+                "postgresql",
+                "redis",
+                "google cloud platform",
+                "kubernetes",
+                "cloud",
+                "gitlab"
+            ],
+            "industries": [
+                "financial services"
+            ]
+        },
+        "compare": {
+            "compare_name": "tabby",
+            "compare_url": "https://jaabz.com/companies/161-tabby"
+        }
+    },
+    {
+        "job_id": 233,
+        "overview": {
+            "title": "Senior Software Engineer (React/Node)",
+            "area": "in CANADA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48630-senior-software-engineer-reactnode"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "react",
+                "typescript",
+                "restful apis",
+                "aws",
+                "microservices",
+                "cloud",
+                "scrum",
+                "product manager",
+                "crm"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "techedin",
+            "compare_url": "https://jaabz.com/companies/2133-techedin"
+        }
+    },
+    {
+        "job_id": 234,
+        "overview": {
+            "title": "Software Engineer - Fullstack",
+            "area": "in SWEDEN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48627-software-engineer-fullstack"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "react",
+                "typescript",
+                "saas",
+                "aws",
+                "cloud",
+                "sql",
+                "crm"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "funnel",
+            "compare_url": "https://jaabz.com/companies/1008-funnel"
+        }
+    },
+    {
+        "job_id": 235,
+        "overview": {
+            "title": ".NET Developer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48632-net-developer"
+        },
+        "require": {
+            "skills": [
+                "ai",
+                "c#",
+                "c",
+                "microservices",
+                "sql",
+                "machine learning"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Tact",
+            "compare_url": "https://jaabz.com/companies/4135-tact"
+        }
+    },
+    {
+        "job_id": 236,
+        "overview": {
+            "title": "Senior Fullstack Developer",
+            "area": "in GREATER BUENOS AIRES",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48628-senior-fullstack-developer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "react",
+                "typescript",
+                "cassandra",
+                "embedded",
+                "data visualization",
+                "kubernetes",
+                "docker",
+                "kafka",
+                "cloud",
+                "sql"
+            ],
+            "industries": [
+                "human resources services"
+            ]
+        },
+        "compare": {
+            "compare_name": "talenter",
+            "compare_url": "https://jaabz.com/companies/3752-talenter"
+        }
+    },
+    {
+        "job_id": 237,
+        "overview": {
+            "title": "C++ Software Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48631-c-software-engineer"
+        },
+        "require": {
+            "skills": [
+                "c++",
+                "c#",
+                "reverse engineering",
+                "c",
+                "microservices",
+                "sql",
+                "cyber security"
+            ],
+            "industries": [
+                "software development",
+                "it system custom software development",
+                "and computer and network security"
+            ]
+        },
+        "compare": {
+            "compare_name": "Spectrum IT Recruitment",
+            "compare_url": "https://jaabz.com/companies/3578-spectrum-it-recruitment"
+        }
+    },
+    {
+        "job_id": 238,
+        "overview": {
+            "title": "Architect - Embedded SW Architect",
+            "area": "in UNITED KINGDOM",
+            "experience": "Director",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48635-architect-embedded-sw-architect"
+        },
+        "require": {
+            "skills": [
+                "embedded systems",
+                "fpga",
+                "rtos",
+                "xilinx",
+                "c++",
+                "embedded",
+                "c",
+                "linux"
+            ],
+            "industries": [
+                "renewable energy equipment manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Renewable Energy",
+            "compare_url": "https://jaabz.com/companies/125-ge-renewable-energy"
+        }
+    },
+    {
+        "job_id": 239,
+        "overview": {
+            "title": "Junior .NET Developer - Remote Work",
+            "area": "in BRAZIL",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48633-junior-net-developer-remote-work"
+        },
+        "require": {
+            "skills": [
+                "data structures",
+                "c#",
+                "c",
+                "git"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "BairesDev",
+            "compare_url": "https://jaabz.com/companies/4567-bairesdev"
+        }
+    },
+    {
+        "job_id": 240,
+        "overview": {
+            "title": "Senior Java/Python Developer",
+            "area": "in CANADA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48634-senior-javapython-developer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "java",
+                "serverless",
+                "server",
+                "aws",
+                "jenkins",
+                "microservices",
+                "cloud",
+                "artifactory",
+                "sql",
+                "crm"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "techedin",
+            "compare_url": "https://jaabz.com/companies/2133-techedin"
+        }
+    },
+    {
+        "job_id": 241,
+        "overview": {
+            "title": "Software Engineer (SDE III) (multiple openings)",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48605-software-engineer-sde-iii-multiple-openings"
+        },
+        "require": {
+            "skills": [
+                "tdd",
+                "postgresql",
+                "ruby",
+                "ruby on rails",
+                "heroku",
+                "git",
+                "kafka",
+                "terraform",
+                "product manager"
+            ],
+            "industries": [
+                "technology",
+                "information and internet"
+            ]
+        },
+        "compare": {
+            "compare_name": "carwow",
+            "compare_url": "https://jaabz.com/companies/4277-carwow"
+        }
+    },
+    {
+        "job_id": 242,
+        "overview": {
+            "title": "Senior Full-Stack Software Developer (f/m/d)",
+            "area": "in AUSTRIA",
+            "experience": "Associate",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48629-senior-full-stack-software-developer-fmd"
+        },
+        "require": {
+            "skills": [
+                "angular",
+                "typescript",
+                "graphql",
+                "c#",
+                "embedded",
+                "c",
+                "server",
+                "ethernet",
+                "continuous integration",
+                "scrum",
+                "product owner",
+                "cybersecurity"
+            ],
+            "industries": [
+                "automation machinery manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "Schneider Electric",
+            "compare_url": "https://jaabz.com/companies/11583-schneider-electric"
+        }
+    },
+    {
+        "job_id": 243,
+        "overview": {
+            "title": "Frontend Developer",
+            "area": "in PHILIPPINES",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48606-frontend-developer"
+        },
+        "require": {
+            "skills": [
+                "react",
+                "restful apis",
+                "vue",
+                "jquery",
+                "responsive design",
+                "c#",
+                "c",
+                "designer",
+                "responsive",
+                "ui",
+                "ux",
+                "git"
+            ],
+            "industries": [
+                "information technology & services"
+            ]
+        },
+        "compare": {
+            "compare_name": "tab next limited",
+            "compare_url": "https://jaabz.com/companies/11806-tab-next-limited"
+        }
+    },
+    {
+        "job_id": 244,
+        "overview": {
+            "title": "Scrum Master",
+            "area": "in GREATER ENSCHEDE AREA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48579-scrum-master"
+        },
+        "require": {
+            "skills": [
+                "ios",
+                "android",
+                "ux",
+                "scrum",
+                "product owner"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "inverid - creators of readid",
+            "compare_url": "https://jaabz.com/companies/1588-inverid-creators-of-readid"
+        }
+    },
+    {
+        "job_id": 245,
+        "overview": {
+            "title": "Quantitative Trader",
+            "area": "in SINGAPORE",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48582-quantitative-trader"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "cryptocurrency"
+            ],
+            "industries": [
+                "financial services",
+                "it services and it consulting",
+                "and capital markets"
+            ]
+        },
+        "compare": {
+            "compare_name": "BlockTech",
+            "compare_url": "https://jaabz.com/companies/7350-blocktech"
+        }
+    },
+    {
+        "job_id": 246,
+        "overview": {
+            "title": "Quantitative Analyst",
+            "area": "in UNITED KINGDOM",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48583-quantitative-analyst"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "excel"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "edge stackers",
+            "compare_url": "https://jaabz.com/companies/11801-edge-stackers"
+        }
+    },
+    {
+        "job_id": 247,
+        "overview": {
+            "title": "Full Stack Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48500-full-stack-engineer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "react",
+                "typescript",
+                "restful apis",
+                "node.js",
+                "next.js",
+                "graphql",
+                "server",
+                "terraform",
+                "cloud",
+                "infrastructure as code",
+                "technical expertise",
+                "sql"
+            ],
+            "industries": [
+                "information services",
+                "technology",
+                "information and media",
+                "and software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "prism digital",
+            "compare_url": "https://jaabz.com/companies/3406-prism-digital"
+        }
+    },
+    {
+        "job_id": 248,
+        "overview": {
+            "title": "Full-Stack Developer (PHP and Node.JS) - Feegow (100% remote-friendly within Brazil)",
+            "area": "in BRAZIL",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48501-full-stack-developer-php-and-nodejs-feegow-100-remote-friendly-within-brazil"
+        },
+        "require": {
+            "skills": [
+                "node.js",
+                "vue",
+                "php",
+                "mysql",
+                "laravel",
+                "ai",
+                "git",
+                "docker",
+                "payroll"
+            ],
+            "industries": [
+                "technology",
+                "information and internet"
+            ]
+        },
+        "compare": {
+            "compare_name": "doctoralia brasil",
+            "compare_url": "https://jaabz.com/companies/7310-doctoralia-brasil"
+        }
+    },
+    {
+        "job_id": 249,
+        "overview": {
+            "title": "Lead Software Developer C/С++ (Remote)",
+            "area": "in BRAZIL",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48503-lead-software-developer-cs-remote"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "c++",
+                "c",
+                "server",
+                "firewall",
+                "san",
+                "apache",
+                "bash",
+                "linux",
+                "nginx",
+                "zoom",
+                "sql"
+            ],
+            "industries": [
+                "non-profit organizations and primary and secondary education"
+            ]
+        },
+        "compare": {
+            "compare_name": "SELIUK LTD",
+            "compare_url": "https://jaabz.com/companies/7348-seliuk-ltd"
+        }
+    },
+    {
+        "job_id": 250,
+        "overview": {
+            "title": "Python Junior Developer - Remote Work",
+            "area": "in BRAZIL",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "2024-11-30 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48504-python-junior-developer-remote-work"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "data structures",
+                "git",
+                "excel"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "BairesDev",
+            "compare_url": "https://jaabz.com/companies/4567-bairesdev"
+        }
+    }
+]

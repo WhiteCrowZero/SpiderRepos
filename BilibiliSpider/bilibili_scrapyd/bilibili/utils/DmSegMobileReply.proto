@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package bilibili.danmaku;  // 命名空间，表示 B 站弹幕
+
+// Bilibili 弹幕数据响应
+message BilibiliDanmakuResponse {
+  repeated BilibiliDanmaku elems = 1;
+}
+
+// 具体的弹幕元素
+message BilibiliDanmaku {
+  int64 id = 1;         // 弹幕 ID
+  int32 progress = 2;   // 弹幕出现的时间点（单位：毫秒）
+  int32 mode = 3;       // 弹幕模式（滚动、底部、顶部等）
+  int32 fontsize = 4;   // 弹幕字体大小
+  uint32 color = 5;     // 弹幕颜色（RGB 颜色值）
+  string midHash = 6;   // 发送者的哈希 ID
+  string content = 7;   // 弹幕文本内容
+  int64 ctime = 8;      // 弹幕创建时间
+  int32 weight = 9;     // 权重（影响弹幕显示优先级）
+  string action = 10;   // 互动弹幕的行为，例如点赞、投币等
+  int32 pool = 11;      // 弹幕池类型（普通、字幕、特殊等）
+  string idStr = 12;    // 弹幕 ID（字符串格式）
+}

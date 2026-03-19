@@ -1,0 +1,812 @@
+[
+    {
+        "job_id": 626,
+        "overview": {
+            "title": "Senior Front-End Developer",
+            "area": "in MEXICO",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation & Remote",
+            "release_time": "2024-04-05 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/64-senior-front-end-developer"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "linux",
+                "data structures"
+            ],
+            "industries": [
+                "computer and network security",
+                "software development",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Digital",
+            "compare_url": "https://jaabz.com/companies/47-ge-digital"
+        }
+    },
+    {
+        "job_id": 627,
+        "overview": {
+            "title": "Firmware Developer",
+            "area": "in SLOVENIA",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47012-firmware-developer"
+        },
+        "require": {
+            "skills": [
+                "embedded",
+                "spi",
+                "git"
+            ],
+            "industries": [
+                "automotive"
+            ]
+        },
+        "compare": {
+            "compare_name": "PeK Automotive",
+            "compare_url": "https://jaabz.com/companies/653-pek-automotive"
+        }
+    },
+    {
+        "job_id": 628,
+        "overview": {
+            "title": "Frontend Developer",
+            "area": "in BULGARIA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47027-frontend-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "angular",
+                "css",
+                "typescript",
+                "sass",
+                "responsive design",
+                "responsive"
+            ],
+            "industries": [
+                "technology",
+                "information and media"
+            ]
+        },
+        "compare": {
+            "compare_name": "La Fosse",
+            "compare_url": "https://jaabz.com/companies/111-la-fosse"
+        }
+    },
+    {
+        "job_id": 629,
+        "overview": {
+            "title": "Flight Software V&V Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47025-flight-software-vv-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "uml",
+                "embedded systems",
+                "c++",
+                "embedded",
+                "computer vision",
+                "c",
+                "system administration",
+                "simulation",
+                "git",
+                "linux"
+            ],
+            "industries": [
+                "defense and space manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "Astroscale",
+            "compare_url": "https://jaabz.com/companies/1747-astroscale"
+        }
+    },
+    {
+        "job_id": 630,
+        "overview": {
+            "title": "Technical Lead",
+            "area": "in BULGARIA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47030-technical-lead"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "typescript",
+                "node.js",
+                "mysql",
+                "redis",
+                "rabbitmq",
+                "graphql",
+                "git",
+                "kubernetes",
+                "technical expertise"
+            ],
+            "industries": [
+                "business consulting and services"
+            ]
+        },
+        "compare": {
+            "compare_name": "Sofia Stars",
+            "compare_url": "https://jaabz.com/companies/5421-sofia-stars"
+        }
+    },
+    {
+        "job_id": 631,
+        "overview": {
+            "title": "NLP Engineer",
+            "area": "in EUROPEAN UNION",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46914-nlp-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "java",
+                "artificial intelligence",
+                "ai",
+                "c++",
+                "natural language processing",
+                "c",
+                "tensorflow",
+                "machine learning"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "JeroTec Digital Recruitment",
+            "compare_url": "https://jaabz.com/companies/6926-jerotec-digital-recruitment"
+        }
+    },
+    {
+        "job_id": 632,
+        "overview": {
+            "title": "Associate Business Intelligence and Operations Support Specialist (Temporary)",
+            "area": "in COLOMBIA",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47032-associate-business-intelligence-and-operations-support-specialist-temporary"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "vba",
+                "technical expertise"
+            ],
+            "industries": [
+                "biotechnology research",
+                "pharmaceutical manufacturing",
+                "and veterinary services"
+            ]
+        },
+        "compare": {
+            "compare_name": "MSD LATAM",
+            "compare_url": "https://jaabz.com/companies/5391-msd-latam"
+        }
+    },
+    {
+        "job_id": 633,
+        "overview": {
+            "title": "Senior Product Engineer",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47036-senior-product-engineer"
+        },
+        "require": {
+            "skills": [
+                "css",
+                "react",
+                "typescript",
+                "node.js",
+                "next.js",
+                "ai",
+                "saas",
+                "3d"
+            ],
+            "industries": [
+                "software development and technical and vocational training"
+            ]
+        },
+        "compare": {
+            "compare_name": "Bluebird",
+            "compare_url": "https://jaabz.com/companies/4218-bluebird"
+        }
+    },
+    {
+        "job_id": 634,
+        "overview": {
+            "title": "Frontend Developer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/46922-frontend-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "angular",
+                "css",
+                "react",
+                "webpack",
+                "vue",
+                "bootstrap",
+                "jquery",
+                "sass",
+                "grunt",
+                "gulp",
+                "responsive",
+                "ui",
+                "ux"
+            ],
+            "industries": [
+                "information services",
+                "technology",
+                "information and media",
+                "and engineering services"
+            ]
+        },
+        "compare": {
+            "compare_name": "Mindteck",
+            "compare_url": "https://jaabz.com/companies/7662-mindteck"
+        }
+    },
+    {
+        "job_id": 635,
+        "overview": {
+            "title": "Vue.js Developer",
+            "area": "in POLAND",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46923-vuejs-developer"
+        },
+        "require": {
+            "skills": [
+                "typescript",
+                "vue",
+                "postgresql",
+                "serverless",
+                "aws",
+                "cloud"
+            ],
+            "industries": [
+                "staffing and recruiting and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Eagle Eye Staffing Solutions",
+            "compare_url": "https://jaabz.com/companies/2584-eagle-eye-staffing-solutions"
+        }
+    },
+    {
+        "job_id": 636,
+        "overview": {
+            "title": "(Senior) .NET-Developer (C#)",
+            "area": "in SWITZERLAND",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46925-senior-net-developer-c"
+        },
+        "require": {
+            "skills": [
+                "tdd",
+                "restful apis",
+                "c#",
+                "c",
+                "saas",
+                "docker",
+                "devops",
+                "technical expertise",
+                "sql"
+            ],
+            "industries": [
+                "airlines and aviation",
+                "it system custom software development",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "NWS Executive Search AG",
+            "compare_url": "https://jaabz.com/companies/7663-nws-executive-search-ag"
+        }
+    },
+    {
+        "job_id": 637,
+        "overview": {
+            "title": "Fullstack developer",
+            "area": "in ROMANIA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46927-fullstack-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "react",
+                "typescript",
+                "restful apis",
+                "node.js",
+                "graphql",
+                "dynamodb",
+                "serverless",
+                "sqs",
+                "server",
+                "git",
+                "kubernetes",
+                "aws",
+                "docker",
+                "microservices",
+                "terraform",
+                "infrastructure as code",
+                "cloudformation"
+            ],
+            "industries": [
+                "internet publishing"
+            ]
+        },
+        "compare": {
+            "compare_name": "Aluxion",
+            "compare_url": "https://jaabz.com/companies/5192-aluxion"
+        }
+    },
+    {
+        "job_id": 638,
+        "overview": {
+            "title": "Quantitative Analyst",
+            "area": "in HUNGARY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47043-quantitative-analyst"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "rust",
+                "c++",
+                "c",
+                "storage",
+                "sql",
+                "excel",
+                "data analysis"
+            ],
+            "industries": [
+                "oil and gas"
+            ]
+        },
+        "compare": {
+            "compare_name": "bp",
+            "compare_url": "https://jaabz.com/companies/583-bp"
+        }
+    },
+    {
+        "job_id": 639,
+        "overview": {
+            "title": "Full Stack Web Developer",
+            "area": "in TORREON METROPOLITAN AREA",
+            "experience": "Not Applicable",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46930-full-stack-web-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "angular",
+                "css",
+                "react",
+                "php",
+                "mysql",
+                "sass",
+                "symfony",
+                "laravel",
+                "xml",
+                "gcp",
+                "eks",
+                "c#",
+                "c",
+                "wordpress",
+                "drupal",
+                "joomla",
+                "san",
+                "graphic design",
+                "git",
+                "aws",
+                "docker",
+                "terraform",
+                "linux",
+                "containerization"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "Brafton Inc.",
+            "compare_url": "https://jaabz.com/companies/3294-brafton-inc"
+        }
+    },
+    {
+        "job_id": 640,
+        "overview": {
+            "title": "Business Development Manager (Solutions-Energy)",
+            "area": "in GREATER KUALA LUMPUR",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47044-business-development-manager-solutions-energy"
+        },
+        "require": {
+            "skills": [
+                "c",
+                "sdn"
+            ],
+            "industries": [
+                "renewable energy power generation"
+            ]
+        },
+        "compare": {
+            "compare_name": "BECIS - Commercial Industrial Solutions",
+            "compare_url": "https://jaabz.com/companies/5480-becis-commercial-industrial-solutions"
+        }
+    },
+    {
+        "job_id": 641,
+        "overview": {
+            "title": "Software Developer",
+            "area": "in PAKISTAN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46929-software-developer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "react",
+                "vue",
+                "php",
+                "symfony",
+                "laravel",
+                "ai",
+                "vba",
+                "server",
+                "wordpress",
+                "sql",
+                "excel"
+            ],
+            "industries": [
+                "business consulting and services"
+            ]
+        },
+        "compare": {
+            "compare_name": "Bex Solutions",
+            "compare_url": "https://jaabz.com/companies/7664-bex-solutions"
+        }
+    },
+    {
+        "job_id": 642,
+        "overview": {
+            "title": "NodeJS Sofware Developer",
+            "area": "in SPAIN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46932-nodejs-sofware-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "angular",
+                "typescript",
+                "ui",
+                "aws"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "rindus",
+            "compare_url": "https://jaabz.com/companies/3428-rindus"
+        }
+    },
+    {
+        "job_id": 643,
+        "overview": {
+            "title": "Laravel - Back-End Developer_Bangladesh",
+            "area": "in BANGLADESH",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46938-laravel-back-end-developer-bangladesh"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "css",
+                "restful apis",
+                "php",
+                "mysql",
+                "laravel",
+                "server",
+                "git",
+                "aws",
+                "cloud"
+            ],
+            "industries": [
+                "technology",
+                "information and internet"
+            ]
+        },
+        "compare": {
+            "compare_name": "TechMonstar Limited",
+            "compare_url": "https://jaabz.com/companies/5236-techmonstar-limited"
+        }
+    },
+    {
+        "job_id": 644,
+        "overview": {
+            "title": "Full Stack Developer",
+            "area": "in CANADA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Part-time",
+            "job_url": "https://jaabz.com/jobs/46942-full-stack-developer"
+        },
+        "require": {
+            "skills": [
+                "c#",
+                "c",
+                "storage",
+                "cloud"
+            ],
+            "industries": [
+                "information services"
+            ]
+        },
+        "compare": {
+            "compare_name": "Ascendion",
+            "compare_url": "https://jaabz.com/companies/733-ascendion"
+        }
+    },
+    {
+        "job_id": 645,
+        "overview": {
+            "title": "Full-Stack Developer",
+            "area": "in MALTA",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/46943-full-stack-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "python",
+                "angular",
+                "css",
+                "react",
+                "tdd",
+                "django",
+                "vue",
+                "mysql",
+                "postgresql",
+                "bootstrap",
+                "penetration testing",
+                "owasp",
+                "git",
+                "docker",
+                "linux",
+                "cloud",
+                "containerization",
+                "technical expertise",
+                "sql",
+                "cybersecurity"
+            ],
+            "industries": [
+                "information services"
+            ]
+        },
+        "compare": {
+            "compare_name": "SECFORCE LTD",
+            "compare_url": "https://jaabz.com/companies/4225-secforce-ltd"
+        }
+    },
+    {
+        "job_id": 646,
+        "overview": {
+            "title": "Fullstack Engineer",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47052-fullstack-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "react",
+                "typescript",
+                "switches",
+                "aws",
+                "docker"
+            ],
+            "industries": [
+                "services for renewable energy"
+            ]
+        },
+        "compare": {
+            "compare_name": "Ostrom",
+            "compare_url": "https://jaabz.com/companies/1986-ostrom"
+        }
+    },
+    {
+        "job_id": 647,
+        "overview": {
+            "title": "Software developer",
+            "area": "in SERBIA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47063-software-developer"
+        },
+        "require": {
+            "skills": [
+                "sql server",
+                "c#",
+                "c",
+                "server",
+                "prototyping",
+                "git",
+                "cloud",
+                "sql",
+                "crm"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "Acumatica",
+            "compare_url": "https://jaabz.com/companies/386-acumatica"
+        }
+    },
+    {
+        "job_id": 648,
+        "overview": {
+            "title": "Senior/Lead Software Engineer - IFS",
+            "area": "in SRI LANKA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Temporary",
+            "job_url": "https://jaabz.com/jobs/47064-seniorlead-software-engineer-ifs"
+        },
+        "require": {
+            "skills": [
+                "oracle",
+                "c#",
+                "c",
+                "designer",
+                "cloud",
+                "sql"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Novacura - Solutions and Services for ERP Systems",
+            "compare_url": "https://jaabz.com/companies/6816-novacura-solutions-and-services-for-erp-systems"
+        }
+    },
+    {
+        "job_id": 649,
+        "overview": {
+            "title": "Frontend Developer  (Vue.js/Alpine.js)",
+            "area": "in CYPRUS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47065-frontend-developer-vuejsalpinejs"
+        },
+        "require": {
+            "skills": [
+                "css",
+                "webpack",
+                "vue",
+                "php",
+                "bootstrap",
+                "responsive design",
+                "laravel",
+                "npm",
+                "responsive",
+                "ui",
+                "ux"
+            ],
+            "industries": [
+                "marketing services"
+            ]
+        },
+        "compare": {
+            "compare_name": "CRAE GROUP",
+            "compare_url": "https://jaabz.com/companies/5348-crae-group"
+        }
+    },
+    {
+        "job_id": 650,
+        "overview": {
+            "title": "Senior Embedded Software Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/47067-senior-embedded-software-engineer"
+        },
+        "require": {
+            "skills": [
+                "embedded",
+                "spi"
+            ],
+            "industries": [
+                "medical equipment manufacturing and appliances",
+                "electrical",
+                "and electronics manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "X4 Technology",
+            "compare_url": "https://jaabz.com/companies/3399-x4-technology"
+        }
+    }
+]

@@ -1,0 +1,17 @@
+• Bachelor’s degree in Computer Science, Software Engineering, or a related field.
+• Minimum 3 years of relevant working experience in software development, particularly in designing and building web applications.
+• Proficiency in programming languages: TypeScript, JavaScript, Python, PHP, CSS, and HTML.
+• Experience with frameworks and libraries: Angular, Laravel, React, D3.js; and runtime environments like Node.js.
+• Strong knowledge of databases: MongoDB and MySQL, including schema design, query optimisation, and performance tuning.
+• Experience with version control tools, particularly Git.
+• Proficiency in command-line interface (CLI) knowledge is a plus.
+• Exceptional analytical skills with a strong attention to detail.
+• Proficiency in English (written and verbal communication).
+• Excellent communication and interpersonal skills to foster collaboration.
+• Strong teamwork capabilities and the ability to work effectively in a dynamic environment.
+• A proactive, innovative mindset combined with a dedicated work ethic.
+
+ 2+ years of analyzing and interpreting data with Redshift, Oracle, NoSQL etc. experience
+ Experience with data visualization using Tableau, Quicksight, or similar tools
+ Experience with one or more industry analytics visualization tools (e.g. Excel, Tableau, QuickSight, MicroStrategy, PowerBI) and statistical methods (e.g. t-test, Chi-squared)
+ Experience with scripting language (e.g., Python, Java, or R)

@@ -1,0 +1,799 @@
+[
+    {
+        "job_id": 326,
+        "overview": {
+            "title": "Senior Front-End Developer",
+            "area": "in MEXICO",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation & Remote",
+            "release_time": "2024-04-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/64-senior-front-end-developer"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "linux",
+                "data structures"
+            ],
+            "industries": [
+                "computer and network security",
+                "software development",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Digital",
+            "compare_url": "https://jaabz.com/companies/47-ge-digital"
+        },
+        "details": "Job Description Summary Responsible for programing a component, feature and or feature set. Works independently and contributes to the immediate team and to other teams across business. You will also contribute to design discussions. Job Description Roles And ResponsibilitiesIn This Role, You Will Be responsible for defining, developing, and evolving software in a fast paced and agile development environment using the latest software development technologies and infrastructure Provide technical leadership to an agile team of 5-7 Work with Product Line Leaders (PLLs) to understand product requirements & vision Translate requirements / vision into prioritized list of user stories and deliver to required timelines and quality standards Work with product line leaders and architects to develop multi generation software technology plans Drive increased efficiency across the teams, eliminating duplication, leveraging product and technology reuse Support process improvements which guide the development, sustaining & support activities Work cross functionally with other business departments to align activities and deliverables Drive world-class quality in the development and support of products Ensure team receives consistent messages and has clear understanding of business direction, strategy and results Engage subject matter experts in successful transfer of complex domain knowledge Apply principles of SDLC and methodologies like Lean/Agile/XP, CI, Software and Product Security, Scalability, Documentation Practices, refactoring and Testing Techniques Write code that meets standards and delivers desired functionality using the technology selected for the project Understand performance parameters and assess application performance Work on core data structures and algorithms and implement them using technology chosen Proactively share information across the team, to the right audience with the appropriate level of detail and timelinessRequired QualificationBachelor's Degree in Computer Science or “STEM” Majors (Science, Technology, Engineering and Math) with advanced experience.Able to legally work in Mexico. This position can work remotely within Mexico.Effective written and oral communication skills in English and Spanish.Desired Qualification Master's Degree/ PHD in Computer Science Experience with Windows and Unix / Linux based programming Experience working on software projects in the Energy domain (Energy Management, Oil & Gas, Power & Water) Certified Scrum Master and/or Product OwnerBusiness Acumen Demonstrates the initiative to explore alternate technology and approaches to solving problems Skilled in breaking down problems, documenting problem statements and estimating efforts Demonstrates awareness about competitors and industry trends Has the ability to analyze impact of technology choicesLeadership Ability to takes ownership of small and medium sized tasks and deliver while mentoring and helping team members Ensures understanding of issues and presents clear rationale. Able to speak to mutual needs and win-win solutions. Uses two-way communication to influence outcomes and ongoing results Identifies misalignments with goals, objectives, and work direction against the organizational strategy. Makes suggestions to course correct Continuously measures deliverables of self and team against scheduled commitments. Effectively balances different, competing objectivesPersonal Attributes Strong interpersonal skills Effective team building and problem solving abilities Persists to completion, especially in the face of overwhelming odds and setbacks. Pushes self for results; pushes others for results through team spirit Additional Information Relocation Assistance Provided: No This is a remote position"
+    },
+    {
+        "job_id": 327,
+        "overview": {
+            "title": "IT Manager",
+            "area": "in LATIN AMERICA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/41129-it-manager"
+        },
+        "require": {
+            "skills": [
+                "itil",
+                "network administration",
+                "aws",
+                "cloud",
+                "cybersecurity"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Somewhere",
+            "compare_url": "https://jaabz.com/companies/2426-somewhere"
+        },
+        "details": "Position: IT ManagerWorking Hours: US Working hoursSalary Range: $3.000 to $4.500 Usd Based on experiencePosition Open Only for LATAM Region and The Philippines100% RemoteAbout The CompanyThe company specializes in providing cloud-based telemedicine solutions. Offering a comprehensive platform designed to streamline and the delivery of virtual healthcare services. The services typically include features such as secure video consultations, appointment scheduling, patient management, and electronic health record integration.The company aims to improve access to healthcare by enabling medical professionals to connect with patients remotely thus supporting efficient and effective healthcare delivery.Duties And ResponsibilitiesMonitor antivirus and malware protection logs Review and respond to security alerts and incidents Monitor and maintain Microsoft Secure Score Review and implement privacy and compliance recommendations Track and manage data loss prevention (DLP) policies Monitor guest accounts and external sharing activities Regularly audit user permissions and access controls Monitor activity logs for unusual or suspicious behavior Ensure encryption policies are enforced for data protection Review and act on Microsoft 365 service health alerts and reportsRequirements Education:Bachelor’s degree in IT, Computer Science, or related field. Relevant certifications (e.g., ITIL, PMP) are a plus.Experience:4-5 years of IT management experience, including overseeing IT infrastructure, systems, and teams.Technical Skills:Strong knowledge of network administration, cloud platforms (AWS, Azure), system security, and troubleshooting enterprise hardware/software.MS365 Tenant Maintenance ExperienceLeadership:Proven ability to manage IT teams, delegate tasks, and lead projects.Project Management:Experience in managing IT projects, budgeting, and ensuring timely completion.Security & Compliance:Understanding of cybersecurity best practices and regulatory compliance.Communication:Excellent communication skills to work with both technical teams and non-technical stakeholders."
+    },
+    {
+        "job_id": 328,
+        "overview": {
+            "title": "Server Support Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/41108-server-support-engineer"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "vmware",
+                "windows server",
+                "active directory",
+                "dns"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Harvey Nash",
+            "compare_url": "https://jaabz.com/companies/2466-harvey-nash"
+        },
+        "details": "Role: Server Support EngineerLocation: Fully remote (1 visit a quarter to head office – Banbury)Salary: £55,000 + Benefits DOEI’m looking for an experienced Server Support Engineer to join a fantastic business based in Banbury!My client is looking for a good all-round technical engineer, with focus on Microsoft-based systems.Technical Skills and Role:Windows Server & IIS: Expertise in managing Windows Server environments and IIS for web applications.Virtualisation: Skilled in VMware and Hyper-V for server and infrastructure management.Website & System Support: Experienced in supporting websites and related systems.Microsoft Infrastructure: Proficient with Remote Desktop, Active Directory, DNS, and related Microsoft services.Troubleshooting: Proven ability to resolve complex infrastructure issues and adapt to new technologies.If you are an experienced Server Support Engineer looking to a secure a new exciting role then please do apply!"
+    },
+    {
+        "job_id": 329,
+        "overview": {
+            "title": "Specialist IT Support Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/41063-specialist-it-support-engineer"
+        },
+        "require": {
+            "skills": [
+                "linux",
+                "technical expertise"
+            ],
+            "industries": [
+                "information technology & services"
+            ]
+        },
+        "compare": {
+            "compare_name": "university of bath",
+            "compare_url": "https://jaabz.com/companies/570-university-of-bath"
+        },
+        "details": "Department: Digital, Data & Technology GroupSalary: Starting from £30,505, rising to £36,924Closing date: Monday 11 November 2024Are you a skilled IT Professional with a background in IT and/or Audio-Visual support and service delivery?We have an exciting opportunity to join our team focussed on the support of specialist and advanced IT and Audio-Visual equipment, software and solutions supported by Digital, Data and Technology Group (DDaT), within a changing business, research, and technical environment.You will be part of a team of Senior Service Analysts supporting the administrative, learning, teaching, and research activities of the University. You will be actively involved in the day-to-day delivery of an effective IT Delivery Service to the University, acting as the point of escalation for incidents and changes and will provide technical expertise in their area.A typical day may see you helping to set up and deploying equipment within a research laboratory, providing advice and guidance on specialist software requests, or installing software for a computational project across a wide range of hardware and operating systems. However, no two days are the same, as every single day brings its own new challenges and opportunities to gain experience.You will also assist in developing IT Delivery and Operations support services, whilst maintaining positive relationships with the customer-base and staff within DDaT.An ideal candidate in this role would have the following: Be self-motivated. Be able to work alone, in a team or with your peers. Have excellent interpersonal and management skills, alongside an understanding of technology and demonstrable IT and/or Audio Visual (AV) Support skills. Proven experience of supporting IT or Audio-Visual hardware, software, or services (1st and 2nd tier) ideally in an academic environment. Functional knowledge of IT Service Management principles and experience. Experience of effective working in a customer service environment. Familiarity with using and supporting multiple operating systems, such as Microsoft Windows, Mac OS, Linux, and mobile operating systems.You will possess a deep understanding of hardware, software, and underlying operating system concepts, and would be looking to develop skills in all facets of IT and AV support, to support the diverse teaching and research capability of the University.This role is offered on a full time (36.5 hours per week) permanent basis.For informal discussions about the role please contact Adrian Hooper or Sherilyn Elmes.What We Can Offer You a very generous employer contributory pension scheme generous annual leave allowance with an additional 5 discretionary days so that you can enjoy a positive work life balance we are a family-friendly University and with an increasingly agile workforce, are open to flexible working arrangements an excellent reward package that recognises the talents of our diverse workforce a wide range of personal and professional development opportunities a number of support options available for new and existing staff to help with the cost of some immigration expenses which you may be eligible for: Relocation allowance, Visa Reimbursement, Interest-Free LoanWe consider ourselves to be a university where difference is celebrated, respected and encouraged. We have an excellent international reputation with staff from over 60 different nations and have made a positive commitment towards gender equality and intersectionality receiving a Silver Athena SWAN award. We truly believe that diversity of experience, perspectives, and backgrounds will lead to a better environment for our employees and students, so we encourage applications from all genders, backgrounds, and communities, particularly from under-represented groups, and value the positive impact that will have on the university. We are committed to maintaining a safe and secure environment for our students, staff, and community by reinforcing our Safer Recruitment commitment.We are very proud to be an autism friendly university and are an accredited Disability Confident Leader; committed to building disability confidence and supporting disabled staff.Find out from our staff what makes the University of Bath a great place to work. Follow us on Twitter for more information.please note the job title Specialist IT Support Engineer is for advertising purposes only. Your job title if successful in this position will be Senior Service Analyst (Specialist Support).We are constantly seeking to reduce the unconscious bias that enters any assessment process, with the goal of creating an inclusive and equal assessment process. To support this, personal details such as your name, may be removed from application forms at the initial shortlisting stage."
+    },
+    {
+        "job_id": 330,
+        "overview": {
+            "title": "Database Administrator",
+            "area": "in PORTUGAL",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/41089-database-administrator"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "postgresql",
+                "gcp",
+                "high availability",
+                "kubernetes",
+                "aws",
+                "devops",
+                "terraform",
+                "bash",
+                "cloud"
+            ],
+            "industries": [
+                "financial services"
+            ]
+        },
+        "compare": {
+            "compare_name": "tabby",
+            "compare_url": "https://jaabz.com/companies/161-tabby"
+        },
+        "details": "Department: InfrastructureEmployment Type: Full TimeLocation: RemoteDescriptionTabby creates financial freedom in the way people shop, earn and save, by reshaping their relationship with money.The company’s flagship offering allows shoppers to split their payments online and in-store with no interest or fees.Over 32,000 global brands and small businesses, including Amazon, Noon, IKEA and Shein use Tabby to accelerate growth and gain loyal customers by offering easy and flexible payments online and in stores.Tabby has generated over $7 billion in transaction volume for its partner brands and has the highest rated, most reviewed, largest and fastest growing app of any fintech in the GCC region.Tabby launched operations in 2020 and has raised +$1 billion in equity and debt funding from global and regional investors.We are looking for a skilled and experienced Database Administrator that will ensure the performance, security, and availability of databases.Key ResponsibilitiesDesign, construct, install, and maintain large relational databases.Maintain the integrity and security of the database, including backups and recovery procedures.Implement and manage disaster recovery and failover systems.Monitor database performance, implement changes and apply new patches and versions when required.Optimize queries for performance.Collaborate with development teams to optimize database usage.Setup and maintain database replication, clustering, mirroring, and other high availability strategies.Use and understand tools like pgbouncer and modern monitoring systems.Stay updated with the latest database technologies and best practices.Skills, Knowledge and ExpertiseProficiency in PostgreSQL setup, replication, upgrade, monitoring and performance tuning.Can read and write complex and very complex queries.Experience with backup and recovery procedures, as well as PITR.Strong knowledge of database design, documentation, and coding.Familiarity with database management tools and performance tuning techniques.Strong problem-solving and communication skills.Familiarity with programming/scripting languages like bash, Python, go, etc.Experience with DbaaS on cloud platforms such as GCP or AWS.Desired Skills:Certification in database management or equivalent training.Experience in migrating large databases to cloud platforms.Knowledge of the latest trends in database administration.Familiarity with modern DevOps practices such as Kubernetes, terraform, helm.Experience in real-time data streaming technologies such as Debezium.BenefitsWe offer remote work from anywhere in the world and are happy to work out an individual relocation plan for you.Our employees have the opportunity to choose a country for registration: at the moment those are Armenia/Georgia/Serbia/Portugal.New employees can also choose an alternative method of relocation to another country of their choice. In this case, Tabby will reimburse up to $5,000 of verified costs upon opening a legal entity and a bank account.What you can expect:We offer flexible working hours and trust you to work enough hours to do your job well, at times that suit you and your team.A working environment that gives you autonomy and responsibility from day one.You should be comfortable with the idea that the quality of your work will influence the shape of your career.Participation in company's employee stock options program.Health Insurance"
+    },
+    {
+        "job_id": 331,
+        "overview": {
+            "title": "Firewall Expert",
+            "area": "in EUROPEAN UNION",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/41087-firewall-expert"
+        },
+        "require": {
+            "skills": [
+                "firewall",
+                "firewalls",
+                "incident response",
+                "palo alto"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Next Ventures",
+            "compare_url": "https://jaabz.com/companies/908-next-ventures"
+        },
+        "details": "Next Ventures are currently looking for multiple Firewall Experts to support a clients infrastructure. In this role, you will be responsible for designing, implementing, and maintaining advanced firewall solutions that are critical to securing our organization’s networks and systems.EssentialExpertise in firewall technologies such as Cisco, Palo Alto, and AlgoSec.Strong knowledge of network best practices and compliance requirements.Proven ability to analyze and improve firewall performance and scalability.ResponsibilitiesFirewall Design & Architecture: Develop comprehensive firewall architectures and configurations aligned with security requirements and industry best practices.Integration & Configuration: Ensure seamless integration of firewalls within the network infrastructure and conduct regular firewall rule reviews to maintain security compliance.Documentation & Policy Development: Collaborate with cross-functional teams to create and maintain firewall-related policies, standards, and configuration documentation.Performance Monitoring & Optimization: Monitor firewall logs and alerts, conducting audits to optimize rule sets and enhance performance based on traffic patterns.Incident Response: Provide expert support for installation, configuration, and troubleshooting of firewall systems, and actively participate in incident response to mitigate security threats.Contract DetailsFully Remote role6 month rolling contract (will extend)EU residence/ Passport holders only€350-380 per dayPlease reply to the role and Next Ventures will be in touch"
+    },
+    {
+        "job_id": 332,
+        "overview": {
+            "title": "Level 2 IT Support Engineer",
+            "area": "in CYPRUS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/41022-level-2-it-support-engineer"
+        },
+        "require": {
+            "skills": [
+                "react",
+                "mysql",
+                "graphql",
+                "elk",
+                "pagerduty",
+                "kubernetes",
+                "jenkins",
+                "bash",
+                "grafana",
+                "jira",
+                "sql"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "BrainRocket",
+            "compare_url": "https://jaabz.com/companies/1073-brainrocket"
+        },
+        "details": "BrainRocket is a software development company and digital solutions provider. The company has created over 40 cutting-edge products spanning 20 different markets.Our team of around 670 tech-savvy professionals successfully deliver scalable projects that are custom-made to the customers’ needs.We also strive to create a culture centered around personal and professional growth for employees, in a positive and welcoming environment.We are looking for a Level 2 IT Support Engineer with relocation to Cyprus.✅ Requirements:✔️1+ years of experience in IT;✔️Experience working with logging, monitoring and alerting tools (e.g. ELK stack, Grafana, PagerDuty);✔️Ability to perform log-level analysis;✔️Strong troubleshooting skills;✔️Willingness to work in a shift schedule (24/7);✔️Experience with bug and issue tracking systems (Jira preferred);✔️Ambition to learn new systems, procedures, techniques in a short period of time;✔️Structured, process-oriented and business-oriented;✔️Strong communication and reporting skills;✔️Self-learning ability, self-motivated and team player;✔️Experience working with gambling industry products (nice to have);✔️Experience with Jenkins (nice to have);✔️Scripting bash/shell (nice to have);✔️Experience with SQL (nice to have);✔️Proficiency in English and Russian.✅ Duties and opportunities:✔️Monitor all systems in production and react to alerts.;✔️Manage incidents’ life cycle until they are fully resolved or provide a workaround solution, escalation to third/fourth level support where required;✔️Support in incident management after deployment ;✔️Perform log-level analysis;✔️Take end-to-end ownership of customer technical issues, including initial troubleshooting, identification of root cause, issue resolution, and communication;✔️Reproduce reported issues in an appropriate customer environment;✔️Gather information to ensure complete availability of details required for root cause analysis;✔️Provide a robust service for monitoring products deployed onto the platform.✅ We offer excellent benefits, including but not limited to:✔️Working with the latest technologies (Nest, Kubernetes, mongo, graphQL, MySQL, etc)🧑🏻‍💻Learning and development opportunities and interesting challenging tasks;📝Official employment in accordance with the laws of Cyprus and the EU, registration of family members or Remote work possibility;✈️ Relocation package (tickets, staying in a hotel for 2 weeks);🏋️‍♂️ Company fitness corner in the office for employees;📚 Opportunity to develop language skills and partial compensation for the cost of language classes;🎁 Birthday celebration present;🏝 Time for proper rest and 24 working days of Annual Vacation;🍲 Breakfasts and lunches in the office (partially paid by the company). Join BrainRocket and rock with us! 🚀"
+    },
+    {
+        "job_id": 333,
+        "overview": {
+            "title": "IT/Data Systems Engineer",
+            "area": "in ITALY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40954-itdata-systems-engineer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "python",
+                "angular",
+                "css",
+                "restful apis",
+                "node.js",
+                "matlab",
+                "openstack",
+                "simulation",
+                "data visualization",
+                "kubernetes",
+                "aws",
+                "docker",
+                "apache",
+                "kafka",
+                "terraform",
+                "ansible",
+                "grafana",
+                "cloud",
+                "containerization",
+                "big data",
+                "data analysis",
+                "hadoop",
+                "spark"
+            ],
+            "industries": [
+                "research services"
+            ]
+        },
+        "compare": {
+            "compare_name": "emso eric",
+            "compare_url": "https://jaabz.com/companies/6838-emso-eric"
+        },
+        "details": "The European Multidisciplinary Seafloor and water column Observatory (EMSO) is a Research Infrastructure at fixed-point monitoring nodes connecting European marine research facilities: from the North Atlantic, to the Mediterranean and the Black Sea. It currently comprises 14 open ocean facilities including 3 shallowwater test sites (see www.emso.eu for details). EMSO is a European Institution set up as an ERIC (European Research Infrastructure Consortium) by decision of the European Commission (September 29, 2016). Its Members are currently States from the European Union although it is open to other external members. Additional information is available on EMSO ERIC website: www.emso.euThe objective of the Call is to attract individuals to undertake the position of IT/Data Systems Engineer at the EMSO ERIC headquarters in Rome, Italy.Application deadline: 4th November 2024, 12:00 CET Estimated starting date: December 2024 Type of contract: Fixed-term employment contract or other contractual arrangements to be agreed upon. Required effort: 18 months of full-time engagement Compensation: to be agreed upon after the first interview round. The compensation amount will be aligned to market standards, depending on the qualifications and experience of the candidate. The Gross remuneration will be inclusive of contributions required by Italian tax and social security regulations for the above-mentioned employment contract type. Missions allowances, authorised travel expenses, and travel subsistence costs are to be reimbursed by EMSO ERIC. In the case of candidates whose residence is not in Rome, it can be agreed on a specific relocation incentive package.Working Language: English Job Profile:EMSO ERIC seeks a skilled IT/Data Systems Engineer, capable of developing and maintaining information systems and data platforms. The successful candidate will manage IT infrastructure and support the execution of European R&D projects. Position responsibilities:● Cloud and IT Infrastructure:Deploy and manage cloud-based (OpenStack) applications and services.Regularly operate and update our federated IT infrastructure (ERDDAP) to ensure data accessibility and integrity.Integrate APIs and software tools into EMSO ERIC data systems.Administer Virtual Research Environments ● Innovative Web Upgrades:Develop and evolve user-friendly interfaces to enable intuitive data exploration and reporting tools (dashboards, graphs, interactive maps).Implement data processing for statistical, monitoring, and quality assurance purposes;Develop user login access and survey capabilities.Create an access portal for accepting and managing project proposals efficiently. ● General IT Support:Provide technical support, including system deployment, maintenance, monitoring, and performance analysis to the EMSO distant community, distributed in 8 countries in Europe.Collaborate with team members and stakeholders to enhance system functionalities. ● Technology watch:Interact with EU consortia and Worldwide initiatives to implement IT technologies in EMSO regional facilities in connection with the EMSO central IT hub and to further set EMSO at the cutting edge of IT technologiesContribute to funded projects for the development of the next generation of IT services, as an EMSO staff member Required Qualifications and Competencies:This individual will routinely interact with people of diverse backgrounds and nationalities from within and outside the EMSO ERIC organisation, so interpersonal and communication skills are necessary.The job allows international visibility and exposure to European and international scientific bodies in marine research in a multi-cultural and stimulating professional environment and can provide additional opportunities for the candidate’s professional and technical growth. ● Education:Master's Degree in Computer Science, Information Technology, Engineering, or Marine Science with relevant data science training.Other relevant educational certificates or technical proficiency in data visualisation, information systems, and data platforms ● Experience:Candidates should have at least 4 years of experience from previous roles similar to the job object of the vacancy. ● Technical Skills:o Experience with web technologies: HTML, CSS, JavaScript, Angular, Node.js.o Experience with data analysis and visualisation tools (Python, MATLAB, Octave, R).o Proficiency in Python programming and RESTful APIs.o Familiarity with big data frameworks (Apache Hadoop/Spark, Kafka, Elastic, Kibana, Grafana).o Fluent in written and spoken English; proficiency in an additional major European language is a plus.o Advantageous: Familiarity with cloud technologies (AWS, OpenStack) and IT automation tools (Ansible, Terraform).o Advantageous: Knowledge of containerization technologies (Docker, Kubernetes). Desirable Attributes:Proven hands-on experience with European marine data repositories.Experience in interdisciplinary international projects involving ocean sciences, broader geosciences, and other scientific domains.Knowledge of EMSO ERIC Regional Facilities/Test Sites is an advantage. Soft Skills:Excellent communication and interpersonal skills.Capacity to develop IT projects with a consortium, including skill in federating people energy and reaching a common vision.Ability to work effectively both in-person and remotely. Working Conditions:The position is based in Rome to collaborate with the local teamFrequent travels in Europe to collaborate and support distant partnersWork can be occasionally requested online during some weekends and holidays.Work development might occasionally fulfil deadlines with short notice. Application Procedure:Applicants should send:i. A cover letter describing and demonstrating the applicant’s suitability for the position and how he/she can carry out the activities and deliver according to EMSO ERIC mission; ii. A CV along with a cover letter as a single PDF document summarising their relevant experience and expertise and motivations for wanting to join EMSO; iii. Names and contact information of at least two relevant references; iv. Applicants must declare to have a clean criminal record. According to Italian Privacy Protection Law n. 196/03 any resume not mentioning explicitly the following wording: ‘I authorise the use of my personal data in accordance with Italian Privacy Protection Law (30/06/2003, n. 196/03)’ will be automatically deleted from our database and consequently not taken into consideration When submitting the application, please use the following subject in your email:“Application for the IT developer with Data Visualization expertise”. Any specific inquiries about this job posting should be sent to recruitment@emso-eu.orgspecifying the term of the sought position. Selection procedure:EMSO ERIC selection and recruitment process is transparent and non-discriminatory. It does\tnot discriminate in terms of race, age, gender, religion or sexual orientation and provides equal employment opportunities to all applicants.The selected candidates will be notified and invited to participate in an individual interview to be held either in person or online. In the interview, the candidate will be subjected to a test to evaluate her/his IT skills specified in the vacancy through simulation exercises to be carried out during the interview. A selection panel shall be established by EMSO ERIC and will include external experts. Upon evaluation of the applications, the selection panel will invite the candidates to an interview in person or remotely. It is expected that the selection process will be completed by November 2024 and that he/she will take up office by December 2024."
+    },
+    {
+        "job_id": 334,
+        "overview": {
+            "title": "IT Project (Product) Manager",
+            "area": "in UKRAINE",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40958-it-project-product-manager"
+        },
+        "require": {
+            "skills": [
+                "figma",
+                "jira",
+                "confluence",
+                "scrum",
+                "product manager",
+                "crm"
+            ],
+            "industries": [
+                "information technology & services"
+            ]
+        },
+        "compare": {
+            "compare_name": "devsx",
+            "compare_url": "https://jaabz.com/companies/5736-devsx"
+        },
+        "details": "Hey there!We're looking for a talented IT Project Manager and want to develop a Product Manager to join our team. If you're interested in long-term projects, where you have the opportunity to grow, choose projects you resonate with, and develop your skills — this role is for you!What we're looking for:✔️ 2+ years of experience as a Project Manager in IT outsourcing (understanding the product side is a plus)✔️ Previous experience in IT is an advantage✔️ Excellent communication, negotiation, networking, and influencing skills✔️ Outstanding customer relationship management skills with a service-oriented mindset✔️ Experience in Agile methodologies such as Scrum, Win-Win, and Lean Thinking✔️ Practical experience using project and product management tools (e.g., JIRA)✔️ Ability to motivate and lead your team towards the goal of 'satisfied Client — satisfied Team'✔️ Upper-intermediate level of English or higher proficiencyMain Responsibilities:✔️ Manage the full cycle of project/product management, from participation in presale to successful project release/support stages✔️ Oversight of scope, budgets, and timelines for one or multiple projects✔️ Develop a vision and roadmap for the product✔️ Evaluate business processes, define requirements, and identify areas for improvement✔️ Provide accurate and timely information, data, and reports on project status, activities, and performance✔️ Manage risks and opportunities to ensure timely and high-quality project deliveries✔️ Prepare progress reports for stakeholders✔️ Research the market and analyze competitors to ensure the product or service remains competitive✔️ Develop and manage requirements and documentation necessary for successful project implementation✔️ Conduct regular team meetings to ensure mutual understanding and address issues✔️ Use project management tools to track progress, resources, and budgetProject:You will work on a project with an innovative solution to enhance operational efficiency for property restoration and trade companies. Integrates tools for job management, CRM, asset tracking, and analytical reporting, addressing the complexities of business management. The platform also supports integrations with popular software such as QuickBooks and Twilio, helping to eliminate workflow fragmentation and improve overall productivity.Would be a plus:✔️ Experience working with the US market✔️ Experience with Jira, Confluence, Figma✔️ PMP certification or equivalentWhat we offer:✔️ Full-time✔️ Salary fixed in USD✔️ Simple corporate management and transparent strategy — we are against bureaucracy!✔️ Flexible work schedule and the opportunity to work remotely from anywhere in the world✔️ A friendly and professional team✔️ English courses twice a week✔️ Sports compensationIf you're ready to take on this exciting opportunity and meet the qualifications, we'd love to hear from you, send your CV!"
+    },
+    {
+        "job_id": 335,
+        "overview": {
+            "title": "IT Specialist (INFOSEC)",
+            "area": "in WASHINGTON DC-BALTIMORE AREA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Part-time",
+            "job_url": "https://jaabz.com/jobs/40966-it-specialist-infosec"
+        },
+        "require": {
+            "skills": [
+                "c",
+                "server",
+                "asa",
+                "responsive",
+                "cybersecurity",
+                "network security",
+                "distributed computing"
+            ],
+            "industries": [
+                "government administration"
+            ]
+        },
+        "compare": {
+            "compare_name": "HHS Staffing & Recruitment Operations Center (SROC)",
+            "compare_url": "https://jaabz.com/companies/6841-hhs-staffing-recruitment-operations-center-sroc"
+        },
+        "details": "This position is in the Department of Health and Human Services, Office of the Secretary of Health and Human Services, Office of the Assistant Secretary of Administration (ASA), Office of the Chief Information Officer (OCIO), Office of Information Security (OIS), Cybersecurity Operations (CSO) located in Atlanta, Georgia, Rockville, Maryland, and Washington, District of Columbia.DutiesYou Will Perform a Variety Of The Most Challenging And Complex IT Duties Requiring The Application Of Expert Knowledge, Including Work That Involves a Combination Of Analyzing, Designing, Developing, Testing, Or Implementing Systems, Networks, And Data To Meet The Business Needs To Include Security Requirements Of Customer Organizations. Your Daily Duties Will Include:Modifying existing or developing new methods and approaches; interpreting, and adapting guidelines, applying new developments to previously unsolvable problems, and proposing significant changes independently or as a team member.Planning, designing, developing, and enhancing IT techniques and methods responsive to OCIO and HHS operational and business requirements, including efficiently using available resources.Leading projects and teams and independently supporting emerging IT requirements.Planning, coordinating, and facilitating projects and assignments in various areas that significantly impact the delivery of IT customer support and asset management.Conducting functional and connectivity testing to ensure continuing operability.Designing group policies and access control lists to ensure compatibility with organizational standards, business rules, and needs.Identifying, organizing, facilitating and/or sustaining mutually beneficial partnerships and alliances with internal and external stakeholders.*Duties as shown are at the full performance level (FPL) of the GS-13. Duties will be developmental in nature when filled below the FPL.QualificationsApplicants must demonstrate that they meet the Basic AND Specialized Experience requirements as noted below.Basic Requirement: You must have IT-related experience demonstrating each of the four competencies listed below:Attention to Detail - Is thorough when performing work and conscientious about attending to detail.Customer Service - Works with clients and customers (that is, any individuals who use or receive the services or products that your work unit produces, including the general public, individuals who work in the agency, other agencies, or organizations outside the Government) to assess their needs, provide information or assistance, resolve their problems, or satisfy their expectations; knows about available products and services; is committed to providing quality products and services.Oral Communication - Expresses information (for example, ideas or facts) to individuals or groups effectively, taking into account the audience and nature of the information (for example, technical, sensitive, controversial); makes clear and convincing oral presentations; listens to others, attends to nonverbal cues, and responds appropriately.Problem Solving - Identifies problems; determines accuracy and relevance of information; uses sound judgment to generate and evaluate alternatives, and to make recommendations.Specialized Experience, GS-12:You must possess at least one year of specialized experience equivalent in difficulty and responsibility to the GS-11 level in the Federal service (obtained in either the public or private sectors) performing (3) of the (4) duties listed below:Providing Windows operating system management for local servers and other distributed computing environments (to include installing, configuring, or maintain operating systems).Writing custom configurations or scripts to operate a distributed server environment.Monitoring and troubleshooting IT system and server malfunctions.Applying network security policies, guidance, and procedures.Specialized Experience, GS-13:You must possess at least one year of specialized experience equivalent in difficulty and responsibility to the GS-12 level in the Federal service (obtained in either the public or private sectors) performing (4) of the (5) duties listed below:Providing Windows operating system management for local servers and other distributed computing environments (to include installing, configuring, and maintaining operating systems).Writing custom configurations or scripts to operate and manage a distributed server environment.Identifying, troubleshooting, and resolving IT system and server malfunctions.Implementing security protocols, such as conducting vulnerability assessments and risk management.Implementing and monitoring network security measures.All qualification requirements must be met by the closing date of the announcement.EducationThis job does not have an education qualification requirement.Additional informationThis announcement will be open for 7 business days OR until the first 150 applications have been received, whichever happens first.**INCENTIVESIncentives may be authorized; however, this is contingent upon multiple factors, including funds availability. If authorized, certain incentives may require you to sign a service agreement to remain in the Federal government for a period of up to 3 years. Note: This statement does not imply nor guarantee an incentive will be offered and paid. Incentives may include the following: moving expenses, recruitment or relocation incentive; student loan repayment, superior qualifications appointment, creditable service for annual leave for prior non-federal work experience or prior uniformed military service, etc.In accordance with Executive Order 12564 of September 14, 1986, The Department of Health and Human Services (HHS) is A Drug-Free Federal Workplace. The use of illegal drugs, on or off duty, by Federal employees is inconsistent not only with the law-abiding behavior expected of all citizens, but also with the special trust placed in such employees as servants of the public.Reasonable Accommodation: This agency provides reasonable accommodation to applicants with disabilities. If you need a reasonable accommodation for any part of the application and hiring process, please see Agency Contact Information for whom to contact for more info. The decision on granting reasonable accommodation will be made on a case-by-case basis. You must contact the HR contact on the vacancy announcement at least three business days before the closing date of this announcement to receive assistance. For more information on disability employment, please visit https://www.opm.gov/policy-data-oversight/disability-employment/Selective Service: Males born after December 31, 1959 must be registered or exempt from Selective Service - http://www.sss.govCareer Transition Program: This program applies to Federal service employees whose positions have been deemed surplus or no longer needed, or employees who have been involuntarily separated from a Federal service position within the competitive service. To receive selection priority for this position, you must: 1) meet eligibility criteria for CTAP or ICTAP; 2) be rated well-qualified for the position; and 3) submit the appropriate documentation to support your CTAP or ICTAP eligibility. Well-Qualified includes those applicants whose knowledge, skills, and abilities clearly exceed the minimum qualification requirements for the position. For information on eligibility criteria and required documentation, go to: http://www.opm.gov/rif/employee_guides/career_transition.aspPolitical appointment: Beginning January 1, 2010, agencies must seek prior approval from OPM before they can appoint a current or recent political appointee to a competitive or non-political excepted service position at any level under the provisions of title 5, United States Code. If you are currently, or have been within the last 5 years, a political Schedule A, Schedule C, or Non-career SES employee in the executive branch, you MUST disclose that to the Human Resources Office.If you are unable to apply online, please contact the Mid-Atlantic Services Branch at NORFOLKMAIL@OPM.GOV for more information.Read more Help  A career with the U.S. government provides employees with a comprehensive benefits package. As a federal employee, you and your family will have access to a range of benefits that are designed to make your federal career very rewarding. Opens in a new windowLearn more about federal benefits.Review our benefitsEligibility for benefits depends on the type of position you hold and whether your position is full-time, part-time or intermittent. Contact the hiring agency for more information on the specific benefits offered.Office of the Chief Information Officer200 Independence Avenue, S.W.Washington, DC 20201US"
+    },
+    {
+        "job_id": 336,
+        "overview": {
+            "title": "IT Network Lead &amp;ndash; Fully Remote",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40875-it-network-lead-ampndash-fully-remote"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "vpn",
+                "wan",
+                "lan",
+                "ips",
+                "vmware",
+                "itil",
+                "firewalls",
+                "ids",
+                "switches",
+                "wireless",
+                "routers",
+                "nutanix",
+                "san",
+                "nas",
+                "aruba",
+                "cloud",
+                "technical expertise",
+                "network security"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "crg recruitment ltd",
+            "compare_url": "https://jaabz.com/companies/3002-crg-recruitment-ltd"
+        },
+        "details": "IT Network Lead - Fully RemoteCRG Recruitment are working with our client to recruit an IT Network Lead and you will be responsible for ensuring all Network systems are monitored and available across my client.You will be working in a small team and providing solutions to escalated technical issues as well as providing a high level of technical expertise to the business.My client’s environment is spread over 90+ sites supporting 10,000+ users!Your responsibilities will include: Ensuring all Network systems are monitored and available(90+ sites, 10,000+ users) Technical governance and design of network solutions Implementing policies, processes and redefining blueprints for the Network Infrastructure HLD/LLD network designs for change projects(New Services, Sites, Security Projects) Configuring and installing various network devices and services (e.g. routers, switches, firewalls, load balancers, VPN, QoS) Supporting the installation of various server infrastructure devices and services (e.g. Servers, SAN’s, NAS’s, Nutanix, VMWare, Hyper-V and Azure Cloud Services) Ensure all network systems are patched, supported, maintained and updated including service packs, patches, hot fixes and security configurations To advise on capacity planning, monitoring performance and ensuring system availability and reliability in line with projected growthTo be successful as a Network Lead you'll need: Expert level Knowledge of Networking Expert level knowledge of SD-WAN/SASE technologies Expert level knowledge of Zscaler or similar SSE technologies Expert Level Knowledge of HP/Aruba LAN switching Expert Knowledge of Cisco LAN switching Expert Knowledge of Cisco Meraki switching/Wireless Expert Knowledge of Azure network technologies Extensive knowledge of network security enforcement tooling eg IDS/IPS/VRF’s, ZeroTrust Expert Knowledge of firewalls technologies Knowledge of networking monitoring tools Extensive network troubleshooting skills using packet captures Willingness to travel and work with all IT departments Strong communication skills, written and oral The ability to manage and coordinate 3rd Party resource The ability to manage and co-ordinate team members Knowledge and experience of Hypervisor/Cloud technologies Knowledge of ITIL v4My client are offering a salary of up to £70,000 depending on experienceInterested!?! Send your up to date CV to Chris Butler at CRG Recruitment for immediate reviewCRG Recruitment are acting as an employment agency in regards to this position"
+    },
+    {
+        "job_id": 337,
+        "overview": {
+            "title": "Lead Administrator- Windows",
+            "area": "in POLAND",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40834-lead-administrator-windows"
+        },
+        "require": {
+            "skills": [
+                "shell scripting",
+                "server",
+                "windows server",
+                "system administration",
+                "patch management",
+                "vendor coordination"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Wipro",
+            "compare_url": "https://jaabz.com/companies/706-wipro"
+        },
+        "details": "About Us:With 900+ employees in Poland supporting over 45 clients, we leverage our holistic portfolio of capabilities in consulting, design, engineering, operations, and emerging technologies to help clients realize their boldest ambitions and build future-ready, sustainable businesses. It is the freedom provided to every individual at Wipro to learn, grow and create a career path that makes us an organization of opportunities beyond boundaries. Beyond boundaries of region, age, gender, ability, and routine. We invite you to be a part of this experience!Location and workmode: Gdansk/Warsaw/Remote, PolandType of Employment: B2b/UoPProject description:Step into the heart of a significant IT transformation spanning Workplace, Infrastructure, and Platform Services, as we partner with a major Financial Services client. This is your opportunity to be part of a dynamic team driving innovation and change in the tech industry.Role & Responsibilities:Troubleshooting the incidents & problems reported on the serversProvide the root cause analysis on the major incidents/problemsTo carry out the scheduled activities like Daily Checklists, Server reboot, Etc.Monitoring of logs and alertsVulnerability remedy & Patch management H/W troubleshooting & Vendor coordination Firmware & BIOS upgrade Contribute to internal knowledge management systemConduct timely and accurate upgrades, patches, clustering, support, and configuration and management in accordance with change and release management processesDesign and implement enterprise Windows Server solutions that meet business requirementsRequirements:Experience on Windows 2016 , 2019 , 2022.Strong Knowledge on troubleshooting skills on Windows server.Knowledge on Remote system administration.Understanding of capacity planning, performance Monitoring and tuning. Hand-on knowledge on various RAID technologies (RAID 0+1, RAID 1, RAID 5 etc.).Knowledge is on Automation –VRA will be added advantages.Power shell scripting .What we offer:Strong flexible benefits package that you can tailor to your own needs and choose Multisport card, shop vouchers and many others – MyBenefit cafeteriaPremium insurance for medical services for employee and family members- LuxmedLife & Disability Insurance for employees and family members- GeneraliProfitable Voluntary Pension FundSocial Funds benefits: holiday bonuses, allowance for kindergartens, etc.Integration and cultural events for employeesReward and recognition program for high performersEmployee Referral bonusesRelocation assistance - Accommodation, travel and other expenses coveredFriendly and chill atmosphere and company cultureEqual Opportunity Employer:We are an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, marital status, age, ethnic and national origin, sexual and political orientation and disability status, or any other characteristic protected by law.Internal Reporting and Whistleblower Protection:Wipro IT Services Poland Sp. z o.o. adheres to the Internal Reporting and Whistleblower Protection Regulations. Candidates can submit internal reports via email to ombuds.person@wipro.com, through the Internet at www.wiproombuds.com, or by post/courier to Wipro's registered office."
+    },
+    {
+        "job_id": 338,
+        "overview": {
+            "title": "System Administrator",
+            "area": "in MALTA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40851-system-administrator"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "firewalls",
+                "vpns",
+                "aws",
+                "bash",
+                "cloud",
+                "powershell",
+                "cybersecurity"
+            ],
+            "industries": [
+                "gambling facilities and casinos"
+            ]
+        },
+        "compare": {
+            "compare_name": "techtellent",
+            "compare_url": "https://jaabz.com/companies/6829-techtellent"
+        },
+        "details": "Are you ready to make an impact on a growing tech team? At TechTellent, we're seeking a driven Systems Administrator to join our growing team of four. You'll work closely with senior leadership, help shape IT processes, and mentor junior staff—all while being at the forefront of cloud platform management and cybersecurity.What You'll Be Doing:Collaborate daily with the IT Support Operations Director (your manager) and the Senior SysAdmin to create and maintain IT and operational processes from scratch.Mentor and support junior system admins and IT support staff, sharing your expertise and guidance.Lead cloud management (AWS, Azure, Google Cloud) and hybrid cloud environments, ensuring optimal performance and security.Shape cybersecurity practices with firewalls, VPNs, and identity management, keeping our systems secure and efficient.What You Bring:Proven experience with cloud platforms and hybrid cloud setups.Strong knowledge of cybersecurity practices, including firewalls, VPNs, and identity management.Scripting skills (PowerShell, Bash, Python) for automation and process optimization.Bonus: Experience in the iGaming industry.Why Join Us?People-Driven Culture: We value people over processes. You'll join a supportive and collaborative team.Tech Variety: You'll work with an exciting range of technologies, constantly growing your skills.Global Reach: We develop software solutions for clients all over the world.International Talent: Collaborate with a diverse and talented team.Work from Anywhere: Whether you're at home or on the go, we offer flexibility to work from any location.Challenging Projects: You'll enjoy a balance of routine and cutting-edge tasks that push your abilities.Development: English lessons and continual learning opportunities ensure you're always growing."
+    },
+    {
+        "job_id": 339,
+        "overview": {
+            "title": "FPGA Network Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40793-fpga-network-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "ai",
+                "fpga",
+                "xilinx",
+                "ethernet",
+                "prototyping",
+                "machine learning"
+            ],
+            "industries": [
+                "industrial machinery manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "langham recruitment",
+            "compare_url": "https://jaabz.com/companies/1492-langham-recruitment"
+        },
+        "details": "FPGA Network Engineer | London | Hybrid | Up to £60k | Lucrative Stock OptionsAre you an FPGA Engineer with high-speed computer networking experience? Do you have a background in Optical Computer Networks & Systems? Are you looking to work on cutting edge products in AI and Machine Learning?Then this might just be the role for you!We are working with a disruptive London based Computer Networking company who are working on the cutting edge of AI and Machine learning technology with applications for increased productivity in Data Centre’s and HPCs.They are looking for FPGA Engineers with strong High-Speed networking experience to join them in their mission to revolutionise AI systems whilst reducing energy consumption and stiving for a sustainable future.This role is suitable for candidates with a Batchelors, Masters or PhD in related fields with a strong desire to contribute in a commercial setting.Key responsibilities:Work within a multidisciplinary R&D team to generate product ideas, product concepts and resolve any issues.Presenting products internally to management and other stakeholders.Inhouse and external prototyping.Delivering FPGA based systems for internal and client use.Delivering risk analyses, test plans, protocols report writing and documentation for FPGA Systems.Preferred experience:Experience in FPGA design for Optical Networks and Systems.Experience with high-speed interfacing and Memory Access such as PCIe, CXL, RDMA, DDR4, Ethernet & GTM.Understanding of clock domain & crossing techniques.Understanding of FPGA tool flows (synthesis, partitioning, place & route, timing analysis).RTL skills with SystemVerilog, Verilog & VHDL.Experience with Xilinx Versal Premium & Intel Agilex 7.Scripting experience with TCL and/or Python.Experience with Questa, ModelSim, GHDL, Verilator, Quartus, Vivado & Vitis.What’s in it for you?Up to £60k DOELucrative stock options.25 days holiday + bank holidays + Xmas/New Years Shutdown.Hybrid working.Relocation assistance.Visa sponsorship provided"
+    },
+    {
+        "job_id": 340,
+        "overview": {
+            "title": "Database Administrator - Active Pooling",
+            "area": "in PHILIPPINES",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40747-database-administrator-active-pooling"
+        },
+        "require": {
+            "skills": [
+                "mysql",
+                "postgresql",
+                "sql server",
+                "server",
+                "sql"
+            ],
+            "industries": [
+                "non-profit organizations and primary and secondary education"
+            ]
+        },
+        "compare": {
+            "compare_name": "activate talent",
+            "compare_url": "https://jaabz.com/companies/2241-activate-talent"
+        },
+        "details": "DISCLAIMER: Please note that this job posting is for active pooling purposes only. By submitting your application, you are expressing interest in potential future opportunities with Activate Talent. Your application will be kept on file, and we will reach out to you when a role becomes available that matches your qualifications and experience.Job Overview:The Database Administrator will be responsible for managing, maintaining, and optimizing database systems to ensure high performance and data integrity. This role will involve monitoring database performance, implementing security measures, and supporting data-related projects across various teams within the organization.Key Responsibilities:Administer and maintain database systems, ensuring optimal performance and reliabilityMonitor database performance and troubleshoot issues to enhance overall efficiencyImplement and manage database security measures to protect sensitive informationBackup and restore databases effectively to ensure data integrity and availabilityCollaborate with development and analytics teams to support data-related projects and requirementsDevelop and maintain documentation regarding database designs, configurations, and proceduresStay updated with industry best practices and emerging technologies in database managementProvide support for database migration and upgrades as neededRequirementsProven experience as a Database Administrator or in a similar roleProficiency in database management systems such as MySQL, PostgreSQL, or SQL ServerStrong knowledge of database design, backup/recovery strategies, and performance tuningExperience with database security protocols and data protection measuresFamiliarity with scripting languages for automating database tasksStrong analytical and problem-solving skillsGood communication and collaboration abilitiesAbility to work independently and manage multiple priorities in a fast-paced environmentBenefitsPermanent remote work"
+    },
+    {
+        "job_id": 341,
+        "overview": {
+            "title": "Level 1 SOC Analyst (with relocation to Cyprus)",
+            "area": "in CYPRUS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40698-level-1-soc-analyst-with-relocation-to-cyprus"
+        },
+        "require": {
+            "skills": [
+                "gdpr",
+                "ips",
+                "firewalls",
+                "incident response",
+                "ids",
+                "siem",
+                "dss",
+                "pci dss",
+                "cybersecurity"
+            ],
+            "industries": [
+                "gambling facilities and casinos"
+            ]
+        },
+        "compare": {
+            "compare_name": "BrainRocket",
+            "compare_url": "https://jaabz.com/companies/1073-brainrocket"
+        },
+        "details": "BrainRocket is a software development company and digital solutions provider. The company has created over 65 cutting-edge products spanning 20 different markets. Our team of around 700 tech-savvy professionals successfully deliver scalable projects that are custom-made to the customers’ needs. We also strive to create a culture centered around personal and professional growth for employees, in a positive and welcoming environment.We are looking for a talented Security Operations Center Analyst who will join our Infomation Security team in the Cyprus office.✅ Responsibilities:✔ Monitoring and analysis:Continuously monitor security alerts and events from various sources including SIEM, IDS/IPS, firewalls, and other security tools.Perform initial analysis of security events to identify potential threats and vulnerabilities.Analyze network traffic and system logs to detect malicious activities and security breaches.✔ Incident response:Respond to and investigate security incidents in a timely manner.Escalate incidents to SOC L2 or relevant teams as necessary.Assist in the coordination of incident response efforts and provide documentation of incidents.✔ Reporting, documentation and continuous Improvement:Maintain accurate and detailed records of security incidents and actions taken.Prepare incident reports.Contribute to the development and improvement of SOC processes and procedures.Participate in post-incident reviews and suggest improvements.✅ Requirements:✔ 1-2 years of experience in a security operations or IT security role.✔ Understanding of information security principles, and best practices.✔ Excellent written and verbal communication skills are required. The ability to convey complex security concepts in a clear and understandable manner to employees at all levels.✔ Strong analytical and problem-solving skills.✔ Familiarity with security information and event management (SIEM) tools.✔ Experience with IDS/IPS, firewalls, and other security technologies.✅ Nice to have: ✔ A Bachelor's degree in Computer Science, Information Technology, Cybersecurity, or a related field.✔ Familiarity with regulatory requirements such as ISO27001, ISO27701, PCI DSS, GDPR, and others.✅ We offer excellent benefits, including but not limited to:🧑🏻‍💻Learning and development opportunities and interesting challenging tasks.📝Official employment in accordance with the laws of Cyprus and the EU, registration of family members.✈️ Relocation package (tickets, staying in a hotel for 2 weeks).🏋️‍♂️ Company fitness corner in the office for employees.📚 Opportunity to develop language skills and partial compensation for the cost of language classes.🎁 Birthday celebration present.🏝 Time for proper rest and 24 working days of Annual Vacation.🍲 Breakfasts and lunches in the office (partially paid by the company).Join BrainRocket and rock with us! 🚀Про компанію BrainrocketBrainRocket is one of the fast-growing IT companies based in Cyprus.We develop products and deliver them to users in dozens of countries. Our main asset is great people with unique experiences that grow with the company.The BROforce already includes 700 bright minds creating brave ideas and products. Our goal is to make Cyprus a central South-Eastern Europe software hub."
+    },
+    {
+        "job_id": 342,
+        "overview": {
+            "title": "Storage Administrator",
+            "area": "in POLAND",
+            "experience": "Associate",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40638-storage-administrator"
+        },
+        "require": {
+            "skills": [
+                "storage",
+                "itil",
+                "patch management",
+                "ansible",
+                "cloud"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Wipro",
+            "compare_url": "https://jaabz.com/companies/706-wipro"
+        },
+        "details": "With 900+ employees in Poland supporting over 45 clients, we leverage our holistic portfolio of capabilities in consulting, design, engineering, operations, and emerging technologies to help clients realize their boldest ambitions and build future-ready, sustainable businesses. It is the freedom provided to every individual at Wipro to learn, grow, and create a career path that makes us an organization of opportunities beyond boundaries of region, age, gender, ability, and routine. We invite you to be a part of this experience!Location and Work Mode: Warszawa or Gdansk, Hybrid work modeType of Employment: Employment ContractRole & Responsibilities:• Operational Support and Infrastructure Management.• Incident handling and troubleshooting.• Service Requests and Change Requests handling.• Infrastructure optimization and Right sizing.• Infrastructure Deployment and Configuration.• Capacity and Performance analysis and optimization.• Patching and Upgrade.• Continuous Improvement and Cost Optimization.• Root Cause Analysis.• User Account Management.• Update storage infrastructure design and architecture documents.• Physical installation of Storage devices, software installation, and installation of management tools.• Vendor hardware compatibility list (HCL) review, notification, and compliance.• Manage lifecycle of storage hardware and software.• Patch management and hardening of storage software and management tools.• Planning and scheduling of upgrades and patches.• Planning and execution of release activities for storage environments• Perform interoperability testing and ensure compliance with vendor best practices.• Perform monthly inventory testing and reporting for storage systems.• Support, plan, coordinate and manage maintenance activities for storage infrastructure.• Plan, support, and coordinate installation and decommissioning of physical hardware.Requirements:• Good command of:• NetApp OnCommand Active IQ Unified Manager, NetApp Cloud Insights.• IBM Storage Insights, IBM Spectrum Control.• Huawei System Reporter, Huawei eService, SmartKit.• Brocade SANNav, Brocade Support Link (BSL).• automation with RedHat Ansible.• ITIL- certification preferred.• documentation and presentation skills. Required certification one of:• NetApp Certified Data Administrator (NCDA)• IBM Virtualized Storage V2 Certification• IBM Enterprise Storage Technical Support V5 Certification• Huawei - HCNA-Storage-BSSN and Huawei - HCIE-StorageWhat we offer:• Flexible benefits package tailored to your needs (Multisport card, shop vouchers, etc. – via MyBenefit cafeteria)• Premium medical services for employees and family members (Luxmed)• Life & Disability Insurance for employees and family members (Generali)• Profitable Voluntary Pension Fund• Social Fund benefits: holiday bonuses, kindergarten allowances, etc.• Integration and cultural events for employees• Reward and recognition programs for high performers• Employee Referral bonuses• Relocation assistance: accommodation, travel, and other covered expenses• Friendly and inclusive company cultureEqual Opportunity Employer: Wipro is an Equal Opportunity Employer. We provide consideration for all qualified applicants regardless of race, color, religion, gender, marital status, age, ethnicity, national origin, sexual orientation, political views, disability, or any other characteristic protected by law.Internal Reporting and Whistleblower Protection: Wipro IT Services Poland Sp. z o.o. adheres to the Internal Reporting and Whistleblower Protection Regulations. Candidates can submit internal reports via email to ombuds.person@wipro.com, through the Internet at www.wiproombuds.com, or by post/courier to Wipro's registered office."
+    },
+    {
+        "job_id": 343,
+        "overview": {
+            "title": "PASS Administrator",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Part-time",
+            "job_url": "https://jaabz.com/jobs/40619-pass-administrator"
+        },
+        "require": {
+            "skills": [
+                "ai",
+                "c",
+                "outlook",
+                "excel"
+            ],
+            "industries": [
+                "higher education"
+            ]
+        },
+        "compare": {
+            "compare_name": "york st. john university",
+            "compare_url": "https://jaabz.com/companies/1201-york-st-john-university"
+        },
+        "details": "PASS Administrator G3 - 0.7fte (27hrs/week, permanent) based in our Education programmes teamPASS Administrator G3 - 1fte (fixed term until 31.01.25 with possible extension to August 25)Location: York  Salary: £24,600 to £26,038 per annum Situated in the heart of the vibrant, historic City of York, York St John University has a long and proud tradition as a distinguished education provider, with 2016 marking our 175th anniversary. Our success is founded on the quality of academic teaching and research, our thriving campus environment, our professional and pastoral services, and our values of an inclusive, innovative and ambitious community with a strong sense of belonging.The Team Our Programme Administration & Support Service (PASS) provides a professional administrative service to students and academic staff across our Academic Schools.  Our ethos is to hold the student experience at the heart of everything we do, and we strive to provide a quality of service at all times.The Role  We are seeking to appoint an experienced, proactive and highly self-motivated Administrator.On a day-to-day basis you will act as a point of contact for staff and students, delivering a variety of administrative activities associated with academic programme delivery. These activities include arranging and minuting meetings, processing student assignment extensions and booking trips.You will also take a proactive approach to handling student enquiries, signposting students to School staff or other departments where necessary. Our Administrators are allocated specific areas of the university to work with and will be expected to take the lead supporting specific programmes. This provides a great opportunity to build effective relationships with colleagues.For the permanent role based in the Education programmes team you will also support with accurate and timely data entry, tracking and reporting in relation to our Ofsted obligations. Ideally, you will be available to support with bi-weekly student interview days at certain points of the year, starting at 8am when these occur, however, this can be discussed further at interview.Required Skills And Experience You will have experience of working within an office environment and have an excellent standard of computer literacy with standard software (Microsoft word, excel, Outlook and online collaborative software such as MS Teams etc.) A professional approach, ability to multi-task and willingness to work as effectively and efficiently as possible to provide a high-quality service are essential. You will be a team player and have the ability to communicate at all levels. Additional InformationFor any informal enquiries please contact l.kelly@yorksj.ac.uk for the part-time, permanent role or c.kydd@yorksj.ac.uk for the full-time, fixed term role.It is anticipated that the selection process will include an interview and I.T. task.Unfortunately, this role is not eligible for Skilled Worker Visa sponsorship however we welcome your application if you are able to evidence right to work in the UK via an alternative route.We offer a range of family friendly and inclusive policies and facilities to support staff from different backgrounds. As part of our commitment to providing an inclusive working environment, consideration is given to all requests for job share or flexible working arrangements.Application process supportWe are keen to support you throughout the recruitment process. Before starting your application please refer to the attached candidate guidance which provides advice about completing the application process.If you require a reasonable adjustment in order to apply for this position please contact vacancies@yorksj.ac.uk. Within the application form there is an opportunity for you to request a reasonable adjustment at the interview stage of the process, however if you wish to discuss this in further detail at any point in the process please do not hesitate to contact us. The following resource may help you adapt the device you are using to apply to suit your needs My Computer My Way (abilitynet.org.uk)Please note that CVs are not accepted in place of the application form. Within the application process you will be asked to answer a selection of work-related questions. Our aim is to get to know you, and understand your individual skills and experience, and how you would apply these within the role. We are aware that AI can assist you with this, but we would prefer you to share your answers in your own words.Our Benefits PackageWe offer a wide range of employee benefits including - Excellent annual leave entitlement, including five discretionary university closure days over the Christmas period Disability leave (applies to staff who have disclosed a disability and is also available to staff with disabled dependants) Pension scheme Health Cash Plan after six months service Employee Assistance Programme Paid leave for Armed Forces Reservists On-campus courses, one-to-one tutorials, and online resources to help you develop your digital skills and work with new software Relocation expenses package for certain roles Reimbursement of Skilled Worker Visa application fees and Visa loan scheme for additional costs (if applicable to the role)Further Information About Life At YSJOur candidate brochure provides further information about our culture, achievements and testimonials from our employees.Further information about our working arrangements and the benefits of working for York St John can be found on our websiteThe latest news, views and stories from our staff and students can be found here.We are committed to managing and reducing our environmental impact and to promoting sustainable development wherever we can, read more here.Closing Date -  Wednesday 30 October 2024 at midnightProvisional Interview Date -  Monday 18 November 2024Further DetailsJob DescriptionFurther InformationCandidate application form guidanceEmail details to a friendApply OnlineShareView All VacanciesView Previous List"
+    },
+    {
+        "job_id": 344,
+        "overview": {
+            "title": "IT Procurement and Operations Administrator",
+            "area": "in SOUTH AFRICA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40601-it-procurement-and-operations-administrator"
+        },
+        "require": {
+            "skills": [
+                "outlook",
+                "excel"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "devfinders",
+            "compare_url": "https://jaabz.com/companies/3171-devfinders"
+        },
+        "details": "Join a diverse team as an IT Procurement and Operations Administrator and play a pivotal role in delivering exceptional technical support services to valued clients. This is an exciting opportunity for a highly motivated individual with a proven admin background, procurement and technical support experience who enjoys providing outstanding customer service.Duties and Responsibilities:Act as the first point of contact for helpdesk tickets.Assign tickets accordingly and efficiently via the ticketing system (Freshdesk)Maintain and update Excel reportsManage and report on the Help Desk ticketing systemMaintain hardware and software inventoryAssist with purchasing tech equipment and follow up on ordersCoordinate with vendors on hardware replacementsPromptly address and resolve customer inquiries and issues with professionalism and courtesyMaintain accurate records of all customer interactions, troubleshooting steps, and resolutionsCreate technical documentation to aid in future customer inquiriesCollaborate with other departments to escalate and resolve issues, keeping clients and colleagues updated on progressCoordinating technical staff, such as assigning engineers to different sites or projects?What’s In It For You -Salary: R6 500 – R7500 per month depending on experience40 days paid holiday annuallyFull remote working (8:30am – 17:00pm UK time)Remote Work Requirements:As a remote employee, you are expected to have access to a reliable internet connection and a suitable workspace. You should also be able to communicate effectively with team members through various virtual communication tools.Mandatory Skills:Minimum 2 years of experience in technical support/helpdesk and proven administration experience.**Proficient in MS Word, Excel, Outlook, and Teams.**Knowledge of software applications, networks, and troubleshooting techniques is advantageous.**Outstanding customer service skills with the ability to handle difficult and complex situations.**Excellent communication skills, both written and verbal.**Ability to work well under pressure and meet tight deadlines.**Highly organized with strong attention to detail.**Strong administration skills.**"
+    },
+    {
+        "job_id": 345,
+        "overview": {
+            "title": "IT Application Production Support Engineer (relocation to Belgium)",
+            "area": "in PORTUGAL",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40482-it-application-production-support-engineer-relocation-to-belgium"
+        },
+        "require": {
+            "skills": [
+                "oracle",
+                "cobol",
+                "unix",
+                "linux",
+                "cloud",
+                "powershell",
+                "scrum",
+                "sql",
+                "excel",
+                "powerpoint"
+            ],
+            "industries": [
+                "information services"
+            ]
+        },
+        "compare": {
+            "compare_name": "Hexa Consulting",
+            "compare_url": "https://jaabz.com/companies/3906-hexa-consulting"
+        },
+        "details": "We are seeking a talented IT Application Production Support Engineer willing to relocate to or currently located in Brussels, Belgium.As an IT Application Production Support Engineer, you will play a crucial role in ensuring the operational quality, availability, and business continuity of IT systems. Working within the Application Production Support squad, you will be responsible for the end-to-end (E2E) Level 2 and Level 3 production support of applications related to Payments, Daily Banking, and Risk & Credits. Your mission includes:Providing L2 & L3 support for go-lives, service availability, and on-call 24/7 services.Ensuring the smooth deployment of new business releases and IT operational support.Maintaining high operational standards while balancing time-to-market and system reliability.Objectives:Ensure that handover-to-operation processes, including knowledge documentation and monitoring, are fully applied.Ensure alignment with group-wide incident, problem, change, and request management processes.Support teams in adopting agile practices with a clear framework, autonomy, and accountability, with leadership acting as servant leaders.Contribute to an efficient, high-quality first and second-line support for all IT solutions.Context of the Mission:You will be part of a production support squad responsible for business and technical applications across multiple domains. This squad is accountable for supporting applications related to Daily Banking, Payments, and Risk & Credits in both QA and Production environments. Collaboration with international partners, particularly around the Money Transfer System (MTS) and other backend applications, is essential to ensure smooth deployments and operations.Key Responsibilities:Application Support (Run & Deployment):Handle incidents in both QA and Production environments, particularly within the Payments Tribe.Ensure timely and correct deployments, ensuring that they are fully implemented and functional in the operational environments.Assist in preparing detailed runbooks, identifying stakeholders, and coordinating actions.Analyze technical dependencies between components and ensure Current State Architecturedocumentation is kept up to date.Create and maintain all necessary support documentation.Incident Management:Investigate, troubleshoot, and resolve incidents, documenting the resolution progress and solutions.Analyze root causes of incidents and implement solutions, escalating to the Incident Manager when necessary.Collaborate with the Scrum Master to ensure timely and efficient resolution of incidents.Mandatory Skills & Experience:Linux OS (Medior level)Oracle/SQL Databases (Medior level)Experience in automated batch schedulingProficiency with MS Office tools (Excel, Word, PowerPoint)Willingness to participate in an on-call rotation (every 4 weeks)Preferred Skills & Experience:Experience with Mainframe z/OS:DB2 for z/OS, SQL, SPUFIDB2 and IMS utilitiesTSO/ISPF, JCLCobolExperience in Unix/Linux scripting (Powershell)Knowledge of MQ SeriesFamiliarity with CTRL-M distributed schedulingSecond-line support experienceSome knowledge of cloud environmentsExperience in the deployment of business applicationsWhy Join Us?Official full-time employment with an indefinite contract from the startGreat relocation packageHealth insurance providedHybrid work model: 2 days on-site, 3 days remoteAccess to Udemy Business subscription with thousands of workshops and coursesCollaborative and innovative work environmentEngagement in diverse and challenging projects to keep you motivated and enhance your skills"
+    },
+    {
+        "job_id": 346,
+        "overview": {
+            "title": "System Administrator I",
+            "area": "in LAS VEGAS METROPOLITAN AREA",
+            "experience": "Associate",
+            "flexibility": "Visa sponsorship",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40486-system-administrator-i"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "ccna",
+                "vmware",
+                "windows server",
+                "nac",
+                "active directory",
+                "o365",
+                "vcenter",
+                "mcsa",
+                "voip",
+                "cloud"
+            ],
+            "industries": [
+                "computer and network security"
+            ]
+        },
+        "compare": {
+            "compare_name": "vanguard integrity professionals",
+            "compare_url": "https://jaabz.com/companies/6791-vanguard-integrity-professionals"
+        },
+        "details": "**This role is 100% in office in Las Vegas, NV. There is no relocation or sponsorship available for this position. BASIC PURPOSEVanguard Integrity Professionals has a unique in-office IT position available for a System Administrator I. The successful incumbent will be joining our highly qualified team of professionals to maintain our company’s IT systems.DUTIESDuring your role as a System Administrator I, you will be responsible for the following:VMWare vCenter administration, configuration and troubleshootingInstalls and maintains end-user and hardware and software, including PC’s and printersInstalls, connects network devices, rack mount servers, and maintains local area network hardwareCoordinate change requests with management and end usersProvide remote assistance to remote employeesInstall and configure new services and work independently on projectsUser and computer administration using Active DirectoryAdvanced skills using Active DirectoryWSUS using SCCMDDesktop imaging using SCCMMicrosoft Exchange 2016/O365 administrationWindows Server 2012, 2016, 2019 administrationVulnerability managementPREFERRED QUALIFICATIONS & EDUCATIONAL REQUIREMENTSIn-depth knowledge and experience with VMware Backup administrationMicrosoft SharePoint 2019Microsoft Lync 2013Cisco Routing, Switching, VOIP, NACBasic Cisco CUCM system administrations relating to phone deploymentApplication package using SCCMExceptional interpersonal, written and verbal communication skillsAbility to learn on the jobAbility to adapt to changing prioritiesAbility to work in a team environmentAbility to analyze and articulate and implement solutionsMinimum of 5 years of experience in IT or Cloud Computing2 years of experience using cloud migrations2 years of experience using Azure and Office 365The following certifications are preferred but not required:Microsoft MCSA: Windows 10Cisco CCNASecurity +PHYSICAL DEMANDSThe physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.HIGHLIGHTS100% in office positionBenefits include: Medical, Dental, Vision, Short Term Disability, AD&D, Life InsurancePaid time off includes: Vacation, Sick, Holidays, Jury Duty and Bereavement401K with 4% employer matchEducational Assistance'Vanguard Cares” BenefitDirect DepositOnsite Gym**Salary range is $68,000 - $75,000 annually. No relocation assistance available.Vanguard Integrity Professionals is committed to the principle of equal employment opportunity for all employees and to providing employees with a work environment free of discrimination and harassment. All employment decisions at Vanguard Integrity Professionals are based on business needs, job requirements and individual qualifications, without regard to race, color, religion or belief, national, social or ethnic origin, sex (including pregnancy), age, physical, mental or sensory disability, HIV status, sexual orientation, gender identity and/or expression, marital, civil union or domestic partnership status, past or present military service, family medical history or genetic information, family or parental status, or any other status protected by the laws or regulations in the locations where we operate."
+    },
+    {
+        "job_id": 347,
+        "overview": {
+            "title": "IT Application Manager Stowage Planning",
+            "area": "in GDANSK METROPOLITAN AREA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40504-it-application-manager-stowage-planning"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "continuous integration",
+                "technical expertise"
+            ],
+            "industries": [
+                "maritime transportation"
+            ]
+        },
+        "compare": {
+            "compare_name": "Hapag-Lloyd AG",
+            "compare_url": "https://jaabz.com/companies/1094-hapag-lloyd-ag"
+        },
+        "details": "Job DescriptionRole Overview:We are seeking a dedicated and technical IT Application Manager to manage our stowage planning applications, ensuring continuous integration and operational excellence for our fleet's onboard and onshore stowage systems. You will be responsible for the entire lifecycle management of our applications, collaborating with vendors, coordinating project rollouts, and providing support to our onshore teams and vessel crews. This role requires a proactive and hands-on individual who excels in troubleshooting, stakeholder management, and driving continuous improvement in a dynamic, fast-paced environment.Why Join Us? Play a pivotal role in managing and evolving critical applications that support our fleet operations.  Engage in challenging projects that drive digital transformation and optimize business processes.  Be part of a collaborative and innovative team that values continuous improvement and professional development. Responsibilities Lifecycle management: Oversee and manage the lifecycle of onboard and onshore stowage planning applications, including third-party software development, vendor management, quality assurance, testing, and deployment support.  Application Integration & Network Coordination: Work closely with platform providers to integrate applications into our IT system landscape and corresponding networks and servers, ensuring optimal performance and alignment with organizational standards.  Project coordination: Lead and coordinate development and rollout projects for systems and applications across onshore and onboard environments, ensuring timely delivery and successful implementation.  User Support & Troubleshooting: Serve as a key point of contact for onshore users and vessel crews, providing advanced (3rd level) support in collaboration with platform providers to resolve issues related to servers, networks, database management, and operating systems.  Documentation & Compliance: Develop and maintain comprehensive standards, procedures, and documentation to uphold the integrity, security, and compliance of all applications and systems.  Vendor & Stakeholder Management: Manage relationships with external vendors and communicate effectively across all organizational levels, including IT, fleet management, network operations, and business stakeholders.  Digitalization & Future Proofing: Drive the evolution of onshore and onboard IT systems by exploring new technologies and digitalization opportunities, ensuring the sustainability and future-readiness of our fleet operations. Qualifications Educational Background: Vocational training or a degree in Computer Science, Engineering, Information Systems, or a related field.  Technical Expertise: Minimum 3 years of experience in related field. Strong knowledge of servers, networks, databases, operating systems, client-server applications with hands-on experience in troubleshooting and application support (remotely and on site).  Project Management Skills: Proven ability to manage and deliver projects in a complex and fast-paced environment, with experience in coordinating cross-functional teams and vendor partnerships.  Data Governance & Security: Solid understanding of data governance, data security, and compliance principles, ensuring the confidentiality and integrity of application data.  Stakeholder Engagement: Excellent communication skills with the ability to interface effectively with technical and non-technical stakeholders, including senior management, end users, and external contractors.  Hands-on Problem Solving: Proficiency in diagnosing and resolving complex technical issues at the application, network, and infrastructure levels. Ability to collaborate with and manage different stakeholders inside of the IT department as well as from business (e.g. Fleet Management, Network Operations) Preferred Qualifications: Industry Knowledge: Familiarity with stowage planning solutions (e.g., CAPSTAN, STOWMAN, MACS3, OBI, Lashmate, Loadstar) or general procedures within the logistics and shipping industry.  Flexibility & Willingness to Travel: Availability for international business trips as needed to support global operations and engage with stakeholders.  Language Proficiency: Fluency in business English, both written and verbal, with additional language skills. About UsWith a fleet of 287 modern container ships and a Vessel Capacity 2.2 million TEU, as well as a Container Capacity 3.2 million TEU including one of the world’s largest and most modern reefer container fleets, Hapag-Lloyd is one of the world’s leading liner shipping companies. In the Liner Shipping segment, the Company has around 13.500 employees and 400 offices in 139 countries. Hapag-Lloyd has a container capacity of 11.9 million TEU – including one of the largest and most modern fleets of reefer containers. A total of 114 liner services worldwide ensure fast and reliable connections between more than 600 ports across the world. In the Terminal & Infrastructure segment, Hapag-Lloyd has stakes in 20 terminals in Europe, Latin America, the United States, India, and North Africa. The roughly 2.600 employees assigned to the Terminal & Infrastructure segment deal with terminal-related activities and provide complementary logistics services at selected locations.About The TeamKnowledge Center in GdanskOne of the goals of Hapag-Lloyd strategy, is to become more agile in the way we work and to create an environment in which we can make faster and innovative decisions. Knowledge Center in Gdansk enables the further accelerated growth, especially in the area of developing innovative digital solutions, agility and business centricity. To learn more, please check our website - https://knowledgecenter.pl/We offer:Private medical care (Saltus)Gym card (Multisport)Attractive annual bonus up to 22,5%! (depending on company performance results)Group life insurance and employee capital plan (PPK)Cafeteria benefit system (cinema tickets, vouchers etc.)Focus on healthy lifestyle (fruit days, bike competitions, football trainings)Charity and volunteer initiativesModern and well-connected office (Alchemia complex in Gdańsk Oliwa)Relocation support (financial support, covering immigration process for non-Polish citizens)Internal learning management systemDevelopment budget (sharing the costs of certifications and conferences/ IT events)Flexible working hours and home office possibility (hybrid work model)"
+    },
+    {
+        "job_id": 348,
+        "overview": {
+            "title": "Senior FPGA Network Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40510-senior-fpga-network-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "ai",
+                "fpga",
+                "xilinx",
+                "ethernet",
+                "prototyping",
+                "machine learning"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "ecocareers",
+            "compare_url": "https://jaabz.com/companies/727-ecocareers"
+        },
+        "details": "Senior FPGA Network Engineer | London | Hybrid | £80k-£120K | Lucrative Stock Options Are you an experienced FPGA Engineer with high-speed computer networking experience? Are you looking to work on cutting edge products in AI and Machine Learning? Then this might just be the role for you! We are working with a disruptive London based Computer Networking company who are working on the cutting edge of AI and Machine learning technology with applications for increased productivity in Data Centre’s and HPCs. They are looking for Senior FPGA Engineers with strong High-Speed networking experience to join them in their mission to revolutionise AI systems whilst reducing energy consumption and stiving for a sustainable future.Key responsibilities: Work within a multidisciplinary R&D team to generate product ideas, product concepts and resolve any issues. Presenting products internally to management and other stakeholders. Inhouse and external prototyping. Delivering FPGA based systems for internal and client use. Delivering risk analyses, test plans, protocols report writing and documentation for FPGA Systems.Required experience: Minimum 5 years of hands-on industry experience in FPGA design for 100Gb/s networks. Experience with high-speed interfacing and Memory Access such as PCIe (Driver Development), CXL, RDMA, DDR4, Ethernet & GTM. Strong understanding of clock domain & crossing techniques. Strong understanding of FPGA tool flows (synthesis, partitioning, place & route, timing analysis). Strong SystemVerilog, Verilog & VHDL skills. Experience with Xilinx Versal Premium & Intel Agilex 7. Strong scripting experience with TCL and/or Python. Experience with Questa, ModelSim, GHDL, Verilator, Quartus, Vivado & Vitis. Experience in High Level Synthesis (HLS) Bachelor’s or Master’s degree in electronics engineering or other relevant fields or experience within the industry.What’s in it for you? Up to £120k DOE Lucrative stock options. 25 days holiday + bank holidays. Hybrid working. Relocation assistance. Visa sponsorship provided"
+    },
+    {
+        "job_id": 349,
+        "overview": {
+            "title": "NOC Engineer",
+            "area": "in MALTA",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40506-noc-engineer"
+        },
+        "require": {
+            "skills": [
+                "c",
+                "sla",
+                "ssl",
+                "itil",
+                "dns",
+                "kubernetes",
+                "linux",
+                "cloud"
+            ],
+            "industries": [
+                "gambling facilities and casinos"
+            ]
+        },
+        "compare": {
+            "compare_name": "LeoVegas Group",
+            "compare_url": "https://jaabz.com/companies/154-leovegas-group"
+        },
+        "details": "DescriptionPosition at LeoVegas GroupAbout The RoleJoin our dynamic team of NOC engineers dedicated to providing 24x7 monitoring for all our systems to ensure the best gaming experience for our customers. In addition to monitoring, you will play a crucial role in diagnosing technical issues and collaborating with cross-functional teams to maintain optimal service quality.We look into automation to streamline our processes and continuously seek ways to enhance our systems and stay on top of technology. This role includes a highly attractive and competitive shift allowance.YOU WILL BE RESPONSIBLE FOR:Proactive monitoring and support of the production and non-production environments.Detect, analyse and respond to systems and security incidents.Maintain and suggest improvements to the incident and problem processes.Acts as a focal point for outages until restoration, facilitating communication with stakeholders as necessary.Maintain, escalate and update NOC related tickets whilst making sure that new and updated existing knowledge base articles are documented.Deliver on KPI’s set internally as well as adhere to SLA’s with regard to service delivery to other departments.Automating processes to make our tasks more efficient.Using ITIL Best Practice to handle service requests, incidents and change requests.OUR SUCCESSFUL CANDIDATE WILL HAVE THE FOLLOWING:Essential SkillsKnowledge of networking essentials.Knowledge of Linux operating systems.Experience in working with monitoring tools.Knowledge of automation tools.Experience working with cloud platforms.Knowledge of DNS & SSL Termination and domain management.Knowledge of Kubernetes conceptsWho We AreAt the core of LeoVegas Group is Team Leo. Our culture is our foundation and is what enables us to innovate, build, and lead as we trailblaze our way through the igaming industry. We’re a team of over 1800 innovators, initiators, and groundbreakers working in a fast-paced and agile environment across 16 offices worldwide.BenefitsHybrid work policy4 weeks of Workation (T&C apply)Well-being allowance to support your active lifestylePrivate health insuranceDiscounts across a range of retailers, gyms, bars & restaurantsWe offer an employee assistance program that can provide help and guidance during challenging moments.For non-Malta residents, we offer a relocation package with 3 weeks of accommodation and flights.JOIN US!In our pride, we empower our teammates to find their roar and run with their wildest ideas. We don’t wait for things to happen; we pounce and make it happen!Would you be a good fit for the Leo Pride - give us a roar!**As our company working language is English, we’d like to see your CV in English, please**_________________________________________________________________________________________________"
+    },
+    {
+        "job_id": 350,
+        "overview": {
+            "title": "Network Engineer",
+            "area": "in POLAND",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-11-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/40408-network-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "perl",
+                "ios",
+                "ccnp",
+                "ospf",
+                "bgp",
+                "firewalls",
+                "wireless",
+                "palo alto",
+                "eigrp",
+                "vpns",
+                "aws",
+                "cloud",
+                "network security"
+            ],
+            "industries": [
+                "aviation and aerospace component manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "ICEYE",
+            "compare_url": "https://jaabz.com/companies/368-iceye"
+        },
+        "details": "Role HighlightsNetwork EngineerWarsaw, PolandPermanent Hybrid Who are we?ICEYE is the global leader in synthetic aperture radar (SAR) satellite operations for Earth Observation, persistent monitoring, and natural catastrophe solutions; owning and operating the world's largest SAR constellation. ICEYE is headquartered in Finland and operates from five international locations with more than 600 employees from nearly 60 countries, inspired by the shared vision of improving life on Earth by becoming the global source of truth in Earth Observation.Our satellites acquire images of Earth at any time - even when it's cloudy or dark - providing commercial and government partners with unmatched persistent monitoring capabilities. Information derived from our SAR images helps customers make data-driven decisions to address time-critical challenges in various sectors, such as maritime, disaster management, insurance, and finance.Our team is a tight-knit group of experts across many disciplines (e.g., engineering, software development, radar technology, etc.). We're innovative, driven people who strive for excellence in everything we do. Teamwork, curiosity, and having fun are core values at ICEYE, and contribute to Making the Impossible possible!!Why should you work for us?ICEYE is at the cutting edge of new technology and we are continuing to build and operate our commercial constellation of SAR satellites. Working with ICEYE, you will be part of making the impossible possible, whilst shaping the Earth Observation industry. You will work with varied, diverse and engaged colleagues to further the ICEYE mission. At ICEYE we realise that without great people we can not succeed, therefore you will be an integral, valued and appreciated colleague, with the ability to directly shape the vision and direction of the business.We actively support Continuous Professional Development, and will provide access to a range of avenues to allow you to succeed, including courses, training and attendance at conferences. ICEYE is a place where your development, your growth and your success is a priority.What is the role? To succeed in this role of Senior Network Engineer, you need to be able to take initiative and manage your own time. You are able to search for the information you need, instead of having all details available from the start of a project. Thus, being able to collaborate with others is important to your role.You will also have to be meticulous with attention to detail. You do not mind reading up on technologies and protocols when you do not have sufficient knowledge of them.You are happy to help others and others find it easy to approach you for help. You are the kind of person who does not like to leave things unfinished which includes documentation as a part of the job.You will participate in architecting, designing and implementing network infrastructure. Maintain current network infrastructure (patching, monitoring, etc)Troubleshoot wireless and wired networksSeek to optimize network design and operational efficiencyTake the lead in process developmentOperational tasks such as implementing tickets, operating FW, etc.RequirementsRequired Experience:CCNP or equivalent knowledge with 2+ years experience with routing and switching in an enterprise/service provider environmentExperience with firewalls (Cisco or Palo Alto preferred)Experience with VPNsIn-depth understanding of communication protocols (mainly TCP/IP) and routing protocols (BGP, OSPF, EIGRP for example)Familiarity with access control models and network securityKnowledge of coding languages for scripting (for example; Python, Perl)Experience with network diagnostic, monitoring and analysis tools (for example; SolarWinds network tools)Solid understanding of network device operating systems (JUNOS, Cisco IOS)Demonstrable understanding of network design best practicesAlways knowing where your rollover cable isIn addition to the above, it would be beneficial if you had the below attributes and skills:Experience in SASE architectureExperience with networking with public cloud provider technologies (for example; AWS Transit Gateways, Azure WAF, virtual appliances)Experience with IT infrastructureExperience with wireless network technologiesGood understanding of scriptingBenefitsWhat we offer? A job that matters in a dynamic Earth Observation environment with a scale-up approachAn independent role with a supportive and diverse work environmentA yearly benefit budget to spend as you wish (MyBenefit i.e. on sport, transport, wellness, lunch, tourism, etc.)Relocation support (i.e. flight tickets, accommodation, relocation agency support etc.)Time for self-development, research, training, conferences, or certification schemesPolish language lessonsOccupational and private healthcare and life insurance Inspiring and collaborating offices and silent workspaces enable you to focusA wide variety of the best coffee, tea, snacks, and sweets to accompany your daily space missionBase salary range for this position is contingent on your experience level, and will be negotiated individually.Diversity, equity, and inclusionAt ICEYE, we believe that diversity isn't just a buzzword - it's our greatest asset.We're committed to fostering an inclusive environment where every voice is not only heard but celebrated. We know that diverse perspectives breed innovation and creativity, which is why we actively seek out individuals from all walks of life, backgrounds, and experiences.Whatever your background, we want you to bring your authentic self to the table. Join us and be part of a team where differences are not only embraced but cherished, because together, we're stronger.Apply now to start your ICEYE journey, and help us continue to make the impossible possible together.Read more about ICEYE and working with us at iceye.com"
+    }
+]

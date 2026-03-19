@@ -1,0 +1,794 @@
+[
+    {
+        "job_id": 126,
+        "overview": {
+            "title": "Senior Front-End Developer",
+            "area": "in MEXICO",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation & Remote",
+            "release_time": "2024-04-05 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/64-senior-front-end-developer"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "linux",
+                "data structures"
+            ],
+            "industries": [
+                "computer and network security",
+                "software development",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Digital",
+            "compare_url": "https://jaabz.com/companies/47-ge-digital"
+        }
+    },
+    {
+        "job_id": 127,
+        "overview": {
+            "title": "Full Stack Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Remote",
+            "release_time": "2024-12-04 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/49079-full-stack-engineer"
+        },
+        "require": {
+            "skills": [
+                "react",
+                "typescript",
+                "node.js",
+                "serverless",
+                "aws",
+                "microservices",
+                "technical expertise"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "Thyme",
+            "compare_url": "https://jaabz.com/companies/6406-thyme"
+        }
+    },
+    {
+        "job_id": 128,
+        "overview": {
+            "title": "B1.3 Licensed Engineer",
+            "area": "in NETHERLANDS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-04 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/49074-b13-licensed-engineer"
+        },
+        "require": {
+            "skills": [
+                "assembly",
+                "apache"
+            ],
+            "industries": [
+                "airlines and aviation",
+                "defense and space manufacturing",
+                "and repair and maintenance"
+            ]
+        },
+        "compare": {
+            "compare_name": "wfs pro",
+            "compare_url": "https://jaabz.com/companies/11862-wfs-pro"
+        }
+    },
+    {
+        "job_id": 129,
+        "overview": {
+            "title": "Europe & UK Key Account Manager",
+            "area": "in UNITED KINGDOM",
+            "experience": "Associate",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/49048-europe-uk-key-account-manager"
+        },
+        "require": {
+            "skills": [
+                "artificial intelligence",
+                "ai",
+                "ai tools",
+                "excel",
+                "salesforce"
+            ],
+            "industries": [
+                "legal services and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "jus mundi",
+            "compare_url": "https://jaabz.com/companies/1060-jus-mundi"
+        }
+    },
+    {
+        "job_id": 130,
+        "overview": {
+            "title": "Business Development Manager",
+            "area": "in UNITED KINGDOM",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/49054-business-development-manager"
+        },
+        "require": {
+            "skills": [
+                "saas",
+                "crm"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "reel recruit",
+            "compare_url": "https://jaabz.com/companies/11859-reel-recruit"
+        }
+    },
+    {
+        "job_id": 131,
+        "overview": {
+            "title": "Search Engine Optimization Executive",
+            "area": "in GREATER KOLKATA AREA",
+            "experience": "Executive",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/49053-search-engine-optimization-executive"
+        },
+        "require": {
+            "skills": [
+                "php",
+                "keyword research",
+                "seo"
+            ],
+            "industries": [
+                "recreational facilities"
+            ]
+        },
+        "compare": {
+            "compare_name": "Rectus Media",
+            "compare_url": "https://jaabz.com/companies/5680-rectus-media"
+        }
+    },
+    {
+        "job_id": 132,
+        "overview": {
+            "title": "VP of Technology",
+            "area": "in UNITED KINGDOM",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/49016-vp-of-technology"
+        },
+        "require": {
+            "skills": [
+                "ai",
+                "responsive",
+                "continuous integration"
+            ],
+            "industries": [
+                "aviation and aerospace component manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Aerospace",
+            "compare_url": "https://jaabz.com/companies/598-ge-aerospace"
+        }
+    },
+    {
+        "job_id": 133,
+        "overview": {
+            "title": "R&D Software Engineer",
+            "area": "in HUNGARY",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/49036-rd-software-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "data structures",
+                "algorithm design",
+                "c++",
+                "computer vision",
+                "c",
+                "prototyping",
+                "deep learning",
+                "tensorflow",
+                "pytorch",
+                "numpy"
+            ],
+            "industries": [
+                "software development and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "technolynx",
+            "compare_url": "https://jaabz.com/companies/243-technolynx"
+        }
+    },
+    {
+        "job_id": 134,
+        "overview": {
+            "title": "Senior Backend Engineer - Node.JS (Germany, remote, f/m/d)",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/49037-senior-backend-engineer-nodejs-germany-remote-fmd"
+        },
+        "require": {
+            "skills": [
+                "typescript",
+                "node.js",
+                "graphql",
+                "html5",
+                "npm",
+                "server",
+                "storage",
+                "saas",
+                "git",
+                "aws",
+                "docker",
+                "microservices",
+                "apache",
+                "kafka",
+                "jira",
+                "product owner"
+            ],
+            "industries": [
+                "non-profit organizations and primary and secondary education"
+            ]
+        },
+        "compare": {
+            "compare_name": "Factor Eleven",
+            "compare_url": "https://jaabz.com/companies/264-factor-eleven"
+        }
+    },
+    {
+        "job_id": 135,
+        "overview": {
+            "title": "Senior Golang Developer – Backadmin/API",
+            "area": "in CYPRUS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48950-senior-golang-developer-backadminapi"
+        },
+        "require": {
+            "skills": [
+                "java",
+                "nosql",
+                "golang",
+                "mysql",
+                "postgresql",
+                "redis",
+                "gcp",
+                "kubernetes",
+                "aws",
+                "docker",
+                "kafka",
+                "cloud"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "ponytech",
+            "compare_url": "https://jaabz.com/companies/6220-ponytech"
+        }
+    },
+    {
+        "job_id": 136,
+        "overview": {
+            "title": "Senior / Principal Software Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48954-senior-principal-software-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "c#",
+                "embedded",
+                "c",
+                "spi",
+                "responsive",
+                "git",
+                "continuous integration"
+            ],
+            "industries": [
+                "semiconductor manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "flusso limited",
+            "compare_url": "https://jaabz.com/companies/4514-flusso-limited"
+        }
+    },
+    {
+        "job_id": 137,
+        "overview": {
+            "title": "Senior Backend Engineer - Node.JS (Italy, remote, f/m/d)",
+            "area": "in ITALY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48956-senior-backend-engineer-nodejs-italy-remote-fmd"
+        },
+        "require": {
+            "skills": [
+                "typescript",
+                "node.js",
+                "graphql",
+                "html5",
+                "npm",
+                "server",
+                "storage",
+                "saas",
+                "git",
+                "aws",
+                "docker",
+                "microservices",
+                "apache",
+                "kafka",
+                "jira",
+                "product owner"
+            ],
+            "industries": [
+                "non-profit organizations and primary and secondary education"
+            ]
+        },
+        "compare": {
+            "compare_name": "Factor Eleven",
+            "compare_url": "https://jaabz.com/companies/264-factor-eleven"
+        }
+    },
+    {
+        "job_id": 138,
+        "overview": {
+            "title": "Field Service Technician",
+            "area": "in SWITZERLAND",
+            "experience": "Associate",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48963-field-service-technician"
+        },
+        "require": {
+            "skills": [
+                ".net",
+                "linux"
+            ],
+            "industries": [
+                "warehousing and storage",
+                "transportation",
+                "logistics",
+                "supply chain and storage",
+                "and technology",
+                "information and media"
+            ]
+        },
+        "compare": {
+            "compare_name": "verity",
+            "compare_url": "https://jaabz.com/companies/458-verity"
+        }
+    },
+    {
+        "job_id": 139,
+        "overview": {
+            "title": "Datacenter Technician Barcelona | up to 55.000€ | Relocation allowance",
+            "area": "in IRELAND",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48965-datacenter-technician-barcelona-up-to-55000eur-relocation-allowance"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "react",
+                "ai",
+                "ios",
+                "c",
+                "server",
+                "vfx",
+                "bash",
+                "linux",
+                "cloud",
+                "machine learning"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "coreweave",
+            "compare_url": "https://jaabz.com/companies/618-coreweave"
+        }
+    },
+    {
+        "job_id": 140,
+        "overview": {
+            "title": "Datacenter Technician Barcelona | up to 55.000€ & Relocation allowance",
+            "area": "in SPAIN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48966-datacenter-technician-barcelona-up-to-55000eur-relocation-allowance"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "react",
+                "ai",
+                "ios",
+                "c",
+                "server",
+                "vfx",
+                "bash",
+                "linux",
+                "cloud",
+                "machine learning"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "coreweave",
+            "compare_url": "https://jaabz.com/companies/618-coreweave"
+        }
+    },
+    {
+        "job_id": 141,
+        "overview": {
+            "title": "Software Engineer (C++)",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48970-software-engineer-c"
+        },
+        "require": {
+            "skills": [
+                "data structures",
+                "c++",
+                "c"
+            ],
+            "industries": [
+                "human resources services"
+            ]
+        },
+        "compare": {
+            "compare_name": "GEUS CAREERS",
+            "compare_url": "https://jaabz.com/companies/7395-geus-careers"
+        }
+    },
+    {
+        "job_id": 142,
+        "overview": {
+            "title": "C/C++ Software Engineer",
+            "area": "in POLAND",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48971-cc-software-engineer"
+        },
+        "require": {
+            "skills": [
+                "tdd",
+                "ai",
+                "c++",
+                "c#",
+                "design patterns",
+                "c",
+                "ssl",
+                "udp",
+                "continuous integration",
+                "scrum",
+                "sql"
+            ],
+            "industries": [
+                "telecommunications"
+            ]
+        },
+        "compare": {
+            "compare_name": "Motorola Solutions",
+            "compare_url": "https://jaabz.com/companies/118-motorola-solutions"
+        }
+    },
+    {
+        "job_id": 143,
+        "overview": {
+            "title": "Senior Gameplay Programmer C++ - Frankfurt",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48972-senior-gameplay-programmer-c-frankfurt"
+        },
+        "require": {
+            "skills": [
+                "c++",
+                "c",
+                "prototypes"
+            ],
+            "industries": [
+                "it services and it consulting",
+                "computer games",
+                "and entertainment providers"
+            ]
+        },
+        "compare": {
+            "compare_name": "optimus search",
+            "compare_url": "https://jaabz.com/companies/381-optimus-search"
+        }
+    },
+    {
+        "job_id": 144,
+        "overview": {
+            "title": "Junior Software Engineer, C++ (m/f/d) - Tietoevry Create",
+            "area": "in POLAND",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48973-junior-software-engineer-c-mfd-tietoevry-create"
+        },
+        "require": {
+            "skills": [
+                "c++",
+                "c",
+                "virtualization",
+                "git",
+                "jenkins",
+                "linux",
+                "cloud",
+                "jira"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "tietoevry",
+            "compare_url": "https://jaabz.com/companies/1682-tietoevry"
+        }
+    },
+    {
+        "job_id": 145,
+        "overview": {
+            "title": "Senior Software Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48974-senior-software-engineer"
+        },
+        "require": {
+            "skills": [
+                "ai",
+                "embedded systems",
+                "embedded",
+                "linux",
+                "machine learning"
+            ],
+            "industries": [
+                "computers and electronics manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "Platform Recruitment",
+            "compare_url": "https://jaabz.com/companies/1948-platform-recruitment"
+        }
+    },
+    {
+        "job_id": 146,
+        "overview": {
+            "title": "Senior Java Software Engineer",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48975-senior-java-software-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "java",
+                "oop",
+                "bash"
+            ],
+            "industries": [
+                "financial services",
+                "software development",
+                "and banking"
+            ]
+        },
+        "compare": {
+            "compare_name": "MODE Recruitment",
+            "compare_url": "https://jaabz.com/companies/467-mode-recruitment"
+        }
+    },
+    {
+        "job_id": 147,
+        "overview": {
+            "title": "Senior Full Stack Engineer (Vue.js & Node.js)",
+            "area": "in NETHERLANDS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48977-senior-full-stack-engineer-vuejs-nodejs"
+        },
+        "require": {
+            "skills": [
+                "node.js",
+                "vue",
+                "ai",
+                "gcp",
+                "devops"
+            ],
+            "industries": [
+                "technology",
+                "information and internet",
+                "software development",
+                "and marketing services"
+            ]
+        },
+        "compare": {
+            "compare_name": "Storyteq",
+            "compare_url": "https://jaabz.com/companies/1104-storyteq"
+        }
+    },
+    {
+        "job_id": 148,
+        "overview": {
+            "title": "Lead Full Stack Developer (London)",
+            "area": "in UNITED KINGDOM",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48978-lead-full-stack-developer-london"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "react",
+                "django",
+                "nosql",
+                "postgresql",
+                "firebase",
+                "flask",
+                "ai",
+                "fastapi",
+                "product design",
+                "ui",
+                "aws",
+                "docker",
+                "microservices",
+                "terraform",
+                "research skills",
+                "sql"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "glite tech",
+            "compare_url": "https://jaabz.com/companies/11848-glite-tech"
+        }
+    },
+    {
+        "job_id": 149,
+        "overview": {
+            "title": "Senior PHP Developer",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48983-senior-php-developer"
+        },
+        "require": {
+            "skills": [
+                "react",
+                "tdd",
+                "vue",
+                "php",
+                "mysql",
+                "redis",
+                "symfony",
+                "gcp",
+                "kubernetes",
+                "aws",
+                "docker",
+                "devops",
+                "linux",
+                "continuous integration"
+            ],
+            "industries": [
+                "technology",
+                "information and internet",
+                "software development",
+                "and information services"
+            ]
+        },
+        "compare": {
+            "compare_name": "MODE Recruitment",
+            "compare_url": "https://jaabz.com/companies/467-mode-recruitment"
+        }
+    },
+    {
+        "job_id": 150,
+        "overview": {
+            "title": "Senior Backend Engineer - Node.JS (Spain, remote, f/m/d)",
+            "area": "in SPAIN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-12-03 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/48984-senior-backend-engineer-nodejs-spain-remote-fmd"
+        },
+        "require": {
+            "skills": [
+                "typescript",
+                "node.js",
+                "graphql",
+                "html5",
+                "npm",
+                "server",
+                "storage",
+                "saas",
+                "git",
+                "aws",
+                "docker",
+                "microservices",
+                "apache",
+                "kafka",
+                "jira",
+                "product owner"
+            ],
+            "industries": [
+                "non-profit organizations and primary and secondary education"
+            ]
+        },
+        "compare": {
+            "compare_name": "Factor Eleven",
+            "compare_url": "https://jaabz.com/companies/264-factor-eleven"
+        }
+    }
+]

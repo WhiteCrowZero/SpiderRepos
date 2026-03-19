@@ -1,0 +1,801 @@
+[
+    {
+        "job_id": 551,
+        "overview": {
+            "title": "Senior Front-End Developer",
+            "area": "in MEXICO",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation & Remote",
+            "release_time": "2024-04-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/64-senior-front-end-developer"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "linux",
+                "data structures"
+            ],
+            "industries": [
+                "computer and network security",
+                "software development",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Digital",
+            "compare_url": "https://jaabz.com/companies/47-ge-digital"
+        },
+        "details": "Job Description Summary Responsible for programing a component, feature and or feature set. Works independently and contributes to the immediate team and to other teams across business. You will also contribute to design discussions. Job Description Roles And ResponsibilitiesIn This Role, You Will Be responsible for defining, developing, and evolving software in a fast paced and agile development environment using the latest software development technologies and infrastructure Provide technical leadership to an agile team of 5-7 Work with Product Line Leaders (PLLs) to understand product requirements & vision Translate requirements / vision into prioritized list of user stories and deliver to required timelines and quality standards Work with product line leaders and architects to develop multi generation software technology plans Drive increased efficiency across the teams, eliminating duplication, leveraging product and technology reuse Support process improvements which guide the development, sustaining & support activities Work cross functionally with other business departments to align activities and deliverables Drive world-class quality in the development and support of products Ensure team receives consistent messages and has clear understanding of business direction, strategy and results Engage subject matter experts in successful transfer of complex domain knowledge Apply principles of SDLC and methodologies like Lean/Agile/XP, CI, Software and Product Security, Scalability, Documentation Practices, refactoring and Testing Techniques Write code that meets standards and delivers desired functionality using the technology selected for the project Understand performance parameters and assess application performance Work on core data structures and algorithms and implement them using technology chosen Proactively share information across the team, to the right audience with the appropriate level of detail and timelinessRequired QualificationBachelor's Degree in Computer Science or “STEM” Majors (Science, Technology, Engineering and Math) with advanced experience.Able to legally work in Mexico. This position can work remotely within Mexico.Effective written and oral communication skills in English and Spanish.Desired Qualification Master's Degree/ PHD in Computer Science Experience with Windows and Unix / Linux based programming Experience working on software projects in the Energy domain (Energy Management, Oil & Gas, Power & Water) Certified Scrum Master and/or Product OwnerBusiness Acumen Demonstrates the initiative to explore alternate technology and approaches to solving problems Skilled in breaking down problems, documenting problem statements and estimating efforts Demonstrates awareness about competitors and industry trends Has the ability to analyze impact of technology choicesLeadership Ability to takes ownership of small and medium sized tasks and deliver while mentoring and helping team members Ensures understanding of issues and presents clear rationale. Able to speak to mutual needs and win-win solutions. Uses two-way communication to influence outcomes and ongoing results Identifies misalignments with goals, objectives, and work direction against the organizational strategy. Makes suggestions to course correct Continuously measures deliverables of self and team against scheduled commitments. Effectively balances different, competing objectivesPersonal Attributes Strong interpersonal skills Effective team building and problem solving abilities Persists to completion, especially in the face of overwhelming odds and setbacks. Pushes self for results; pushes others for results through team spirit Additional Information Relocation Assistance Provided: No This is a remote position"
+    },
+    {
+        "job_id": 552,
+        "overview": {
+            "title": "Senior Oracle Database Administrator",
+            "area": "in DALLAS-FORT WORTH METROPLEX",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34735-senior-oracle-database-administrator"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "mysql",
+                "postgresql",
+                "redis",
+                "sql server",
+                "oracle",
+                "shell scripting",
+                "gcp",
+                "couchbase",
+                "server",
+                "storage",
+                "switches",
+                "san",
+                "aws",
+                "linux",
+                "cloud",
+                "asm",
+                "gitlab",
+                "sql"
+            ],
+            "industries": [
+                "retail"
+            ]
+        },
+        "compare": {
+            "compare_name": "H-E-B",
+            "compare_url": "https://jaabz.com/companies/6102-h-e-b"
+        },
+        "details": "H-E-B Digital is seeking new team members (Partners)! Since our inception, we’ve been investing heavily in our customers’ digital experience, reinventing how they find inspiration from food, how they make food decisions, and how they ultimately get food into their homes. This is an exciting time to join H-E-B Digital, and we’re hiring across the stack: front-end web and mobile, full-stack, and backend engineering. We’re using the best available technologies to deliver modern, engaging, reliable, and scalable experiences to meet the needs of our growing audience. Our digital solutions are growing in popularity and adoption—like Curbside and Home Delivery—so you’ll get the opportunity to define the user experience for millions of customers and hundreds of thousands of Partners. If you’re someone who enjoys taking on new challenges, working in a rapidly changing environment, learning new skills, and applying it all to solve large and impactful business problems, we want you as part of our team.Our Partners thrive The H-E-B Way. In the Senior Oracle Database Administrator (Senior Oracle DBA) job, that means you have a...HEART FOR PEOPLE... you can organize multiple engineers, negotiate solutions, and provide upward communicationHEAD FOR BUSINESS... you consistently demonstrate and uphold the standards of codding, infrastructure, and processPASSION FOR RESULTS... you’re capable of high-velocity contributions in multiple technical domainsAs a Senior Oracle Database Administrator (Senior Oracle DBA) you'll:Setup and configure Oracle databases with advanced configurations such as Oracle RAC, Oracle Data Guard and Oracle ASM etc.Assist in performance tuning of Oracle database application queries (SQL Query tuning) using both AWR reports and Oracle Enterprise Manager (OEM).Perform database backup and recovery tasks and work on PROD to NON-PROD database refresh tasks.Install, support and upgrade Oracle GoldenGate as well as support existing GoldenGate processes for database replication and integration.Monitor database alert notifications, performance, server and database space utilization, backup jobs and take timely/preventive action before production issues are caused.Participate in on-CALL DBA support rotation and provide after-hours DBA support for production databases during weekends or late nights (only when required).Support application development teams in their production deployments.Assist with root cause analysis (RCA) of production database issues and work towards long-term solutions.Follow IT change management processes set in H-E-B.Upgrade Oracle databases from 19c to 23ai using advanced options such as Oracle Multitenancy, Oracle RAC and Oracle Data Guard etc. with minimal downtime to applications.Work with Oracle Support to resolve Oracle database and software issues. Log Oracle service requests and follow up for resolution of critical issues in a timely fashion.Work with cross-functional team members belonging to IT Infrastructure, Information Security, Network, Storage etc. in articulating and convincing Oracle database and Oracle infrastructure requirements.Prioritize resolving database and database server related security vulnerability findings in a timely fashion.Who You Are:You have at least 5 (five) years of work experience as an Oracle Database Administrator (Oracle DBA) with at least 2 (two) years preferably on Oracle databases hosted on Oracle Exadata machines.Strong experience in Oracle RAC, Oracle Data Guard, Oracle ASM and Oracle Golden Gate.Strong experience in Oracle database performance tuning, Backup and Recovery and Oracle Data Pump export and import.Strong experience in Oracle 19c with Oracle database multitenancy option (CDB/PDB).Well experienced in Linux shell scripting and preferably in Python programming too in modifying existing database scripts and writing new scripts for automation.Well experienced in installing and maintaining Oracle Enterprise Manager (OEM) 13c servers and its agents.Strong experience in Oracle SQL query tuning.You are proactive and take responsibility and ownership for tasks and projects assigned and delegated by the DBA team manager.You have excellent verbal and written communication skills, and you are punctual in completing work in due time and in attending team meetings.It’s a Plus if you have:Database administration, support, and management Couchbase and Redis databases.Database administration experience in at least one of the following PostgreSQL (or) MS SQL Server (or) MySQL.Hands-on in using version control systems such as Gitlab.com and Atlassian Bitbucket server etc.Patching Oracle Exadata hardware components such as InfiniBand switches, Storage cells and Oracle Linux operating system machines.Prior work experience in public clouds such as AWS and GCP.We Prefer:Prior work experience in maintaining Oracle databases hosted in Oracle Exadata machines. (Exadata bare metal and/or Exadata Cloud at Customer a.k.a ExaCC)What are the Perks?A robust Benefits plan with coverage starting Day OneDental, vision, life, and other insurance plans; flexible spending accounts; short term / long term disability coverage - Partner Care Team, for any time you have healthcare or coverage questionsTelehealth offers 24/7 access to board-certified doctors by phonePartner Guidance allows free counselor visitsFuneral leave, jury duty, and military pay (subject to applicable law)Maternal / paternal leave for new parents, including adoptions10% off H-E-B brand products in-store and onlineEligibility to participate in 401(k)Opportunity to become a “Partner-Owner” after 12 monthsWho We AreH-E-B is one of the largest, independently owned food retailers in the nation, operating over 400 stores throughout Texas and Mexico, with annual sales generating over $25 billionWe hire talented people (109,000+ Partners), and give them autonomy to be creative in how they impact the businessWe’re a Partner-driven company with a Bold Promise – Because People MatterWe embrace Diversity and Inclusion as core values, and support them with thriving company-wide programsWe’re a truly original Texas-based company that created the Spirit of Giving to help Texas communities every dayOnce eligible, our Partners become Owners in the company. “Partner-owned” means our most important resources— People—drive the innovation, growth, and success that make H-E-B The Greatest Retailing Company*This position can be based either in Dallas (or) San Antonio!*It is a hybrid role requiring the employee to work in the H-E-B office for at least two days a week in San Antonio (or) three days a week in Dallas!*Relocation assistance will be provided for eligible candidates!"
+    },
+    {
+        "job_id": 553,
+        "overview": {
+            "title": "Network Engineer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Not Applicable",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34630-network-engineer"
+        },
+        "require": {
+            "skills": [
+                "wan",
+                "lan"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "TEKsystems",
+            "compare_url": "https://jaabz.com/companies/639-teksystems"
+        },
+        "details": "Job Title: Network EngineerJob DescriptionWe are seeking a Network Engineer to join a global Telecoms company for a high-profile project. The successful candidate will gather requirements for the SD WAN project and translate these requirements into technical terms for the Software Development team to develop the platform. This is a long-term contract role, fully remote - Inside IR35Essential SkillsRequirement gatheringTechnical translationMeraki SD WAN knowledge is essential for this roleMeraki SD WAN/LANSoftware Development lifecycle understandingPersonal AttributesDetail-orientedStrong communicatorProblem solverTeam playerWorking EnvironmentFully remoteLocation London, UKTrading as TEKsystems. Allegis Group Limited, Maxis 2, Western Road, Bracknell, RG12 1RT, United Kingdom. No. 2876353. Allegis Group Limited operates as an Employment Business and Employment Agency as set out in the Conduct of Employment Agencies and Employment Businesses Regulations 2003. TEKsystems is a company within the Allegis Group network of companies (collectively referred to as 'Allegis Group'). Aerotek, Aston Carter, EASi, Talentis Solutions, TEKsystems, Stamford Consultants and The Stamford Group are Allegis Group brands. If you apply, your personal data will be processed as described in the Allegis Group Online Privacy Notice available at https://www.allegisgroup.com/en-gb/privacy-notices.To access our Online Privacy Notice, which explains what information we may collect, use, share, and store about you, and describes your rights and choices about this, please go to https://www.allegisgroup.com/en-gb/privacy-notices.We are part of a global network of companies and as a result, the personal data you provide will be shared within Allegis Group and transferred and processed outside the UK, Switzerland and European Economic Area subject to the protections described in the Allegis Group Online Privacy Notice. We store personal data in the UK, EEA, Switzerland and the USA. If you would like to exercise your privacy rights, please visit the 'Contacting Us' section of our Online Privacy Notice at https://www.allegisgroup.com/en-gb/privacy-notices for details on how to contact us. To protect your privacy and security, we may take steps to verify your identity, such as a password and user ID if there is an account associated with your request, or identifying information such as your address or date of birth, before proceeding with your request. If you are resident in the UK, EEA or Switzerland, we will process any access request you make in accordance with our commitments under the UK Data Protection Act, EU-U.S. Privacy Shield or the Swiss-U.S. Privacy Shield."
+    },
+    {
+        "job_id": 554,
+        "overview": {
+            "title": "Senior Staff Network Operations Engineer (Zscaler Zero Trust)",
+            "area": "in HUNGARY",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34604-senior-staff-network-operations-engineer-zscaler-zero-trust"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "incident response",
+                "cloud",
+                "powershell",
+                "technical expertise",
+                "network security",
+                "security certifications"
+            ],
+            "industries": [
+                "aviation and aerospace component manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Aerospace",
+            "compare_url": "https://jaabz.com/companies/598-ge-aerospace"
+        },
+        "details": "Job Description Summary GE Aerospace is at the forefront of revolutionizing network security through innovative zero trust solutions. We are embarking on a groundbreaking project to deploy and manage a comprehensive zero trust architecture leveraging Zscaler technologies. Join our pioneering team to help secure our digital future and enhance operational excellence. Job Description Position SummaryWe are seeking a highly experienced and motivated Senior Staff Network Operations Engineer to lead the deployment and operations of our zero trust network architecture. The ideal candidate will have extensive experience supporting and managing Zscaler Zero Trust solutions in large enterprise environments with more than 50,000 employees, including ZIA (Zscaler Internet Access), ZPA (Zscaler Private Access), ZDX (Zscaler Digital Experience), and ZCC (Zscaler Client Connector). This role is critical in ensuring the successful implementation, operation, and optimization of our zero trust solutions.Key ResponsibilitiesStrategic Deployment and Configuration: Lead the strategic planning, deployment, and advanced configuration of Zscaler zero trust solutions (ZIA, ZPA, ZDX, ZCC) to meet the organization’s complex security and operational requirements.Operational Leadership: Provide senior-level operational leadership and support for the zero trust architecture, including proactive monitoring, advanced troubleshooting, and maintenance to ensure optimal performance and security.Advanced Policy Management: Develop, implement, and manage sophisticated security policies and access controls within the Zscaler environment to align with organizational security objectives and regulatory requirements.Incident Response and Mitigation: Lead the response to and resolution of high-severity security incidents and alerts related to the Zscaler zero trust environment. Conduct thorough root cause analysis and implement robust corrective actions.Performance Optimization and Innovation: Continuously monitor and analyze system performance. Identify and implement cutting-edge enhancements to optimize the user experience and system efficiency.Cross-Functional Collaboration: Work closely with IT security, network teams, and other stakeholders to ensure seamless integration and operation of zero trust solutions. Provide senior technical expertise and guidance on best practices.Comprehensive Documentation and Reporting: Maintain comprehensive and up-to-date documentation of configurations, processes, and procedures. Generate detailed reports on system performance, security incidents, and other key metrics for executive review.Training and Knowledge Sharing: Conduct advanced training sessions and workshops to educate internal teams on Zscaler zero trust technologies and operational procedures. Mentor junior engineers and share knowledge across teams.Minimum QualificationsEducation: Bachelor’s degree in Computer Science, Information Technology, Network Engineering, or a related field. A Master’s degree is preferred.Experience: Minimum of 8-10 years of experience in network operations and security with a focus on zero trust architectures and Zscaler solutions, including experience in large enterprises with over 50,000 employees.Desired QualificationsTechnical Skills:Deep expertise in Zscaler Zero Trust Exchange components: ZIA, ZPA, ZDX, ZCC.Strong knowledge of advanced network protocols, security principles, and access control models.Proven experience with network monitoring and advanced troubleshooting tools.Proficiency in scripting and automation for network operations (e.g., Python, PowerShell).Soft SkillsExceptional problem-solving and analytical skills.Strong written and verbal communication skills.Ability to lead projects independently and collaboratively within a team.Detail-oriented with strong organizational skills.CertificationsRelevant certifications such as Zscaler Certified Cloud Professional (ZCCP), Zscaler Certified Cloud Administrator (ZCCA), or other advanced network security certifications are highly desirable. Additional Information GE offers a great work environment, professional development, challenging careers, and competitive compensation. GE is an Equal Opportunity Employer . Employment decisions are made without regard to race, color, religion, national or ethnic origin, sex, sexual orientation, gender identity or expression, age, disability, protected veteran status or other characteristics protected by law.GE will only employ those who are legally authorized to work in the United States for this opening. Any offer of employment is conditioned upon the successful completion of a drug screen (as applicable).Relocation Assistance Provided:  No This is a remote position"
+    },
+    {
+        "job_id": 555,
+        "overview": {
+            "title": "Account Executive, Inbound",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34617-account-executive-inbound"
+        },
+        "require": {
+            "skills": [
+                "saas",
+                "cloud",
+                "confluence",
+                "salesforce"
+            ],
+            "industries": [
+                "e-learning"
+            ]
+        },
+        "compare": {
+            "compare_name": "Absorb Software",
+            "compare_url": "https://jaabz.com/companies/2385-absorb-software"
+        },
+        "details": "“Every organization advertises work life balance, but what does that really mean? At Absorb work life balance means you get the opportunity to showcase your talent, be celebrated for your accomplishments and enjoy the rewards of those accomplishments either by celebration yourself or celebrating with your friends and family. At Absorb I get to work for leaders who are not afraid for you to be yourself and colleagues who take pride in celebrating each other. You get the opportunity to Absorb a culture that is truly one of a kind and I am sure you can't wait to be a part of it. Come onboard, we are expecting you.” Olu, Account ExecutiveDo you have a demonstrated history of working with prospects and guiding them through the sales process? Are you known for being a client’s “go-to person”? You are a seasoned SAAS sales professional and you genuinely care about the people around you; their needs, their desire to be successful, and are motivated to help them reach their goals. Simply put, you are the person that gets clients across that finish line!If this sounds like you, perhaps our Account Executive role is your next big career move! You will focus on working inbound opportunities in the small-medium space for Absorb and will help prospects through the sales funnel. You’ll take that impeccable aptitude for creating and maintaining relationships, your attention to detail and extraordinary communication skills in representing Absorb throughout negotiations and pushing to close contracts.Lastly, you are not someone who will shy away from a challenge! In this fast-paced, team-oriented role You’ll have a keen aspiration to work with the entire sales operations team to ensure success and drive a greater and stronger business for Absorb and its partnerships.Absorb Culture - Absorb LMSWhat you’ll do:Contact prospects via phone, email, video in order to complete sales.Work collaboratively with the support and technology teams to become an expert in Absorb LMS and the overall learning management landscape.Demonstrate Absorb LMS functionality and provide pricing options to prospects.Present Absorb LMS quotes with approval and forwards order forms internally for approval.Assist Accounts Receivable collections if necessary.Use customer and prospect contact activities tools and systems, and update relevant information held in these systems.Monitor and report on market and competitor activities and provide relevant reports and information.What you’ll bring:2-3 years experience in B2B SaaS/Software salesTrack record of over-achieving quotasStrong phone presence and experience of multiple calls and meetings per dayProficient with corporate productivity and web presentation toolsExcellent verbal and written communications skillsStrong listening and presentation skillsAbility to multi-task, prioritize, and manage time effectivelyAdditional preferred qualifications:Bachelor’s degree in Communications, Business or Psychology would be considered an asset, but not requiredExperience working with SalesforceTechnologies we use:Absorb LMS, Salesforce, SharePoint, Confluence, ZoomAre you ready to become an Absorber? What we offer: Fully remote-first work with flexible work arrangementsPension plan in accordance with Part 1 of the Pensions Act 2008.Eligibility for two different bonus plans, generous time off, comprehensive medical and dental benefits based on your country of location.New Hire Equipment Allowance and monthly Flex Allowance to support your successEndless opportunity for career growth and internal mobilityEmployee driven DE&I programsWho are we?Absorb Software is a remote-first company that provides online training solutions to leading organizations around the world. Absorb is a cloud-based learning management system (LMS) engineered to inspire learning and fuel business productivity. Our online learning platform combines forward-thinking technology built to scale as our customer’s organizations grow. We empower learners to enrich their lives, workplaces and communities.Our values are simple:We achieve exceptional results by genuinely caring about each other and the work we doWe’re united, and we grow through our commitment to elevating continual learning!Absorb is proud to be an equal opportunity employer, we celebrate diversity and are committed to creating a safe and inclusive environment for all our people. All employment decisions are based on business needs, job requirements and individual qualifications. In the event a current Absorb employee would like to apply for this role they will inform their supervisor prior to submitting their application. Successful candidates for this position will be subject to pre-employment background screening, including a criminal record check and must be able to show proof of legal eligibility to work in the country they have applied to without sponsorship.Should you require any accommodation during the recruitment process, please indicate this on your application and we will work with you to meet your accessibility needs. For any questions, please contact us at accessiblecareers@absorblms.com"
+    },
+    {
+        "job_id": 556,
+        "overview": {
+            "title": "IT Support Engineer | REMOTE",
+            "area": "in NEW ZEALAND",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34497-it-support-engineer-remote"
+        },
+        "require": {
+            "skills": [
+                "active directory",
+                "fortinet",
+                "o365"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Robert Half",
+            "compare_url": "https://jaabz.com/companies/989-robert-half"
+        },
+        "details": "The CompanyThis Auckland based MSP put customer satisfaction as the number 1 priority of their business. They are a small team that support both long-term local and international partners which include businesses across various industries and sizes. With a Kiwi grassroots culture, this business is passionate about creating a work / life balance for their employees with a fully remote role after an initial two week onboarding. Want to work from Wanaka to enjoy the ski season, do it! Want to live in Hawkes Bay on the wine trails, or the beaches of the Coromandel? No problem!The RoleThe role will report to the Director and will be responsible for IT Support for NZ and UK clients, however solely in NZ business hours. You need to be someone who has a passion for providing great customer service, alongside being happy resetting a password to diving into network projects.Key RequirementsPrior experience on a Service Desk or in a Desktop Support capacityExperience with Windows, O365, Active Directory, MS StackA grounding of networking knowledge, specifically with FortinetExcellent communication skillsSuitable home set up for work from homePerks & BenefitsRemote position, the ability to work from anywhere in the countryTraining and DevelopmentHome internet costs coveredYour ProfileYou will have excellent communication skills to liaise with clients, initiative to troubleshoot uncommon issues and a friendly personality for this close-knit team.The role is only able to consider candidates who hold NZ residency or citizenship.Apply TodayPlease send your resume in Microsoft Word format by clicking on the apply button or for further information, contact Hannah Maplethorpe or Stanley Onacha in our Auckland office on 09-915-6700.Job Reference No: 06900-0013071958"
+    },
+    {
+        "job_id": 557,
+        "overview": {
+            "title": "Network Optimiser, Wi-Fi, ORan, xApps, fully remote",
+            "area": "in UNITED KINGDOM",
+            "experience": "Not Applicable",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/34472-network-optimiser-wi-fi-oran-xapps-fully-remote"
+        },
+        "require": {
+            "skills": [
+                "wireless",
+                "kubernetes",
+                "linux"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "careeraddict",
+            "compare_url": "https://jaabz.com/companies/345-careeraddict"
+        },
+        "details": "Network Engineer/Developer, Optimiser, Wireless, Wi-Fi, ORan, xApps, 5G, Linux, fully remoteThis assignment has been deemed OUTSIDE OF IR35.Our client, an established and well know organisation is looking to hire a network engineer with strong problem-solving skills and the ability to work effectively in a fast-paced and collaborative environment.Suitable candidates will have an in-depth understanding of wireless/Wi-Fi technologies including 5G deployment, including the ability to compile and optimize drivers for access technologies ensuring seamless integration with Linux systems.Additionally, you will be proficient in network fundamentals & virtualized environments. Also, the candidate will develop control agents for new access points eg WiFi7, sub-6GHz mmwave, in a single-board computer as well as developing x-Apps (based on OpenRAN standards) ensuring network optimisation.The successful candidate will also support the team in integrating advanced networking within Kubernetes and other virtualisation solutions."
+    },
+    {
+        "job_id": 558,
+        "overview": {
+            "title": "IT Director",
+            "area": "in UNITED KINGDOM",
+            "experience": "Director",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34449-it-director"
+        },
+        "require": {
+            "skills": [
+                "c",
+                "system administration",
+                "aws",
+                "cybersecurity",
+                "cyber security"
+            ],
+            "industries": [
+                "advertising services",
+                "technology",
+                "information and media",
+                "and marketing services"
+            ]
+        },
+        "compare": {
+            "compare_name": "billups",
+            "compare_url": "https://jaabz.com/companies/6055-billups"
+        },
+        "details": "SummaryThe key responsibilities of this role are to build and maintain our global IT infrastructure and strategy. We are rapidly expanding internationally, and this role has the authority to shape this journey for our future from the ground up. This person will work closely with both our external partners and our internal teams to solve information security and technology challenges. They will also be responsible for building a capacity for supporting Windows systems in our Mac-heavy company and integrating them seamlessly into our infrastructure.The role will implement and lead a Mumbai-based help desk, be responsible for system administration and user support and work alongside C-Suite level leadership.Billups is a fully remote, distributed team. This position is based in the UK with required travel regularly to Mumbai and occasional global travel throughout the organization.Essential DutiesDevelop and implement IT strategies and initiatives that support the company’s business objectives.Must be knowledgeable of ISO27001 status, cyber security and SOX2.Manage IT budgets and resources.Provide regular updates and reports to Leadership on IT performance.Manage external partners and IT.Manage and oversee all IT operations, including hardware, software, networks, and cybersecurity. Including internal audits of hardware and technology equipment.Implement company-wide technology updates and hold sessions to teach employees about new features.Work with the Learning and Development Director to implement and maintain an IT onboarding process.Develop phishing and cybersecurity training for all employees and contractors.Ensure timely response to employees for IT related matters.Develop global IT standards that position the company for rapid growth.Collaborate with other departments to ensure alignment of IT initiatives with business objectives.Requirements:Excellent written and verbal communication, fluent in English and an understanding of Hindi and/or Marathi.Comfortable with regular Global travel.Problem-solving and critical thinking.Collaborate with key stakeholders.Ability to lead and teach.Up-to-date knowledge of the latest IT trends and best practices.Ability to explain highly technical concepts in simple terms to non-technical people.Knowledge of best computer security.Strong research and analysis.QualificationsAbility to perform essential job duties with or without reasonable accommodation and without posing a direct threat to safety or health of employees or others. To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential duties.Education & ExperienceBachelor's degree (B.A. or B.S.) from four-year college or university with a degree in computer science, math, or related STEM field and experience working with AWS; 7 or more years related experience and/or equivalent combination of education and experience."
+    },
+    {
+        "job_id": 559,
+        "overview": {
+            "title": "ICT Infrastructure Associate",
+            "area": "in GERMANY",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34385-ict-infrastructure-associate"
+        },
+        "require": {
+            "skills": [
+                "cloudflare",
+                "server",
+                "vpn",
+                "wan",
+                "ips",
+                "ssl",
+                "vmware",
+                "storage",
+                "itil",
+                "firewalls",
+                "switches",
+                "wireless",
+                "system administration",
+                "routers",
+                "network administration",
+                "dns",
+                "o365",
+                "identity and access management",
+                "san",
+                "nas",
+                "responsive",
+                "devops",
+                "apache",
+                "linux",
+                "cloud",
+                "mailchimp",
+                "technical expertise",
+                "salesforce",
+                "cybersecurity",
+                "cyber security"
+            ],
+            "industries": [
+                "international affairs"
+            ]
+        },
+        "compare": {
+            "compare_name": "undp careers",
+            "compare_url": "https://jaabz.com/companies/6047-undp-careers"
+        },
+        "details": "Job DescriptionBackgroundDiversity, Equity and Inclusion are core principles at UNDP: we value diversity as an expression of the multiplicity of nations and cultures where we operate, we foster inclusion as a way of ensuring all personnel are empowered to contribute to our mission, and we ensure equity and fairness in all our actions. Taking a ‘leave no one behind’ approach to our diversity efforts means increasing representation of underserved populations. People who identify as belonging to marginalized or excluded populations are strongly encouraged to apply. Learn more about working at UNDP including our values and  inspiring stories.UNDP does not tolerate sexual exploitation and abuse, any kind of harassment, including sexual harassment, and discrimination. All selected candidates will, therefore, undergo rigorous reference and background checks.UNV’s Management Services hold the responsibility for the strategic planning, managerial leadership, oversight, and quality control of an integrated platform of operational services ensuring timely, effective and efficient delivery according to corporate performance standards and in compliance with the UN Regulations and Rules and UNDP´s accountability framework.The Information and Communication Technology Section (ICTS) is responsible for the running operations of all ICT on-premises and cloud datacenters, cloud platforms and services, business applications, corporate websites, helpdesk, videoconferences, security services, hardware, software, network, and telecommunications services. This includes application system analysis, design, development and maintenance, local and global telecommunication networks, commercial hardware and software installation and operation (at both desktop and network levels), internet, and email. ICTS is also providing network and support services to other UN Agencies in UN Bonn Campus. ICTS is working in close collaboration with UNDP ITM department.Under the supervision the Infrastructure Team Leader the incumbent contributes in planning and designing the ICT infrastructure components for corporate UNV requirements; and provides technical expertise in the design, implementation and oversight of initiatives driven by business needs.Duties And Responsibilities Data CentersPlan, install and maintain ICT Hybrid infrastructure and ICT services. Administer Linux InfrastructureAdminister Windows InfrastructureAdminister Multiple Directory Services on site and in Azure-cloud servicesMaintain Public and Private DNS services Manage VMWare plus Hyper-V, in addition to cloud infrastructure Manage SAN/NAS storage infrastructure, and Backup infrastructure. Plan, implement and improve the on-prem Postfix/Linux messaging systemEnsure data/media recoverability by implementing a consistent schedule of system backups and database archive operations. Prepare and update system administration documentation and server operations manuals. Analyze performance problems and implement solutions to enhance functionality, reliability and usability.Implement and maintain IT security systems, such as IPS, ATP, and multiple Checkpoint FirewallsAnalyze critical infrastructure devices and systems for weaknesses, threats, vulnerabilities and controls. Administer and Maintain TLS and SSL certificates for all target systems within the Hybrid infrastructureAdminister Identity and Access Management infrastructure Network Infrastructure AdministrationAdminister Cisco Infrastructure (wired + Wireless)Administer Meraki infrastructure (wired + Wireless)Plan, install and maintain firewalls, routers, switches, cabling system and patch panels. Design network architecture including, DMZ, ISP access, WAN, reverse-proxies and VLANs.Manage Virtual Private Network technology infrastructures, including site-to-site VPN, and User Remote Access VPN.Coordinate with Common Services Unit, telecommunication providers and ISPs to manage Internet connectivity and service.Update network diagrams and network operations manuals.Monitor IT infrastructure and services using Network Monitoring system in order to pro-actively troubleshoot system anomalies.Plan, install and maintain wireless network infrastructure for the LEU towerPlan the implementation of ICT disaster recovery and business continuity mechanisms.  Cloud InfrastructureAdminister Azure Front Door CDNAdminister Imperva CDNAdminister Mailchimp/Mandrill Messaging subscriptionsAdminister Cloudflare DNSAdminister UNICC/Geneva remote Hybrid PresenceAdminister Azure B2C multiple subscriptionsAdminister Azure DevOpsAdminister Azure Permission Model for users, vendors, and partnersAdminister Salesforce Access to end-usersAdminister Cloud PrintingCompetenciesCore CompetenciesAchieve ResultsPlans and monitors own work, pays attention to details, delivers quality work by deadlineThink InnovativelyOpen to creative ideas/known risks, is pragmatic problem solver, makes improvementsLearn ContinuouslyOpen minded and curious, shares knowledge, learns from mistakes, asks for feedbackAdapt with AgilityAdapts to change, constructively handles ambiguity/uncertainty, is flexibleAct with DeterminationShows drive and motivation, able to deliver calmly in face of adversity, confidentEngage and PartnerDemonstrates compassion/understanding towards others, forms positive relationshipsEnable Diversity and InclusionAppreciate/respect differences, aware of unconscious bias, confront discriminationCross-Functional & Technical competencies Knowledge GenerationAbility to research and turn information into useful knowledge, relevant for context, or responsive to a stated needCustomer Satisfaction/Client ManagementAbility to respond timely and appropriately with a sense of urgency, provide consistent solutions, and deliver timely and quality results and/or solutions to fulfil and understand the real customers' needs. Look for ways to add value beyond clients' immediate requests.Ability to anticipate client's upcoming needs and concerns.Network, Communication and Infrastructure ManagementAbility to develop/integrate/operate/manage IT network, communications, Cloud or on-premise infrastructure, and new technologies like IoT. IT Security ManagementKnowledge of Cyber Security technologies, processes, techniques and tools. Apply practical innovations to solve cybersecurity problems. Capability to keep UNDP/UNV systems and data safe. Knowledge of ISO 27001 principles.IT Continuity and Disaster RecoveryAbility to advise on IT continuity and disaster recovery. Knowledge of ISO 22301 an asset.EducationRequired Skills and ExperienceSecondary Education, preferably with specialized certification in Computer Science, Information Systems, or related field. University degree is desirable, but it is not a requirement. ExperienceMinimum of 7 years (with high school diploma) or 4 years (with bachelor’s degree) of technical experience in IT infrastructure, system/network administration and user.Knowledge and experience of multi-platform server environment, Windows, Linux, Azure, AAD, B2C. Hybrid infrastructure.Experience in writing technical documents and providing tier3 support to helpdesk. Knowledge of ITIL model and processes is an advantage.Knowledge and experience of Cisco, Azure, SAN/NAS, Hypervisor, Apache/IIS, DNS, O365, Checkpoint Firewalls, RDBMS are necessaryIT certifications are desirable. Fluency in written and spoken English.Fluency in an additional UN language is desirable.Working knowledge of German is an advantage.Please note that continuance of appointment beyond the initial 12 months is contingent upon the successful completion of a probationary period.DisclaimerOnly short-listed applicants will be contacted.The successful candidate will hold a UNDP letter of appointment.This post is for local recruitment only. It is open to citizens of the European Union (EU) member states or holders of residence and unlimited work permits for Germany. All travel, interview and relocation costs, if any, incurred to take up an appointment at the duty station in Bonn are at the expense of the applicant. Important information for US Permanent Residents ('Green Card' holders)Under US immigration law, acceptance of a staff position with UNDP, an international organization, may have significant implications for US Permanent Residents. UNDP advises applicants for all professional level posts that they must relinquish their US Permanent Resident status and accept a G-4 visa, or have submitted a valid application for US citizenship prior to commencement of employment.UNDP is not in a position to provide advice or assistance on applying for US citizenship and therefore applicants are advised to seek the advice of competent immigration lawyers regarding any applications.Applicant Information About UNDP RostersNote: UNDP reserves the right to select one or more candidates from this vacancy announcement. We may also retain applications and consider candidates applying to this post for other similar positions with UNDP at the same grade level and with similar job description, experience and educational requirements.Non-discriminationUNDP has a zero-tolerance policy towards sexual exploitation and misconduct, sexual harassment, and abuse of authority. All selected candidates will, therefore, undergo rigorous reference and background checks, and will be expected to adhere to these standards and principles.UNDP is an equal opportunity and inclusive employer that does not discriminate based on race, sex, gender identity, religion, nationality, ethnic origin, sexual orientation, disability, pregnancy, age, language, social origin or other status.Scam warningThe United Nations does not charge any application, processing, training, interviewing, testing or other fee in connection with the application or recruitment process. Should you receive a solicitation for the payment of a fee, please disregard it. Furthermore, please note that emblems, logos, names and addresses are easily copied and reproduced. Therefore, you are advised to apply particular care when submitting personal information on the web."
+    },
+    {
+        "job_id": 560,
+        "overview": {
+            "title": "IT System Administrator",
+            "area": "in SPAIN",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34429-it-system-administrator"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "python",
+                "reactjs",
+                "typescript",
+                "golang",
+                "linux",
+                "jira",
+                "confluence"
+            ],
+            "industries": [
+                "financial services"
+            ]
+        },
+        "compare": {
+            "compare_name": "TradingView",
+            "compare_url": "https://jaabz.com/companies/1005-tradingview"
+        },
+        "details": "About us!Our open source charts and commercial libraries are used by tens of thousands of financial sites across the planet, including whales 🐋 like: CME, Refinitiv, Investopedia, Crunchbase, Binance, Bitcoin.com and many many others. We’re also one of the world’s biggest websites (#61 to be exact, according to Alexa Rankings), visited by 100s of millions of people every year. So if you’re interested in finance, chances are you’ll have already seen us around the place.Our mission is to help millions of people succeed in life, whatever that means for them, by providing the highest quality information in the smartest way so they can make the best-informed decisions possible. To do this, we’re looking for individuals to join a team where product quality means everything, where you’ll be given the opportunity to develop your best work, and where the fruits of your labor will be seen by millions of people each and every day.Join our Spanish teamWe’ve got people all over the world, but our new Spanish office is the heart of our tech operations. So, if you’re looking for a start-up, get stuck-in vibe, but with all the resources and firepower of a major scale-up, then look no further, this is the place for you! Join us here and help shape the future of our tech operations! There’s never been a better time to join the Spain team as we continue to grow, offering extensive opportunities for professional development.Our tech stack - Work with cutting-edge technologiesWe are using the latest technologies, ensuring our team works on innovative and challenging projects: JavaScript, ReactJS, TypeScript with NodeJS, Python and Golang on the backend.We are looking for an IT Support Specialist to help manage the tech needs of our growing Málaga office, which has around 40 people and is expected to expand even more next year! You’ll handle everything from procuring laptops and monitors to troubleshooting tech issues and making sure everything runs smoothly. We’re an international team, and TradingView is a global leader in fintech, so there’s plenty of room to grow and take on more responsibilities.Tasks: Procure and manage IT equipment (laptops, monitors, accessories). Install and configure workstations (Windows, macOS, Linux). Troubleshoot and solve day-to-day IT issues. Help resolve website-related issues and basic web technology problems. Document IT solutions and manage our knowledge base (Confluence, Jira). Coordinate with suppliers, the coworking space, and delivery services. Plan and meet IT needs as the team grows and new workstations are required. Keep track of inventory and maintain spare parts. Participate in global IT projects, including user access management, IT security, and automation processes.Skills: 2+ years of experience in IT support or a similar role. Solid knowledge of Windows, macOS, Linux, and basic networking. Some experience with websites and web technologies. Familiarity with documenting IT solutions (using tools like Confluence and Jira). Great troubleshooting and problem-solving skills. Comfortable working with inventory and asset management. Can work independently and take initiative. Fluent in Russian, English, and Spanish.Bonus Points: Experience with IT security and managing user permissions. Knowledge of automation tools and scripts.It’ll also be an advantage if you have experience in:Finance experience or knowledge of TradingKnowledge of TradingView 😁Additional informationThis is an onsite role based in our Málaga office, located in the heart of the city at the prestigious Muelle Uno port (center), offering you the opportunity to work in a vibrant culture. Our flexible working hours allow for a great work-life balance, and we provide comprehensive relocation packages for you and your family to ensure a smooth transition and comfortable settling-in process. Additionally, we offer private health insurance as part of our benefits package, and much more. You can also enjoy all of our workplace perks (gym,snacks etc..)!TradingView is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. With 500 employees from 40 nationalities speaking nearly 20 languages, with 5 global offices where we foster inclusive and collaborative work environments."
+    },
+    {
+        "job_id": 561,
+        "overview": {
+            "title": "IT Support Azure Specialist",
+            "area": "in SPAIN",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34371-it-support-azure-specialist"
+        },
+        "require": {
+            "skills": [
+                "cloud",
+                "jira",
+                "tableau",
+                "big data",
+                "spark"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Capitole",
+            "compare_url": "https://jaabz.com/companies/1610-capitole"
+        },
+        "details": "Capitole is one of the best IT consulting companies and the place you want to be. Why?🤝 People in the center. We believe in a different model, more human, with the employee in the center of our company👨‍💻 Interesting projects. Cutting-edge technologies. Agile methologies😁 Happiness and low turnover rate🎓 €1200 per year training budget⌚ Flexible working hours🌏 More than 900 skilled professionals, from more than 27 nationalities🎯 Tailored career path📆 Monthly follow-ups. 360º continuous evaluation🩺 Private health insurance💰 Flexible retribution program🦾 Andjoy (Gympass)📄 Processing of the work permit for you to come to Spain with your family📢 Technological communities🥳 Lots of amazing eventsWe are looking for a IT Support Azure Specialist to join the team of an important multinational client in the automotive sector. You will enjoy 100% remote work with flexible hours to help you reconcile your professional/family life.Desired requirements+2 years of experience Service Desk / Service Operation related activities.Expert in Help Desk.Expert in Incident and Service Request Management.Experience with ticketing systems (e.g., Jira, Freshdesk, Remedy, get.IT).Experience working with 3rd party software vendors.Experience with Azure environment and infrastructure.Basic experience with cloud-based visualization tools (e.g., Tableau, DataIKU).Basic experience with cloud-based analytics tools (e.g., HDI R, HDI Spark, Databricks).Monitoring and logging experience (Azure Monitor, Log Analytics, Application Insights).Basic experience with big data compute tools (e.g., Data Science VMs, WebApps).Position descriptionPrimary point of contact for user questions and for the reporting of incidents in the system. Ensure a smooth incident and service request processingIncident ManagementSingle point of contact of users for incidents.Record and categorize incidents with qualified information in ticketing tool (ServiceNow, JIRA,…)Complete with qualified information incidents recorded by the users.Evaluate incidents related to escalation and problem solution initiation.Analyses root cause when possible and workarounds in case of errors.Track and resolve 1st Level incidents if possible. If no immediate solution found, assign the incident ticket to the corresponding 2nd Level Support.Interface towards 2nd Level contacts within IT and supplier.If no immediate solution found, assign the incident ticket to the corresponding 2nd Level Support.Monitor incident, push incident solution and keep inform the user.Verify solution if needed with the user.Service Request FulfillmentRecord and categorize incidents with qualified information in ticketing tool (ServiceNow, JIRA,…)Prioritizing of service requests.Fulfill service request according work instructions and forward service request to responsible unit.Inform requester about request fulfillment.Closing service request.Modality: full-remote.Schedule: Flexible, Friday intensive.English: B2-C1.Who we are 👇Capitole ConsultingSee what people say about us 👇Glassdoor ReviewsFeel free to send us your profile, we are excited to meet you! 💙"
+    },
+    {
+        "job_id": 562,
+        "overview": {
+            "title": "Linux Administrator",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/34320-linux-administrator"
+        },
+        "require": {
+            "skills": [
+                "vm",
+                "aws",
+                "terraform",
+                "ansible",
+                "linux",
+                "cloud",
+                "infrastructure as code"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "virtotech",
+            "compare_url": "https://jaabz.com/companies/6039-virtotech"
+        },
+        "details": "We are currently searching for a German speaking freelance Cloud (Linux) Administrator.Start: 01.10.2024, 15.10.2024 would also be possibleDuration: 5 months +Location: 100% RemoteRequired skills:Linux ExperienceAnsible ExperienceTerraform ExperienceAWS ExperienceMacOS ExperienceFluent German speakingTasks include:Set up, configure and manage virtual machinesImplement VM templates, snapshots, backups and perform restorations as neededMonitor and maintain VM performanceAutomate the provisioning of VMs using Ansible ScriptsUse Terraform to define and manage infrastructure as code for the provisioning of VMs and other infrastructure components"
+    },
+    {
+        "job_id": 563,
+        "overview": {
+            "title": "IT Support Engineer",
+            "area": "in THAILAND",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34334-it-support-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "saas",
+                "bash",
+                "powershell",
+                "payroll"
+            ],
+            "industries": [
+                "human resources services"
+            ]
+        },
+        "compare": {
+            "compare_name": "Deel",
+            "compare_url": "https://jaabz.com/companies/2188-deel"
+        },
+        "details": "Who We Are Is What We Do.Deel and our family of growing companies are made up of global teams dedicated to helping businesses hire anyone, anywhere, easily.The team comprises over three thousand self-driven individuals spanning over 100 countries, and our unified yet diverse culture keeps us continually learning and innovating the platform and products for customers.Companies should be able to hire the best talent anywhere in the world, so we are building the best platform to make that a reality. Our market-leading technology, expertise, and global team are crucial to the platform’s success. We deliver the best products and features in our space, enabling millions of jobs worldwide and connecting the global workforce with the best companies and opportunities.Why should you be part of our success story?A 30-mile hiring radius should no longer dictate how companies hire because exceptional talent lives everywhere. Deel sees a world without hiring borders and endless talent that pairs perfect candidates with great companies.We offer global teams all the tools they need to hire, onboard, manage, pay, and scale at full speed. We aim to foster a diverse global economy by building a generational platform that seamlessly connects companies with talent worldwide.After our successful Series D in 2021, we raised another $50M in 2023, doubling our valuation to $12B. There’s never been a more exciting time to join Deel — the international payroll and compliance market leader.The RoleDeel IT is redefining the way organizations oversee their remote and hybrid workplaces. This is an opportunity to be a part of a pioneering tech startup that offers the best-of-breed SaaS solutions when it comes to the deployment/lifecycle management of Office and IT equipment to just about anywhere on the planet.We are scaling up our IT offering to provide our customers with dedicated, round-the-clock support, every day of the year. From MDM to device pre-configuration, our premium customer experience is revolutionizing the MSP industry. If you're ready for a challenge, we are expanding our exceptionally talented team with ambitious growth targets over the next two years.We have global coverage in delivering office equipment and we want to do the same for our IT support function which is why we’re now looking for an IT Support Engineer.Requirements:As an IT Support Engineer, You will:Work as part of an expert team of subject matter experts to help achieve device and IT services growth objectives.Build, develop, and enhance the Deel IT device management services for sale to a global customer base as well as our IT support services offering.Provide technical support for our Sales team and customer base.You will be deploying, configuring, and refreshing devices for Deel IT .You identify with the following:Solutions Hunter: You are a natural problem solver, and work hard and creatively to find solutions for customer or business challenges.Team Player: You work well as part of a remote team, but can also carry independent responsibility.Technically minded: You have solid technical knowledge and are proactive about developing your skill set.Competent communicator: You are a great communicator who can break down technical problems and communicate solutions to non-experts.Methodical and focused: You work methodically and prioritize well to ensure timelines are met and milestones are reached.What you need to succeed:This role will suit someone who already has a keen interest in multiple areas in IT and is looking for a place to combine their experience in one role. You will be a great fit if you have:Experience working with and managing a Mac & Windows estate.Interest in working with a mobile device management platform (MDM) for managing a mixed device estate, such as - Jamf, Intune, or Jumpcloud.Interest in application packaging and deployment for both Mac & Windows.Good working knowledge of IT security.Demonstrate excellent interpersonal, organizational and communication skills, with the ability to work under pressure.Bonus ExperienceIT experience in providing technical support to 3rd-party customers and internal end-users.Some experience automating device actions using Python, Bash/ZSH & Powershell.Good Windows experience with knowledge of Windows Autopilot.Total RewardsOur workforce deserves fair and competitive pay that meets them where they are. With scalable benefits, rewards, and perks, our total rewards programs reflect our commitment to inclusivity and access for all.Some things you’ll enjoyProvided computer equipment tailored to your roleStock grant opportunities dependent on your role, employment status and locationAdditional perks and benefits based on your employment status and countryThe flexibility of remote work, including WeWork access where availableAt Deel, we’re an equal-opportunity employer that values diversity and positively encourage applications from suitably qualified and eligible candidates regardless of race, religion, sex, national origin, gender, sexual orientation, age, marital status, veteran status, disability status, pregnancy or maternity or other applicable legally protected characteristics.Unless otherwise agreed, we will communicate with job applicants using Deel-specific emails, which include @deel.com and other acquired company emails like @payspace.com and @paygroup.com. You can view the most up-to-date job listings at Deel by visiting our careers page.Deel is an equal-opportunity employer and is committed to cultivating a diverse and inclusive workplace that reflects different abilities, backgrounds, beliefs, experiences, identities and perspectives.Deel will provide accommodation on request throughout the recruitment, selection and assessment process for applicants with disabilities. If you require accommodation, please inform our Talent Acquisition Team at recruiting@deel.com of the nature of the accommodation that you may require, to ensure your equal participation."
+    },
+    {
+        "job_id": 564,
+        "overview": {
+            "title": "SIEM Engineer (Sumologic)",
+            "area": "in OHIO METROPOLITAN AREA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34359-siem-engineer-sumologic"
+        },
+        "require": {
+            "skills": [
+                "elk",
+                "gdpr",
+                "ips",
+                "ssl",
+                "nist",
+                "firewall",
+                "incident response",
+                "qradar",
+                "siem",
+                "dns",
+                "linux",
+                "cloud",
+                "splunk"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Revel IT",
+            "compare_url": "https://jaabz.com/companies/6045-revel-it"
+        },
+        "details": "Contract to Hire ( 6 months convert to Full Time)Salary conversion: $125K-$140K100% RemoteOur client has contract to hire opportunity for a SIEM Engineer.We use Sumo Logic but it is not the most popular tool so I would be surprised to find someone with experience in that. But Splunk, Elk, Log Stash, etc. should be on the resume.SIEM Engineer for Cloud OperationsPosition Description:Security Engineer specializing in SIEM platforms (preferably SumoLogic) with a primary focus on security monitoring and alerting, including the collection and analysis of data to identify suspicious activity and improve the organization's security.The engineer will be responsible for administering, configuring, and monitoring the SIEM solution to maintain and improve the security posture of our Cloud operations. The engineer will possess solid experience in the SOC/SIEM domain in accordance with the NIST 800-53 security framework.The engineer will be responsible for being able to communicate and report status in a concise, summarized and effective manner to management.The position also requires solid technical skill and experience in a linux environment and a demonstrated working knowledge of linx OS, automation, and troubleshooting.Candidate must be a U.S. Citizen living in the US. Work is 100% remote so must be able to work independently while maintaining close and effective relationships with the entire team.The work is fast paced in a rapidly evolving environment.This is a tremendous opportunity to work and collaborate with highly talented people.Job Responsibilities:Developing and implementing internal SIEM solution internally with strong experience in assessing and implementing SIEM and other tools and processes for a Security Operations Centre (SOC)Develop content for a growing SIEM infrastructure. This includes dashboards, reports, rules, filters, trends, and alerts.Use SIEM in the daily operational work which includes but not limited to Administer, operate, manage the SIEM solution and regular activities of ensuring the health of log sources, parsers, alerts, reports etc. to ensure the solution is operating as planned.Monitor SIEM and other event sources, assess, prioritize, escalate, and manage security alerts.Perform analysis of security, and application logs, correlate events, and activities to createthreat scenarios to get ahead of threat actors and reduce the exposure.Lead the incident response function across the cloud environment in accordance with NIST 800- 53 requirements/controls.Interpret threat intelligence into actionable security actions across tools such as firewall, IPS and malware detection across multiple security vendor platforms.Continuously track and resolve security incidents and collaborate with cloud operations and ISSM for resolution and suggest areas for improvement.Must have experience building custom connectors/parsers etc. to point IT assets that are not supported out of the box.Own and operate security solutions to protect against cyber threats and attacks.Continuous fine-tuning of our security solutions to reduce the occurrence of false positive and false negative alerts.Review, and update System Security Plan (SSP) and associated artifacts.Provide support to Authorizing Official (AO), and System Owner for maintaining appropriate operation information assurance (IA) posture for the CISO.Plan, manage, and document the reports for Incident Response testing/validation exercises.Manage, Support, and document activities for Annual Assessments, Significant Change Events.Must have extensive knowledge of any SIEM solution like QRadar, Splunk, ELK, SumoLogic, etc.Working knowledge and experience with SumoLogic a plusMust have working knowledge of Malware detection solutions McAfee/Trellix, TrendMicro, Symantec, etc.Ideal Candidate will have deep technical knowledge of the following:System security and SIEM implementation experienceIn-depth experience and understanding of Security Event Management – both from a technology/tool as well as process perspective.Demonstrated knowledge of TCP/IP networking and major protocols such as: HTTP, SSL/TLS, DNS, SMTPDemonstrated experience and expertise with several of the following technology competencies with SIEM, vulnerability scanning tools, File Integrity Monitoring, and Data Loss Protection etc.Development of security scripts in Linux / Windows environment for automated detection and scanningNetwork stream analysis using packet capture/reconstruction.Experience executing on NIST Incident Response FrameworksCurrent knowledge of security threats, solutions, security tools and network technologiesAn understanding or proficiency in information security and compliance regulations (NIST, ISO 27001, GDPR)Demonstrated ability of effective problem-solving and troubleshooting of technical issues.Fluency in English, written and spoken is necessary.Excellent documentation skillsMust be able to work independently and a collaborator.Education & Qualifications:2 to 5 years as a Sr. SIEM EngineerBachelor’s Degree in an IT related disciplineIn lieu of certifications, at least 2 years of information security, auditing, or risk management experience."
+    },
+    {
+        "job_id": 565,
+        "overview": {
+            "title": "IT Support & Service Desk Administrator",
+            "area": "in LUXEMBOURG",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34276-it-support-service-desk-administrator"
+        },
+        "require": {
+            "skills": [
+                "ai",
+                "ios",
+                "android",
+                "vpn",
+                "active directory",
+                "dns",
+                "dhcp",
+                "voip",
+                "powershell",
+                "jira"
+            ],
+            "industries": [
+                "technology",
+                "information and internet and software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "byborg enterprises",
+            "compare_url": "https://jaabz.com/companies/647-byborg-enterprises"
+        },
+        "details": "Welcome to Byborg! As a leader in IT and streaming solutions, we deliver high-quality services for premium online experiences.Headquartered in Luxembourg and operating globally, our company is proud of its diversity, with over 40 different nationalities working side by side. Since its launch, our flagship product has led the market, continually pushing the boundaries of digital innovation and today our platforms serve millions of users daily.Working with a wide range of cutting-edge technologies and constantly pushing the envelope in AI experimentation, we ensure robust and reliable performance through our powerful network of data centers. Furthermore, our advanced design and testing methods, including Behavior-Driven Development, set us apart.We are proud of our dynamic portfolio, featuring over 16 leading and fast-growing brands. These include our streaming platforms (LiveJasmin.com, Cherry.TV, IsLive.com, Oranum.com), our marketing and advertising services (AdSupply, AWEmpire, TwinRed), and our entertainment and lifestyle brands (LoyalFans.com, The Million Roses, Kinkly.com).Are you looking for new challenges in an international, collaborative environment? The Byborg squad is seeking passionate individuals ready to make an impact. Join us in our inclusive workplace where you will be appreciated, and you can grow and achieve your potential. Help us shape the future!Job DescriptionTechnical Responsibilities:Oversee software installations, computer configurations, and troubleshooting of third-party applications.Resolve hardware issues, manage asset relocation, cable management, seating arrangements, and network maintenance.Handle user account issues, inventory tracking, and any directly or indirectly related tasks.Advanced IT Management:Oversee the management of asset inventory, email accounts; supervise DNS and DHCP configurations.Administer MDM systems (Intune, Moysle, Landscape), implement configuration settings, and develop scripts as needed.Execute disk cloning and imaging operations and handle associated tasks.Documentation and Procedures:Maintain and update a knowledge database accessible to the entire support team.Develop and refine Standard Operating Procedures (SOPs) to enhance team efficiency and service delivery.User Support: Provide comprehensive IT assistance to users via various communication methods including face-to-face, Microsoft Teams, telephone, VoIP, instant messaging, email, and through the Service Desk platform.Service Provider Collaboration: Work collaboratively with external service providers to facilitate seamless IT operations.Service Desk Reporting: Actively manage and report on tasks and progress within the JIRA Service Desk system.Compliance and Workflow Adherence: Follow established workflows and organizational rules to ensure compliance and consistency in service delivery.Additional Duties: Perform other tasks as assigned by the direct line manager or higher management.Qualifications3+ years in IT Support & Service Desk Administration or a similar role.Proficient in providing IT support across User Helpdesk for both 1st and 2nd Level issues.Experience with at least one of the following OS: Windows 10/11, MacOS, or Ubuntu.Fundamental knowledge of Microsoft products including Office 365, Intune, Active Directory, Exchange, and Azure AD.Basic skills in batch or PowerShell scripting.Understanding of networking principles.Competence in supporting and troubleshooting VPN issues.Familiarity with iOS or Android mobile devices.Other CompetenciesExcellent English knowledge (C1)Ability to work in a teamHigh self-sufficiency, and availabilityGeneral computing hardware knowledgeAbility to create detailed, precise documentations, user guidesWhat we offer An exceptional compensation package along with relocation support to help you move to the Grand DuchyYour health is our wealth: private health insurance and free gym membershipOn top of the minimum 26 vacation days, we also provide additional days the longer you work for usForgot your morning grub at home? We provide daily breakfast for our employees, energizing them for the day ahead and helping them connect with each otherThe opportunity to see your work directly contribute to the success of the companyWhen you grow, we grow: You have the chance to attend events, meetups, and other perks for your professional growthYou’re joining the #ByborgSquad and you are going to look the part! We give out company-branded merchandise to every new joinerAnd of course, a fun, professional, and collaborative work cultureByborg Enterprises is an equal employment opportunity employer. We consider individuals for employment based on their skills, abilities and experience. We thrive to attract and hire a strong, talented and diverse workforce, prohibiting discrimination based on race, color, religious or political beliefs, age, nationality, physical, mental or developmental disability, gender, sexual orientation.DISCLAIMER: This job description is a summary of the primary duties and responsibilities of the job and position. It is not intended to be a comprehensive or all-inclusive listing of duties and responsibilities. Contents are subject to change at management's discretion.Final candidate will be requested to provide with a recent criminal record extract for background screening purpose.NOTE: Byborg Enterprises does not accept unsolicited resumes from agencies. We consider any resume (CV) or biography received from an agency without prior approval from our Legal and Recruiting Department to be unsolicited, and such submissions will not be recognized for purposes of “ownership” of the candidate."
+    },
+    {
+        "job_id": 566,
+        "overview": {
+            "title": "(Senior) IT Asset and Configuration Manager – based in Luxembourg",
+            "area": "in FRANCE",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/34278-senior-it-asset-and-configuration-manager-based-in-luxembourg"
+        },
+        "require": {
+            "skills": [
+                "itil",
+                "configuration management"
+            ],
+            "industries": [
+                "banking"
+            ]
+        },
+        "compare": {
+            "compare_name": "European Investment Bank (EIB)",
+            "compare_url": "https://jaabz.com/companies/92-european-investment-bank-eib"
+        },
+        "details": "This position is based at our Luxembourg headquarters and requires regular office presence. The EIB offers you the opportunity to live and work in a truly international and multi-cultural environment. We also offer relocation support.The EIB, the European Union's bank, is seeking to recruit for its Group Corporate Services Directorate – Group Digital Office (GCS-GDO) – Platforms & Services Department (P&S) – Operations & Service Desk Division (OSDK) – Operations and ITIL Processes Unit (OIP) at its headquarters in Luxembourg, a (Senior) IT Asset and Configuration Manager *.This is a full-time position at grade 5/6 for which the EIB offers a permanent contract.Panel interviews are anticipated for June 2024. internal benchmark: (Senior) Engineer IT Technology & InfrastructurePurposeWould you like to drive asset and configuration management of ITIL practices (Information Technology Infrastructure Library) for IT Service Management (ITSM) in the EU Climate Bank? We’re looking for a dedicate individual who will help us make further impact. Join us in our journey of driving the digitalization of the Bank!Operating NetworkYou will report to the Head of Operations and ITIL Process Unit, responsible for providing IT services for operations and operational processes.Given the operational risk linked to some processes, it is required that all team members can act as back-up for other team members for ITIL processes.AccountabilitiesPropose and develop IT processes and services in IT asset and configuration management policies and processesManage, implement, refine, and enforce the IT asset and configuration management policies and processes to support the overall IT strategy Establish formal CMDB governance model and monitor the Key Performance Indicators (KPIs)Implement best practices to support a collection of up-to-date and inter-related configuration items in CMDB about IT infrastructure, applications and servicesDrive CMBD transformation to align with ITIL best practices In collaboration with the CMDB Solution provider, define and implement all mechanisms needed to ensure full control of the product owners Configurable Items (CI) Coordinate and evaluate strategic and complex projects and activities in own domainReview service delivery to ensure that agreed targets are met and that identified actions to maintain or improve levels of service are implementedProvide expert advice and recommendations to find appropriate solutions and actions in the own areaDevelop, establish, and maintain constructive and trustful relationships, as well as efficient communication, with all internal and external stakeholders (e.g., customer, consultants, service providers and other services in the EIB)QualificationsUniversity degree (minimum an equivalent to a Bachelor) preferably in Computer Science, Information Systems, or similar relevant fields.At least 5 years of relevant experience in managing ITIL processes with a focus on IT Asset/Change/Release/Configuration ManagementExperience in working with or leading technical teams in the context of IT Service Management would be highly appreciated ITIL Foundation Certification is required.Demonstrated of IT asset and configuration management experience in a large-scale, multi-platform environment, supporting 24x7 operations.Familiarity with IT infrastructure and BMC Smart IT/Helix would be an advantageExperience in working with multicultural and international teams, preferably working successfully with external service providers in a multisource environment ITIL Specialist Certification : Create, Deliver & Support certification or similar would be a distinct advantageExcellent knowledge of English and/or French (**), with a good command of the other. Knowledge of other EU languages would be an advantage.CompetenciesFind out more about EIB core competencies here(**) Unless stated explicitly as a required qualification, a good command of French is not a pre-requisite for hire. As both English and French are however official working languages of the EIB, proficiency in both languages is a pre-requisite for your future career development. Any language clause in your contract must be fulfilled in order for you to be eligible for a promotion (either via the annual appraisal cycle or via an internal selection process). Proficiency is understood to mean the attainment of level 5 of the Inter Institutional language courses, corresponding to B1.2 of the Common European Framework of Reference for Languages (CEFRL). The Bank offers appropriate training support. We are an equal opportunities employer, who believes that diversity is good for our people and our business. We encourage all suitably qualified and eligible candidates to apply regardless of their gender identity/expression, age, racial, ethnic and cultural background, religion and beliefs, sexual orientation/identity, disability or neurodiversity.To find out more about our eligibility criteria click hereApplicants with specific needs are encouraged to request reasonable accommodations at any stage during the recruitment process. Please contact the EIB Recruitment team Jobs@eib.org who will ensure that your request is handled.By applying for this position, you acknowledge the importance of maintaining the security and integrity of the Information of the EIB Group. In case of selection for the position you agree to comply with all measures (policies, controls, document classification and management) implemented by the EIB Group to prevent unauthorised disclosure of any information or any damage to the EIB Group reputationDeadline for applications: This is an open campaign to consecutively fill open positions. The campaign will remain open until position is filled. Applications will be reviewed in order of receipt."
+    },
+    {
+        "job_id": 567,
+        "overview": {
+            "title": "Infrastructure Engineer - Las Rosas",
+            "area": "in ARGENTINA",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34294-infrastructure-engineer-las-rosas"
+        },
+        "require": {
+            "skills": [
+                "server",
+                "storage",
+                "firewalls",
+                "scrum"
+            ],
+            "industries": [
+                "machinery manufacturing"
+            ]
+        },
+        "compare": {
+            "compare_name": "John Deere",
+            "compare_url": "https://jaabz.com/companies/959-john-deere"
+        },
+        "details": "There are 7 billion people on this planet. And by 2050, there will be 2 billion more... many moving into urban centers at an unprecedented rate. Making sure there is enough food, fiber and infrastructure for our rapidly growing world is what we’re all about at John Deere. And it’s why we’re investing in our people and our technology like never before in our 175-year history. Here the world’s brightest minds are tackling the world’s biggest challenges. If you believe one person can make the world a better place, we’ll put you to work. RIGHT NOW.Primary Location: Argentina (AR) - Santa Fe - Las RosasFunction: Technology (CA)Title: Infrastructure Engineer - Las Rosas - 107978Your PositionMain ResponsibilitiesResponsible for the planning and implementation of changes to the information technology infrastructure within established processes. This role is designed to keep on learning, growing in competence, and developing capabilities needed to operate effectively in this role. Works on medium and high level of complexity infrastructure problems; changes and improvements to existing processes, with autonomy. The role provides infrastructure support at a medium and high level to deliver functionality on a defined portion of a single infrastructure technology. Delivers infrastructure technology for multi-functional business requirements with interrelationship to the overall business process. Receives guidance from Scrum Master or senior team member.What Skills You NeedDesign and select storage, data center, network, and client/server environments to design solutions in line with industry best practice and provide a third-line point of escalation for appropriate global infrastructure solutions.Provide fault isolation and resolution to limit and address issues promptly.Participate in the development of architecture blueprints for related systems.Support and contribute to the documentation of 'as is' and 'to be' processes and describe the changes required to migrate to the 'to be' capability to record accurately the change required.Perform website/applications software tests and respond to user emails to monitor, diagnose, and correct performance issues.Research and suggest technical developments to improve the quality of the website/portal/software and supporting infrastructure to better meet users’ needs.Implement required security measures, such as firewalls or message encryption, monitoring performance to notify security experts of any problems.Explore and develop a basic understanding of external developments or emerging issues and contribute to the evaluation of their potential impact on, or usefulness to, the organization.Resolve complex queries from internal or external customers or suppliers by providing information on policies and/or procedures, referring the most complex issues to others. What Makes You Stand OutAction PlanningAssessmentIT Data Management and AnlysisIT TestingNetwork/IT securityAnalyze Current State/AS-IS StateInfaestructureDefine Future State/TO-BE StateDocument and Model User RequirementsPerform Gap AnalysisPolicy and proceduresITILAgyle MethodologiesIT SupportProvides Technical SupportTroubleshoots Technical IssuesUnderstands Customer NeedsCommunication SkillsEducationGraduates or advanced students in Systems Analysis, Systems or Computer Science, Systems or Network Engineering, or related careers.What You'll GetAt John Deere, you are empowered to create a career that will take you to where you want to go. Here, you'll enjoy the freedom to explore new projects, the support to think outside the box and the advanced tools and technology that foster innovation and achievement. We offer comprehensive relocation and reward packages to help you get started on your new career path.Follow this link to learn more about our Total Rewards Package https://bit.ly/3XCd8fLThe information contained herein is not intended to be an exhaustive list of all responsibilities and qualifications required of individuals performing the job. The qualifications detailed in this job description are not considered the minimum requirements necessary to perform the job, but rather as guidelines. An Equal Opportunity Employer, John Deere requires a diversity of people, perspectives and ideas to address the complex challenges of its global business. John Deere is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to, among other things, race, religion, color, national origin, sex, age, sexual orientation, gender identity, status as a protected veteran, or status as a qualified individual with disability."
+    },
+    {
+        "job_id": 568,
+        "overview": {
+            "title": "Cisco SD-WAN Network Engineer",
+            "area": "in GREATER SãO PAULO AREA",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/34297-cisco-sd-wan-network-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "high availability",
+                "vpn",
+                "ccnp",
+                "wan",
+                "ospf",
+                "bgp",
+                "firewalls",
+                "ipsec",
+                "routers",
+                "palo alto",
+                "nat",
+                "ansible"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "sky systems, inc. (skysys)",
+            "compare_url": "https://jaabz.com/companies/4275-sky-systems-inc-skysys"
+        },
+        "details": "Role: Cisco SD-WAN Network EngineerPosition Type: Full-Time Contract (40hrs/week)Contract Duration: 6 Months+ (With a possibility of extension)Work Hours: Eastern Standard Time (EST)Work Schedule: 8 hours/day (Mon-Fri)Location: 100% Remote (Candidates can work from anywhere in India or LATAM Countries)Our client is looking for an experienced Cisco SD-WAN Network Engineer with a strong background in networking and hands-on experience with a large enterprise network. As an SD-WAN Network Engineer, you will be responsible for implementing and maintaining our Cisco SD-WAN network infrastructure to ensure high availability, performance, and security.ResponsibilitiesDesign, deploy, and maintain SDWAN networks according to industry best practiceCollaborate with customers to understand their networking requirements and work with Architects and Sr. Network Engineers to provide effective solutionsConfigure and mange Cisco SDWAN routers via vManage based on company standardsKnowledge of network automation tools such as Ansible, automation tools and or API scripting with PythonConduct research on networking issues and products as requiredProvide excellent customer service, troubleshooting, and technical supportMust HavesMinimum three years of experience implementing SDWAN networks following industry best practices.Highly skilled in consulting with customersStrong IP communication and routing knowledge is required (OSPF, BGP).Working technical knowledge of network and security protocols (IPSEC VPN, AAA, Dot1x, TustSec, NAT, QoS) is a plus.Knowledge of Palo Alto security products (Next Generation Firewalls, Panorama, Prisma) is recommended.Certifications in industry-leading network products: Cisco (CCNP)Strong interpersonal, written, and oral communication skillsHighly self-motivated and directed, with keen attention to detail."
+    },
+    {
+        "job_id": 569,
+        "overview": {
+            "title": "C++ Software Engineer - Online/Network - American Football Live",
+            "area": "in SPAIN",
+            "experience": "Not Applicable",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34305-c-software-engineer-onlinenetwork-american-football-live"
+        },
+        "require": {
+            "skills": [
+                "mysql",
+                "redis",
+                "c++",
+                "c",
+                "server",
+                "udp",
+                "prototyping",
+                "simulation",
+                "linux",
+                "sql",
+                "splunk"
+            ],
+            "industries": [
+                "computer games",
+                "it services and it consulting",
+                "and software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "ea sports",
+            "compare_url": "https://jaabz.com/companies/2071-ea-sports"
+        },
+        "details": "Contract: Permanent.Location: Madrid - relocation support is provided.Work Model: Hybrid.EA SPORTS is one of the leading sports entertainment brands in the world, with top-selling videogame franchises, award-winning interactive technology, fan programs, and cross-platform digital experiences. EA SPORTS creates connected experiences that ignite the emotion of sport through industry-leading sports video games, including Madden NFL football, EA Sports FC soccer, NHL® hockey, and EA SPORTS UFC .EA SPORTS Madden NFL is the best-selling sports property in U.S. Video game history. Madden NFL is an immersive, simulation-based, authentic NFL interactive experience, empowering fans to play out their NFL fantasy of winning the Super Bowl (and much more). Madden NFL has entertained fans over three decades with more than 130 million lifetime units sold.The Online Software Engineer will help build networked game experiences for EA Sports titles. We are looking for engineers who enjoy prototyping, planning, implementing, and maintaining amazing new features and technology for an existing and beloved game. You will report to the Software Engineering manager and work with your team's Development Director, Technical Lead & team to estimate projects. You will be focused on delivering excellent game experiences through efficient code.Your ResponsibilitiesUse EA's Digital Platform technologies to implement server features and components.Create client code to support features and improve multiplayer experiences.Improve client and server online systems to improve latency, reliability, scalability, performance, and memory.Design and improve on architecture and infrastructure improvements for live systems and workflows.Work with partner teams to stand up and maintain online infrastructure and services for the title.Your Qualifications5+ years of experience in software development with a C++ focus. Experience in games is NOT required.Experience with networked applications or features (client/server or peer-to-peer).Experience developing in and debugging multi-threaded/concurrent architectures.Experience with database technologies (e.g. MySQL, SQL, Redis).Knowledge of networking protocols (e.g. TCP/IP, UDP).Bachelor's degree in Computer Science or related field, or equivalent training and professional experience.++ Success Critera for Software Engineer - LiveAble to learn and master some areas of the game with time, to improve stability such as - crashes, dsyncs, disconnects etc.Good To HaveExperience working with Microsoft, Sony, or Nintendo game consoles, not mandatory.Experience with real-time networking peer-to-peer deterministic games.Experience with network optimization and improving service reliability.Experience with log analysis and tools such as Splunk.Experience with LinuxExperience with Visual Studio and knowledge of debugging tools."
+    },
+    {
+        "job_id": 570,
+        "overview": {
+            "title": "Junior Network Engineer",
+            "area": "in POLAND",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34312-junior-network-engineer"
+        },
+        "require": {
+            "skills": [
+                "unity",
+                "dhcp",
+                "ntp",
+                "isr",
+                "voip",
+                "cybersecurity"
+            ],
+            "industries": [
+                "computer and network security"
+            ]
+        },
+        "compare": {
+            "compare_name": "devire",
+            "compare_url": "https://jaabz.com/companies/4599-devire"
+        },
+        "details": "Your future companyOur Client is a worldwide leader in IT, networking, and cybersecurity solutions. The company helps companies of all sizes transform how people connect, communicate, and collaborate.It is a multinational corporation technology company with more than 71.000 employees worldwide. It is the largest company in the world which designs, manufactures and sells networking equipment.Currently, for our Client, we are looking for a Candidate to join the Cracow team as a Network Engineer!Requirements• Minimum of 2-4 years of relevant work experience.• Good practical knowledge of Cisco’s core collaboration technologies consisting of Cisco Unified Communication Manager (CUCM), Cisco Unified Contact Center Express (UCCX), Cisco Unity Connection (CUC), Cisco Unified Communications Manager IM & Presence, Cisco Jabber.• Knowledge of Unified Communications hardware including Cisco UCS Servers, ISR Voice Gateways and IP Phones.• Experience with VOIP protocols (MGCP/H.323/SIP/SCCP) in addition to experience working with PSTN connections (FXS/FXO/T1/PRI/SIP) is required.• Knowledge of network protocols (DHCP, NTP, CDP, LLDP) and Quality of Service (QoS).Responsibilities• Provide remote troubleshooting support on a priority basis within the customer network to resolve issues.• Effectively utilize complex lab setups to duplicate and solve problems and validate planned changes to software and hardware design.• Support and collaborate with other cross-functional teams to resolve major customer issues.• Strive for continuous learning and collaboration with other team members.• Develop expertise in specific areas (i.e. technology, product).• Work on complex problems where analysis of situations requires in-depth evaluation of factors.• Solve sophisticated enterprise networks to quickly resolve downtime and outages.• Handle issues/customers by setting expectations and meeting those expectations to achieve the highest level of customer satisfaction.The offer60-70 zł/h netto + vat, B2B ContractBenefits: Private Medical Care, Multisport card, Life insurance100% remote work model"
+    },
+    {
+        "job_id": 571,
+        "overview": {
+            "title": "Technical Support Analyst, Remote",
+            "area": "in CANADA",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34163-technical-support-analyst-remote"
+        },
+        "require": {
+            "skills": [
+                "android",
+                "wan",
+                "lan",
+                "active directory",
+                "network administration"
+            ],
+            "industries": [
+                "food and beverage services"
+            ]
+        },
+        "compare": {
+            "compare_name": "compass group",
+            "compare_url": "https://jaabz.com/companies/6020-compass-group"
+        },
+        "details": "You might not know our name, but you know where we are. That’s because Compass Group Canada is part of a global foodservice and support services company that’s the 6th largest employer in the world, with 625,000 employees.You’ll find us in schools, colleges, hospitals, office buildings, senior living communities, tourist attractions, sports venues, remote camps and military installations and more. We’re in all major cities, at remote work sites and everywhere in between – doing business in Canada and 50+ other countries where you can learn and grow. Join us now and point your career forward!Why work with Compass Digital? We are a member of Compass Group North America the leading foodservice and support services company. We create remarkable customer experiences through the innovative design and development of technology products and services. Compass Digital began as an innovation startup and the team has since rapidly grown and now supports technology and innovation across all of North America. Compass digital is comprised of user experience designers, developers, data scientists, project managers, business analysts, marketers and technology implementation managers, all of whom look at the world from a human perspective to rethink what's possible in the areas of technology innovation and consumer engagement within the foodservice and hospitality industries. Join us.Job SummaryThe Enterprise Architecture & Shared Services Division ensures IT Infrastructure and operating systems are functioning efficiently and effectively. From major system development and implementation to daily network administration and technical support, the Enterprise Architecture & Shared Services Division provides technical advice and support to our operating units and offices across North America.The IT Service Desk is currently seeking for a Technical Support Technician. This position is fully REMOTE and is required to work on an 8 hours shift schedule Monday to Friday 7:00 a.m. to 8:00 p.m. and a 4 hour shift on Saturdays 8AM to 12PM.This position is fulltime and will report to the IT Service Desk Manager.Now, If You Were To Come On Board As One Of Our Technical Support Technician, We’d Ask You To Do The Following For UsProvide resolution and support through problem solving, identification, analysis and troubleshooting for issues relating to hardware, software, networking, Point of Sale, surveillance, printers, telecommunications, iPhones/iPads and others.Function as a Tier 1 point of contact, provide IT support for the in-house and remote users across North America, and recognize when to escalate to Tier 2 team.Respond to all queries via email/phone for all associates seeking assistance.Follow up to ensure issues have been resolved.Record, track, and document the request/problem-solving process and actions taken.Prioritize and execute tasks.RoleThink you have what it takes to be our Technical Support Technician? We’re committed to hiring the best talent for the role. Here’s how we’ll know you are the best fit:The ideal candidate for this position will be proficient in English; with knowledge of French preferred, but not mandatory.Diploma in technology or equivalent combination of education and experience.Minimum 2 years of experience in a fast-paced environment.You have experience working with:LAN and WAN technology and conceptsWindows 8, 10Office 2016, 365Active DirectoryExchange SharePointiPhone, iPads and Android devicesExcellent communication skills (written and verbal).Exceptional problem-solving skills.Superior customer service skills.Compass Group Canada is committed to nurturing a diverse workforce representative of the communities within which we operate. We encourage and are pleased to consider all qualified candidates, without regard to race, colour, citizenship, religion, sex, marital / family status, sexual orientation, gender identity, aboriginal status, age, disability or persons who may require an accommodation, to apply.For accommodation requests during the hiring process, please contact PeopleHub@compass-canada.com for further information."
+    },
+    {
+        "job_id": 572,
+        "overview": {
+            "title": "SDN-WAN Network Engineer",
+            "area": "in BRAZIL",
+            "experience": "Entry level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/34198-sdn-wan-network-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "high availability",
+                "vpn",
+                "ccnp",
+                "wan",
+                "ospf",
+                "bgp",
+                "firewalls",
+                "ipsec",
+                "routers",
+                "palo alto",
+                "nat",
+                "sdn",
+                "ansible"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "sky systems, inc. (skysys)",
+            "compare_url": "https://jaabz.com/companies/4275-sky-systems-inc-skysys"
+        },
+        "details": "Role: SDN-WAN Network Engineer Position Type: Full-Time Contract (40hrs/week) Contract Duration: 6 Months+ (With a possibility of extension) Work Hours: Eastern Standard Time (EST) Work Schedule: 8 hours/day (Mon-Fri) Location: 100% Remote (Candidates can work from anywhere in India or LATAM Countries)Our client is looking for an experienced Cisco SD-WAN Network Engineer with a strong background in networking and hands-on experience with a large enterprise network. As an SD-WAN Network Engineer, you will be responsible for implementing and maintaining our Cisco SD-WAN network infrastructure to ensure high availability, performance, and security.Responsibilities Design, deploy, and maintain SDWAN networks according to industry best practice  Collaborate with customers to understand their networking requirements and work with Architects and Sr. Network Engineers to provide effective solutions  Configure and mange Cisco SDWAN routers via vManage based on company standards  Knowledge of network automation tools such as Ansible, automation tools and or API scripting with Python  Conduct research on networking issues and products as required  Provide excellent customer service, troubleshooting, and technical support Must Haves Minimum three years of experience implementing SDWAN networks following industry best practices.  Highly skilled in consulting with customers  Strong IP communication and routing knowledge is required (OSPF, BGP).  Working technical knowledge of network and security protocols (IPSEC VPN, AAA, Dot1x, TustSec, NAT, QoS) is a plus.  Knowledge of Palo Alto security products (Next Generation Firewalls, Panorama, Prisma) is recommended.  Certifications in industry-leading network products: Cisco (CCNP)  Strong interpersonal, written, and oral communication skills  Highly self-motivated and directed, with keen attention to detail."
+    },
+    {
+        "job_id": 573,
+        "overview": {
+            "title": "System Administrator",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34193-system-administrator"
+        },
+        "require": {
+            "skills": [
+                "system administration",
+                "snmp"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "gazelle global",
+            "compare_url": "https://jaabz.com/companies/3957-gazelle-global"
+        },
+        "details": "We have an exciting System Administrator opportunity in Fault Management with an international company, offering a fully remote role from anywhere in Germany!Key Responsibilities:Work in OSS with Service Assurance & Fault ManagementManage SLAs across departments (support models, contracts)L2/L3 system administration for Incident, Change, and Problem ManagementHandle trouble tickets and cross-team communicationWhat You Bring:6+ years of operations experienceExpertise in SNMP, CORBA, SOAP, REST for NE integrationsFault Management experience with OSS COTS tools (e.g., IBM Tivoli Netcool, SolarWinds)Strong knowledge of OSS FCAPS domains and Netcool SuiteFluent in German and EnglishWhat We Offer:Fully remote role with flexible working hoursPermanent contract, pension scheme, and corporate benefitsMentorship, development programs & employee networksIf you're interested, let’s discuss!"
+    },
+    {
+        "job_id": 574,
+        "overview": {
+            "title": "Network Engineer L3 (AU MSP, Temporary Home-based)",
+            "area": "in PHILIPPINES",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Temporary",
+            "job_url": "https://jaabz.com/jobs/34172-network-engineer-l3-au-msp-temporary-home-based"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "ccnp",
+                "itil",
+                "palo alto",
+                "fortinet",
+                "aruba",
+                "linux"
+            ],
+            "industries": [
+                "information technology & services"
+            ]
+        },
+        "compare": {
+            "compare_name": "connectos",
+            "compare_url": "https://jaabz.com/companies/2931-connectos"
+        },
+        "details": "DescriptionSchedule: Monday – Friday (08:00 AM-05:00 PM AEST)What are we looking for? Skills RequiredTertiary Qualifications in Information Technology, Computer Science, Computer Engineering, Information Systems, or any related fieldPrevious role with an IT&T System Integrator, Managed Service Provider, or similar organization. At least 5+ years in Global Network Engineering with Level 3 experience Must have current CCNP (or equivalent) certification. At least 2 other network vendor related industry certifications are highly desirable. Industry experience across a range of networking technologies including vendors such as Fortinet, Cisco, Juniper, HP, Palo Alto & Aruba.Hands on experience on Fortinet Products such as (FortiManager, EMS, FortiSwitch, FortiSASE). Nice To HaveIndustry experiences working within the ITIL framework (ITIL certifications highly regarded) Linux/Unix Experience is desirable.What will you do? Provide 3rd level technical network infrastructure support escalated from the service desk, network technicians or direct from the customer. Resolve incidents and service requests for network related tickets. Be available to take phone calls for escalated enquiries or tickets. Adhere to Incident, Problem and Change Management processes as per organization/customer standards (ITIL Framework). Working with the monitoring team to ensure best practice monitoring configurations are setup and are notifying the network team proactively on network issues. Conducting monthly or quarterly patching & health checks on network systems and devices across our customer base. Create and maintain technical documentation and knowledgebase (KB) articles. Perform onsite maintenance and troubleshooting when required. Provide recommendations to company’s customers and sales staff for improvements in network infrastructure configuration and deliverables. Attend customer meetings when required. Contribute to monthly reports and PIRs to customers where required. Provide after hours on-call assistance and/or escalation on a rotating basis. Install and configure network technologies and complete minor projects as required. Join the awesome team and enjoy these benefits & perks:Temporary Home-basedMedical, Dental Coverage and Life insurance from day 1 of employmentPaid Vacation and Sick Leave (with Quarterly Sick Leave Conversion)Competitive salary package and annual appraisalFinancial Assistance ProgramMandatory Government Benefits and 13th Month PayComplimentary Sleeping Quarters, Coffee at no costComplimentary Office Fitness and Wellness Facilities at no costRegular Company Events, Work Life Balance, and Career growth opportunitiesAccessible location at the heart of Metro Manila --- the Mega Tower, EDSAJOIN CONNECTOS NOW!ConnectOS is certified as a Great Place to Work and is a top-rated Philippines employer of choice.Since 1998, our client has been helping organizations access technology to their business advantage. They achieve this by providing IT management, IT strategy and converged IT services to clients across Australia, New Zealand, Asia and North America.#ConnectOS #ConnectOSCareers #TeamConnectOSEqual Employment StatementEmployment decisions at ConnectOS will be conducted without consideration of factors such as age’, race, color, religion, gender, disability status, sexual orientation, gender identity or expression, genetic information, and marital status. ConnectOS ensures the full confidentiality of the data it processes"
+    },
+    {
+        "job_id": 575,
+        "overview": {
+            "title": "HR Administrator",
+            "area": "in HUNGARY",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "2024-10-05 10:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/34115-hr-administrator"
+        },
+        "require": {
+            "skills": [
+                "ai",
+                "devops",
+                "payroll"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "Exadel",
+            "compare_url": "https://jaabz.com/companies/87-exadel"
+        },
+        "details": "We are seeking a dynamic and detail-oriented Associate HR Administrator to join our team in Budapest. This dual role is crucial for providing HR support while maintaining efficient office operations. The ideal candidate will be adept at multitasking, have excellent communication skills, and be able to foster a positive work environment.Work at Exadel – Who We Are Since 1998, Exadel has been engineering its products and custom software for clients of all sizes. Headquartered in Walnut Creek, California, Exadel has 2,800+ employees in development centers across America, Europe, and Asia. Our people drive Exadel’s success and are at the core of our values.RequirementsBachelor’s degree in Human Resources, Business Administration, or related fieldIdeally 1 to 2 years of proven experience as an HR professionalComprehensive understanding of HR principles and practicesProficiency in Microsoft Office, Google WorkforceAbility to handle sensitive and confidential information with discretionBackground in IT industryOrganizational, multitasking, interpersonal, and communication abilitiesLanguage levelEnglish – Upper-IntermediateHungarian – FluentResponsibilitiesAdminister HR plans, policies, and proceduresMaintain and update accurate, confidential employee recordsManage complete and up-to-date physical and digital employee filesTrack employee attendance and time-off requestsOversee onboarding, orientation, and training for new employeesCreate and manage employment contracts and documentsMaintain HR information systems and compile reportsHandle employee relations, counseling, conflicts, and exit interviewsEnsure compliance with employment laws and regulationsSupport and verify timekeeping information for payroll processingAssist with payroll inquiries and resolve discrepanciesKeep company policies updated and compliant with labor lawsConduct audits for compliance with internal and external requirementsServe as the point of contact for employee inquiries and issuesSupport HR initiatives to improve engagement and satisfactionPromote a safe, healthy work environment and develop wellness programsOversee performance management processes and assist with improvement plansCollaborate with other departments to align HR practices with goalsOversee daily office operations and manage office suppliesPlan company events, activities and resolve office-related inquiriesCoordinate with IT to resolve technical issuesAdvantages of Working with ExadelTransparent Career RoadmapThe HR manager accompanies each employee on their first steps in the company and assists them in achieving future professional goalsExadel is a global company with 30+ offices in 15+ countries. Employees have the chance to discover new places to live and work and can transfer to any location that has an Exadel production office. The HR manager and the Global Mobility specialist accompany the employee and assist throughout the relocation processYour career growth is in your hands, so each Exadeller decides when to level up and initiate performance assessments. The management team supports career planning and the discovery of new tech stacks and languagesLearning & Development OpportunitiesWe believe in nurturing talent and fostering growth. That’s why we budget every year for your continuous learning journey. From professional development courses to books and certification, we’re invested in your successEmployees participate actively and benefit from the knowledge-sharing environment across seven practice units: Digital Marketing Technologies, Content Marketing, AI, QA, QAA, Agile, and DevOpsEmployees can find recordings from meetups and trainings on Exadel’s Internal Learning SystemWork & Life BalanceEach Exadeller is in charge of managing their workflow independently without being micromanaged at every step; it is, however, important that an employee always attends meetings, logs their time, and meets deadlinesThe team meets at two annual team-building events across locations; in addition, there are team events such as Pizza Days, Programmer’s Day, informal meetups, board game parties, and sports initiativesEmployee Perks & BonusesThe Exadel referral program covers all regions and involves recognition for hired recommended professionals. Depending on the location and the position, an employee receives a monetary bonus for recommending a candidate to Exadel who ends up being hiredEmployees collect coins for numerous project activities, exchanging them for products or services of their choice available at the Exadel store"
+    }
+]

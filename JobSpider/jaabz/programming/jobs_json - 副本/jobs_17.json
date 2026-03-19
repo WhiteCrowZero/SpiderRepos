@@ -1,0 +1,828 @@
+[
+    {
+        "job_id": 401,
+        "overview": {
+            "title": "Senior Front-End Developer",
+            "area": "in MEXICO",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation & Remote",
+            "release_time": "2024-04-05 09:00",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/64-senior-front-end-developer"
+        },
+        "require": {
+            "skills": [
+                "unix",
+                "linux",
+                "data structures"
+            ],
+            "industries": [
+                "computer and network security",
+                "software development",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "GE Digital",
+            "compare_url": "https://jaabz.com/companies/47-ge-digital"
+        },
+        "details": "Job Description Summary Responsible for programing a component, feature and or feature set. Works independently and contributes to the immediate team and to other teams across business. You will also contribute to design discussions. Job Description Roles And ResponsibilitiesIn This Role, You Will Be responsible for defining, developing, and evolving software in a fast paced and agile development environment using the latest software development technologies and infrastructure Provide technical leadership to an agile team of 5-7 Work with Product Line Leaders (PLLs) to understand product requirements & vision Translate requirements / vision into prioritized list of user stories and deliver to required timelines and quality standards Work with product line leaders and architects to develop multi generation software technology plans Drive increased efficiency across the teams, eliminating duplication, leveraging product and technology reuse Support process improvements which guide the development, sustaining & support activities Work cross functionally with other business departments to align activities and deliverables Drive world-class quality in the development and support of products Ensure team receives consistent messages and has clear understanding of business direction, strategy and results Engage subject matter experts in successful transfer of complex domain knowledge Apply principles of SDLC and methodologies like Lean/Agile/XP, CI, Software and Product Security, Scalability, Documentation Practices, refactoring and Testing Techniques Write code that meets standards and delivers desired functionality using the technology selected for the project Understand performance parameters and assess application performance Work on core data structures and algorithms and implement them using technology chosen Proactively share information across the team, to the right audience with the appropriate level of detail and timelinessRequired QualificationBachelor's Degree in Computer Science or “STEM” Majors (Science, Technology, Engineering and Math) with advanced experience.Able to legally work in Mexico. This position can work remotely within Mexico.Effective written and oral communication skills in English and Spanish.Desired Qualification Master's Degree/ PHD in Computer Science Experience with Windows and Unix / Linux based programming Experience working on software projects in the Energy domain (Energy Management, Oil & Gas, Power & Water) Certified Scrum Master and/or Product OwnerBusiness Acumen Demonstrates the initiative to explore alternate technology and approaches to solving problems Skilled in breaking down problems, documenting problem statements and estimating efforts Demonstrates awareness about competitors and industry trends Has the ability to analyze impact of technology choicesLeadership Ability to takes ownership of small and medium sized tasks and deliver while mentoring and helping team members Ensures understanding of issues and presents clear rationale. Able to speak to mutual needs and win-win solutions. Uses two-way communication to influence outcomes and ongoing results Identifies misalignments with goals, objectives, and work direction against the organizational strategy. Makes suggestions to course correct Continuously measures deliverables of self and team against scheduled commitments. Effectively balances different, competing objectivesPersonal Attributes Strong interpersonal skills Effective team building and problem solving abilities Persists to completion, especially in the face of overwhelming odds and setbacks. Pushes self for results; pushes others for results through team spirit Additional Information Relocation Assistance Provided: No This is a remote position"
+    },
+    {
+        "job_id": 402,
+        "overview": {
+            "title": ".Net Developer",
+            "area": "in PORTUGAL",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47865-net-developer"
+        },
+        "require": {
+            "skills": [
+                "nosql",
+                "elasticsearch",
+                "redis",
+                "rabbitmq",
+                "kafka"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "KWAN",
+            "compare_url": "https://jaabz.com/companies/652-kwan"
+        },
+        "details": "At KWAN, we don't just offer jobs - we provide platforms for Building a Bright Future. We work with a wide range of technologies, and can align your unique skills, passions, and professional background to place you in a project that matters. Growth is very important in KWAN, and we will guide you throughout your career journey, with an entire team of dedicated People Managers.Currently, we are seeking a .Net Developer who's eager to continuing to evolve, thrives on challenges, and is ready to embark in a new opportunity.Requirements:Bachelor’s degree (or equivalent) in computer science or a related field;At least five years of experience with .NET Core;Understanding of how to successfully apply microservice architectures;Experience with NoSQL databases (ElasticSearch preferred, Dynamo, MongoDB, Redis, etc.);Exposure to event-driven architectures and event streaming/messaging tools such as Kafka (preferred), Pulsar, RabbitMQ, etc;Experience working in an Agile environment;Fluency in English and Portuguese.Offer:Empowering and respectful work culture where every voice matters.Personalized Coaching Program: Provided by in-house specialists, our People ManagersContinuous Learning: Join our tech meetups and online trainings.Dynamic Community Culture: From movie and quizz nights to dinners and our annual summer gathering, we believe in having fun togetherCelebrating You: Through our Rocket Points Employee Rewards System, we constantly recognize your contributionsSeamless Relocation: For our international hires, we offer a comprehensive relocation package and visa sponsorship to ensure a smooth transition.If this offer resonates with your career aspirations and you're ready to embrace an exciting new challenge, we encourage you to seize thisopportunity https://rupeal.typeform.com/to/ol4gTH?opportunity=Marina%20Pastor&channel=LinkedINNot sure yet? No problem! Reach out anyway, and let our team guide you through the best opportunities we have for you."
+    },
+    {
+        "job_id": 403,
+        "overview": {
+            "title": "(Senior) Backend Engineer - Verification",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47868-senior-backend-engineer-verification"
+        },
+        "require": {
+            "skills": [
+                "java",
+                "golang",
+                "ruby",
+                "high availability",
+                "prototyping",
+                "kubernetes",
+                "aws",
+                "docker",
+                "kafka",
+                "cloud",
+                "sql",
+                "kotlin"
+            ],
+            "industries": [
+                "financial services"
+            ]
+        },
+        "compare": {
+            "compare_name": "SumUp",
+            "compare_url": "https://jaabz.com/companies/54-sumup"
+        },
+        "details": "Location: Berlin, in-officeThe Verification Squad's goal is to integrate SumUp with external and internal sources to automate KYC processes. This ensures compliance with AML regulations, prevents fraud, and speeds up merchant onboarding. We focus on large-scale automated verification, partnering with top data and service providers for a fast, secure onboarding experience. Our work protects against fraud and helps small merchants worldwide accept payments safely.As a Senior Backend Engineer, you'll help evolve and support our advanced platform, with a key challenge being the transition to a fully distributed, event-driven architecture.What You’ll DoCollaborate with peers and stakeholders to design and build a unified global platform, including high-level APIs for multiple regions and local implementations, ensuring high availability and observabilityBuild and maintain these highly available, self-healing, and resilient systemsSupport the migration of systems and processes, ensuring zero downtime for clients, and design, implement, and support high-value features for customersImprove test coverage for existing services and own the end-to-end delivery of changes, including testing, observability, and monitoringContinuously improve our engineering culture by refining best practices, clarifying problems and opportunities, prototyping solutions, providing comprehensive documentation and selecting new tools and technologiesYou’ll be great for this role if you have5+ years of solid programming experience in one of the following languages: Java, Kotlin, or Ruby, along with 1+ year of hands-on experience in GolangExtensive experience as a Backend Engineer specializing in distributed, fault-tolerant, and event-driven systemsProven experience in system design, data modeling, and API designHands-on experience with Kafka, Postgres, SQL databases, and modern cloud technologies (AWS, Docker, Kubernetes)Experienced with CI/CD products such as GitHub Actions and ArgoCDYou take pride in your work, have a keen sense of ownership, and are dedicated to writing clear, maintainable, and testable codePassionate about solving user challenges and improving products Enjoy retiring old systems and challenging the status quoWhy you should join SumUpOpportunity to work with SumUppers globally on large-scale fintech products used by millions of businesses worldwide, from our Berlin office. Commitment to Diversity and Inclusion: Be part of a workplace that values and promotes diversity, fostering an inclusive environment where everyone's perspectives are respected and embracedA dedicated annual L&D budget of €2,000 for attending conferences and/or advancing your career through further educationEnrolment onto our VSOP program: You will own a stake in SumUp’s future successCorporate pension scheme where we match up to 20% of your contributions30 Days Sabbatical: Enjoy the unique opportunity to take a well-deserved break with our 30 days sabbatical benefit after completing 3 years of employment with SumUpReferral Bonus: Earn additional rewards by referring talented individuals to join the SumUp teamNumerous other benefits such as Urban Sports Club subsidy, Kita placement assistance, relocation assistance, subsidised office lunchesAbout The Growth TribeIn the Growth Tribe our purpose is to grow SumUp's multi-product merchant base.We obsess about turning interested merchants into live merchants through offering an intuitive, trustworthy and cohesive experience from the first touch point on the marketing site to engaging with our products & services as they need them.About SumUpWe believe in the everyday hero.Small business owners are at the heart of all we do, so we create powerful, easy-to-use financial solutions to help them run their businesses. With a founder’s mentality and a 'team-first’ attitude, our diverse teams across Europe, South America and the United States work together to ensure that the small business owners we partner with can be successful doing what they love.SumUp is an Equal Employment Opportunity employer that proudly pursues and hires a diverse workforce. SumUp does not make hiring or employment decisions on the basis of race, colour, religion or religious belief, ethnic or national origin, nationality, sex, gender, gender identity, sexual orientation, disability, age or any other basis protected by applicable laws or prohibited by company policy. SumUp also strives for a healthy and safe workplace and strictly prohibits harassment of any kind.SumUp will not accept unsolicited resumes from any source other than directly from a candidate.Job Application TipWe recognise that candidates feel they need to meet 100% of the job criteria in order to apply for a job. Please note that this is only a guide. If you don’t tick every box, it’s ok too because it means you have room to learn and develop your career at SumUp."
+    },
+    {
+        "job_id": 404,
+        "overview": {
+            "title": "Strategic Lead (m/f/x) – Product Compliance",
+            "area": "in AUSTRIA",
+            "experience": "Director",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47872-strategic-lead-mfx-product-compliance"
+        },
+        "require": {
+            "skills": [
+                "ai",
+                "gdpr",
+                "hipaa",
+                "saas",
+                "cloud",
+                "technical expertise"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "Dynatrace",
+            "compare_url": "https://jaabz.com/companies/107-dynatrace"
+        },
+        "details": "Job DescriptionYour role at DynatraceAs the Strategic Lead for our Product Compliance and Certification (PCC) team, you will be the strategic driver for our global compliance, certifications, and accreditations efforts. You will guide the development and implementation of the certification strategy across highly regulated industries, ensuring that our products meet both legal and customer needs in relation to data privacy, security, and industry-specific regulations.Drive the strategy for global certifications, accreditations, and data privacy compliance, ensuring alignment with both Dynatrace’s innovation goals and regulatory requirements.Understand the nuances of accreditation and regulatory processes compared to feature development, and balance these with product innovations.Lead and collaborate across teams including R&D, Legal, Sales, and Marketing to foster cooperation, drive outcomes, and ensure our product certifications meet internal goals and customer demands.Work closely with customers to understand how certification and compliance align with their operational needs while factoring in the limitations and dependencies of our product.Mentor and support the Product Compliance and Certification (PCC) team, providing guidance, problem-solving, and helping allocate workloads effectively.Own the end-to-end journey for obtaining critical certifications and meeting data privacy requirements, from understanding regulatory standards to coordinating efforts across teams.Use your technical expertise to interpret how requirements will impact our products and workflows, ensuring that solutions align with both certification needs and technical feasibility.Be a customer advocate, balancing Dynatrace’s product ambitions with customer requirements and expectations related to compliance.QualificationsWhat will help you succeed7+ years of experience in product management or leadership roles, particularly in compliance or regulatory certification across highly regulated industries like finance, healthcare, public sector, or cloud technology.Proven ability to develop global strategies for product compliance and certifications in the SaaS or cloud software space.Deep understanding of data privacy regulations, security standards, and accreditation processes, including navigating frameworks like ISO, GDPR, FedRAMP, SOC 2, or HIPAA.Experience collaborating with multidisciplinary teams (legal, product management, development, and marketing) to achieve cross-functional goals.Strong leadership in mentoring and guiding teams, with the ability to allocate resources and balance workloads effectively.Exceptional problem-solving and decision-making skills, particularly in complex, compliance-heavy environments.Demonstrated ability to balance business and technical requirements, and to distill complex regulatory requirements into actionable product roadmaps.Comfortable engaging directly with customers to understand their needs and communicate how Dynatrace’s certifications and compliance efforts address those requirements.Passionate about technology, especially in areas like cloud computing, AI, data security, and SaaS products.Additional InformationWhy you will love being a DynatracerWhat's in it for you?A one-product software company creating real value for the largest enterprises and millions of end customers globally, striving for a world where software works perfectly. Working with the latest technologies and at the forefront of innovation in tech on scale; but also, in other areas like marketing, design, or research. Working models that offer you the flexibility you need, ranging from remote options to hybrid ones combining home and in-office work. A team that thinks outside the box welcomes unconventional ideas, and pushes boundaries. An environment that fosters innovation, enables creative collaboration, and allows you to grow. A globally unique and tailor-made career development program recognizing your potential, promoting your strengths, and supporting you in achieving your career goals. A truly international mindset with Dynatracers from different countries & cultures all over the world, and English as the corporate language that connects us all A culture that is being shaped by the diverse personalities, expertise, and backgrounds of our global team.  A relocation team that is eager to help you start your journey to a new country, always there to support and by your side.  If you need to relocate for a position you are applying for, we offer you a relocation allowance and support with your visa, work permit, accommodation, language courses, as well as a dedicated buddy program. Please review the Dynatrace privacy policy here: https://www.dynatrace.com/company/trust-center/policies/recruitment-privacy-notice"
+    },
+    {
+        "job_id": 405,
+        "overview": {
+            "title": "Senior Full-stack Developer",
+            "area": "in POLAND",
+            "experience": "Associate",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47878-senior-full-stack-developer"
+        },
+        "require": {
+            "skills": [
+                "golang",
+                "postgresql",
+                "gcp",
+                "grpc",
+                "kubernetes",
+                "docker",
+                "microservices",
+                "terraform",
+                "cloud",
+                "scrum",
+                "flutter"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Luxoft Poland",
+            "compare_url": "https://jaabz.com/companies/206-luxoft-poland"
+        },
+        "details": "Project Description:Our Client is one of the leading manufactures of dental and oral health products. As part of Company's strategic evolution, we participate in development of a new cloud platform that will combine the high quality of the current intellectual property the Company has, with the power of Cloud technologies. As part of the team you will have a unique chance to increase the quality of dental services all over the world and work with professionals from all over the world on a high loaded demanded systemResponsibilities:- Development of new components of system- Active participation in architecture of backend- Participation in code review process- Collaborative work in Agile environment together with engineering team and product ownersMandatory Skills Description:- GoLang (3+ years of commercial experience) and at least 6 years in IT in total- Microservices- Cloud Development (ideally GCP)- Kubernetes, deployment / Docker- Terraform- gRPC- Rest API- Flutter or another front-end language- Desire to learn and code on Flutter- Understanding of Agile developmentNice-to-Have Skills Description:FlutterKnowledge of Scrum FrameworkProtobufPostgreSQLGerman languageLanguages:English: B2 Upper IntermediateWhat do we offer our employees?💰 Tax-Deductible Costs on a contract of employment for all development roles👩‍⚕️ LuxMed health & dental care, life insurance🏋🏽‍♀️ MyBenefit program (sports card, well-being program etc.)🏠 Remote work (or hybrid)🖋 Stable employment based on an employment contract (or B2B)🏦 Special offer of banking services💻 Equipment such as a laptop and monitor🌎 Support for relocated employees🎯 Full coverage relocation package for Senior positions🎓 LuxTalent platform (webinars, training, courses with certificates)...and even more!"
+    },
+    {
+        "job_id": 406,
+        "overview": {
+            "title": "Engineering Manager - Emerging Propositions",
+            "area": "in FINLAND",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47879-engineering-manager-emerging-propositions"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "java",
+                "designer",
+                "aws",
+                "microservices",
+                "kotlin",
+                "swift"
+            ],
+            "industries": [
+                "technology",
+                "information and internet",
+                "retail",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Zalando",
+            "compare_url": "https://jaabz.com/companies/26-zalando"
+        },
+        "details": "Over the past decade, Zalando proved building remarkable experiences for our customers is in our DNA. We learned that the fashion industry is wide with different types of customers and needs. To become the starting point of fashion, we need to invest in propositions that need distinct customer experiences like Beauty, Designer and Pre-owned fashion. The Emerging Propositions CX department is responsible for all customer-facing experiences of these high potential propositions.As an Engineer Manager , you will be leading a cross-functional team of 6 to 8 software engineers responsible for creating tailored experiences for distinct needs of Emerging Propositions customers. You will be responsible for operational excellence and extension of some of the local premises needed in Emerging Propositions. Together with Principal Engineers you will be partnering with the platform teams to build a long term relationship and trust thanks to your great communication and collaboration skills. As you are mainly contributing to design and development of other premises, you are expected to reduce ambiguity for your team members by providing direction and context. You will benefit from the experience in a larger company with specialists organised in technical communities.INCLUSIVE BY DESIGNAt Zalando, our vision is to be inclusive by design. And this vision starts with our hiring - we do not discriminate on the basis of gender identity, sexual orientation, personal expression, ethnicity, religious belief, or disability status. You are welcome to leave out your picture, age, or marital status from your application. We only assess candidates on their qualifications and merit.We want to provide you with a great candidate experience. Feel free to inform us of any accommodations you may need, so we can best support you throughout the hiring process.do.BETTER - our diversity & inclusion strategy https //corporate.zalando.com/en/our-impact/dobetter-our-diversity-and-inclusion-strategyOur employee resource groups https //corporate.zalando.com/en/our-impact/our-employee-resource-groupsWHAT WE’D LOVE YOU TO DO (AND LOVE DOING) Team Leadership You will lead and manage a team of engineers, providing guidance, support, and mentorship to foster their professional growth and maximise their potential. You will be responsible for hiring top engineering talent, and fostering a positive and collaborative team culture.  People’s career growth You will work with the talents in your team to help them find objectives and focus areas to work on their development areas and get ready for their next steps of their career journey. You will actively support them to find new opportunities to demonstrate their skills in multiple aspects. Finally you will represent your team’s engineers in the Talent Reviews and promotion readiness committee to evaluate their performance and explain why they are ready to get promoted  Driving customer innovation You will create a culture of innovation that welcomes new ideas and experimentation from anyone to your team. You help your team to understand customer problems and guide people on how to navigate a time-boxed experiment with a fail fast mindset.  Project Management You will oversee the planning, execution, and delivery of software projects within the scope of your team & department. This includes creating execution plans, identifying dependencies, allocating resources, and managing timelines and risks to ensure successful project completion.  Technical Excellence You will drive technical excellence within the team by promoting best practices, identifying opportunities for process improvements, and ensuring adherence to quality standards. You will also stay up to date with industry trends and technologies, and promote continuous learning and development within the team.  Collaboration and Communication You will collaborate with cross-functional teams, product managers, Designers, Product Analytics and stakeholders to understand business requirements, provide technical insights, and ensure that technical solutions align with business goals. You will also communicate project status, risks, and opportunities to stakeholders and leadership.  Stakeholder Management You will build and maintain strong relationships with stakeholders, actively engaging with them to understand their needs, gather feedback, and ensure their satisfaction with the delivered solutions.  Continuous Improvement You will drive a culture of continuous improvement within the team, encouraging feedback, identifying areas for improvement, and implementing processes or tools that enhance team efficiency and productivity. WE’D LOVE TO MEET YOU IF You have great knowledge in one of our main programming languages (Java, JavaScript, Kotlin, Swift), AWS, API designs and microservices.  You have a proven track record of running cross-functional engineering teams and structure them to work efficiently  You are passionate about customer problems, solution space, innovations and experimentation  You have a passion for people’s career growth, you are a great listener and coach. You know how to shape high quality conversations in 1on1s  You have practised operational excellence best practices  You are experienced in project management and delivering software projects on time and within budget.  You have sense of ownership and analytical thinking add to your excellent communication skills (fluent in written & spoken English is a must) and willingness to share knowledge within and outside the team OUR OFFER Centrally located and accessible office in Kamppi, Helsinki city center, with diverse working and entertainment spaces and healthy snacks and drinks available.  Hybrid work model of up to 60% remote work and flexible working times.  40% Zalando shopping discount for employees, employee share shop, bike benefit, and Edenred benefits for lunch, sports and culture, commuting and massage.  Extensive occupational health care and child care benefits.  Additional holidays and volunteering time off.  Supportive and active international community of colleagues for onboarding, mentoring, continued learning and for having fun through diverse offering of meetups and events, knowledge guilds and Employee Resource Groups with open source commitment.  Relocation assistance for internationals. Learn all about Zalando and our values here https //jobs.zalando.com/en/?gh_src=22377bdd1us . For more information about our office and teams in Helsinki, please visit https //jobs.zalando.com/en/where-we-work/helsinki Please note that all applications must be completed using the online form - we do not accept applications via email."
+    },
+    {
+        "job_id": 407,
+        "overview": {
+            "title": "Java Developer",
+            "area": "in PORTUGAL",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47880-java-developer"
+        },
+        "require": {
+            "skills": [
+                "java",
+                "spring boot",
+                "linux"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "KWAN",
+            "compare_url": "https://jaabz.com/companies/652-kwan"
+        },
+        "details": "At KWAN, we don't just offer jobs - we provide platforms for Building a Bright Future. We work with a wide range of technologies, and can align your unique skills, passions, and professional background to place you in a project that matters. Growth is very important in KWAN, and we will guide you throughout your career journey, with an entire team of dedicated People Managers.Currently, we are seeking a Java Developer who's eager to continuing to evolve, thrives on challenges, and is ready to embark in a new opportunity.Requirements:-At least 5 years of experience with Java;-Experienced with Core Java 1.8+;-Experienced with Spring Boot and development of REST APIs;-Knowledge on Agile methodologies;-Comfortable with Linux environment;-Fluent in English.Offer:Empowering and respectful work culture where every voice matters.Personalized Coaching Program: Provided by in-house specialists, our People ManagersContinuous Learning: Join our tech meetups and online trainings.Dynamic Community Culture: From movie and quizz nights to dinners and our annual summer gathering, we believe in having fun togetherCelebrating You: Through our Rocket Points Employee Rewards System, we constantly recognize your contributionsSeamless Relocation: For our international hires, we offer a comprehensive relocation package and visa sponsorship to ensure a smooth transition.Not sure yet? No problem! Reach out anyway, and let our team guide you through the best opportunities we have for you.If this offer resonates with your career aspirations and you're ready to embrace an exciting new challenge, we encourage you to seize this opportunity!"
+    },
+    {
+        "job_id": 408,
+        "overview": {
+            "title": "Engineering Manager - Emerging Propositions",
+            "area": "in FINLAND",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47882-engineering-manager-emerging-propositions"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "java",
+                "designer",
+                "aws",
+                "microservices",
+                "kotlin",
+                "swift"
+            ],
+            "industries": [
+                "transportation",
+                "logistics",
+                "supply chain and storage"
+            ]
+        },
+        "compare": {
+            "compare_name": "ZEOS",
+            "compare_url": "https://jaabz.com/companies/7635-zeos"
+        },
+        "details": "Over the past decade, Zalando proved building remarkable experiences for our customers is in our DNA. We learned that the fashion industry is wide with different types of customers and needs. To become the starting point of fashion, we need to invest in propositions that need distinct customer experiences like Beauty, Designer and Pre-owned fashion. The Emerging Propositions CX department is responsible for all customer-facing experiences of these high potential propositions.As an Engineer Manager, you will be leading a cross-functional team of 6 to 8 software engineers responsible for creating tailored experiences for distinct needs of Emerging Propositions customers. You will be responsible for operational excellence and extension of some of the local premises needed in Emerging Propositions. Together with Principal Engineers you will be partnering with the platform teams to build a long term relationship and trust thanks to your great communication and collaboration skills. As you are mainly contributing to design and development of other premises, you are expected to reduce ambiguity for your team members by providing direction and context. You will benefit from the experience in a larger company with specialists organised in technical communities.INCLUSIVE BY DESIGNAt Zalando, our vision is to be inclusive by design. And this vision starts with our hiring - we do not discriminate on the basis of gender identity, sexual orientation, personal expression, ethnicity, religious belief, or disability status. You are welcome to leave out your picture, age, or marital status from your application. We only assess candidates on their qualifications and merit.We want to provide you with a great candidate experience. Feel free to inform us of any accommodations you may need, so we can best support you throughout the hiring process.do.BETTER - our diversity & inclusion strategy: https://corporate.zalando.com/en/our-impact/dobetter-our-diversity-and-inclusion-strategyOur employee resource groups: https://corporate.zalando.com/en/our-impact/our-employee-resource-groupsWHAT WE’D LOVE YOU TO DO (AND LOVE DOING)Team Leadership: You will lead and manage a team of engineers, providing guidance, support, and mentorship to foster their professional growth and maximise their potential. You will be responsible for hiring top engineering talent, and fostering a positive and collaborative team culture.People’s career growth: You will work with the talents in your team to help them find objectives and focus areas to work on their development areas and get ready for their next steps of their career journey. You will actively support them to find new opportunities to demonstrate their skills in multiple aspects. Finally you will represent your team’s engineers in the Talent Reviews and promotion readiness committee to evaluate their performance and explain why they are ready to get promotedDriving customer innovation: You will create a culture of innovation that welcomes new ideas and experimentation from anyone to your team. You help your team to understand customer problems and guide people on how to navigate a time-boxed experiment with a fail fast mindset. Project Management: You will oversee the planning, execution, and delivery of software projects within the scope of your team & department. This includes creating execution plans, identifying dependencies, allocating resources, and managing timelines and risks to ensure successful project completion.Technical Excellence: You will drive technical excellence within the team by promoting best practices, identifying opportunities for process improvements, and ensuring adherence to quality standards. You will also stay up to date with industry trends and technologies, and promote continuous learning and development within the team.Collaboration and Communication: You will collaborate with cross-functional teams, product managers, Designers, Product Analytics and stakeholders to understand business requirements, provide technical insights, and ensure that technical solutions align with business goals. You will also communicate project status, risks, and opportunities to stakeholders and leadership.Stakeholder Management: You will build and maintain strong relationships with stakeholders, actively engaging with them to understand their needs, gather feedback, and ensure their satisfaction with the delivered solutions.Continuous Improvement: You will drive a culture of continuous improvement within the team, encouraging feedback, identifying areas for improvement, and implementing processes or tools that enhance team efficiency and productivity.WE’D LOVE TO MEET YOU IFYou have great knowledge in one of our main programming languages (Java, JavaScript, Kotlin, Swift), AWS, API designs and microservices.You have a proven track record of running cross-functional engineering teams and structure them to work efficientlyYou are passionate about customer problems, solution space, innovations and experimentationYou have a passion for people’s career growth, you are a great listener and coach. You know how to shape high quality conversations in 1on1sYou have practised operational excellence best practicesYou are experienced in project management and delivering software projects on time and within budget.You have sense of ownership and analytical thinking add to your excellent communication skills (fluent in written & spoken English is a must) and willingness to share knowledge within and outside the teamOUR OFFERCentrally located and accessible office in Kamppi, Helsinki city center, with diverse working and entertainment spaces and healthy snacks and drinks available.Hybrid work model of up to 60% remote work and flexible working times.40% Zalando shopping discount for employees, employee share shop, bike benefit, and Edenred benefits for lunch, sports and culture, commuting and massage.Extensive occupational health care and child care benefits.Additional holidays and volunteering time off.Supportive and active international community of colleagues for onboarding, mentoring, continued learning and for having fun through diverse offering of meetups and events, knowledge guilds and Employee Resource Groups with open source commitment.Relocation assistance for internationals.Learn all about Zalando and our values here: https://jobs.zalando.com/en/?gh_src=22377bdd1us. For more information about our office and teams in Helsinki, please visit: https://jobs.zalando.com/en/where-we-work/helsinkiPlease note that all applications must be completed using the online form - we do not accept applications via email."
+    },
+    {
+        "job_id": 409,
+        "overview": {
+            "title": "Back End Developer",
+            "area": "in CYPRUS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Part-time",
+            "job_url": "https://jaabz.com/jobs/47883-back-end-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "tdd",
+                "typescript",
+                "node.js",
+                "mysql",
+                "redis",
+                "rabbitmq",
+                "graphql",
+                "git",
+                "kubernetes",
+                "sql"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "BrainRocket",
+            "compare_url": "https://jaabz.com/companies/1073-brainrocket"
+        },
+        "details": "BrainRocket is a software development company and digital solutions provider. The company has created over 40 cutting-edge products spanning 20 different markets. Our team of around 700 tech-savvy professionals successfully deliver scalable projects that are custom-made to the customers’ needs. We also strive to create a culture centered around personal and professional growth for employees, in a positive and welcoming environment.We are looking for a skilled Senior Node.js Developer with relocation to Cyprus.✅ Requirements:✔️Strong knowledge of JavaScript and the ECMAScript 6 standards✔️3+ years of commercial experience with Node.js and Nest.js✔️5+ years of commercial experience in web development✔️Commercial experience of working with high loaded SQL or NO SQL databases✔️Commercial experience of implementing the REST, GraphQL and WebSockets✔️Understanding of the TDD principles and experience of writing tests✔️Understanding of microservice architecture principles✔️Experience of GIT version control system✔️Experience with RabbitMQ✔️Experience with Redis✔️Experience with databases MongoDB, MySQL✔️At least Intermediate lvl of English✅ Will be a plus ✔️2+ years of hands-on experience developing over CI/CD/Micro Services architecture/Containers✔️Experience with Kubernetes, ✔️Experience with Nats✔️Experience with TypeScript✅ Duties and opportunities✔️In-house platform development✔️3rd party API integrations✔️Actively participate in developing new features from scratch✅ We offer excellent benefits, including but not limited to:✔️Working with the latest technologies (Nest, Kubernetes, mongo, graphQL, MySQL, etc)🧑🏻‍💻Learning and development opportunities and interesting challenging tasks;📝Official employment in accordance with the laws of Cyprus and the EU, registration of family members;✈️ Relocation package (tickets, staying in a hotel for 2 weeks);🏋️‍♂️ Company fitness corner in the office for employees;📚 Opportunity to develop language skills and partial compensation for the cost of language classes;🎁 Birthday celebration present;🏝 Time for proper rest and 24 working days of Annual Vacation;🍲 Breakfasts and lunches in the office (partially paid by the company).Join BrainRocket and rock with us! 🚀"
+    },
+    {
+        "job_id": 410,
+        "overview": {
+            "title": "Senior Full Stack Developer",
+            "area": "in POLAND",
+            "experience": "Associate",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47884-senior-full-stack-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "java",
+                "react",
+                "vue",
+                "postgresql",
+                "redis",
+                "spring boot",
+                "ux",
+                "kubernetes",
+                "devops",
+                "microservices",
+                "kafka",
+                "cloud",
+                "cloud native",
+                "sql",
+                "kotlin"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Luxoft Poland",
+            "compare_url": "https://jaabz.com/companies/206-luxoft-poland"
+        },
+        "details": "Project Description:The primary goal of the project is the modernization, maintenance and development of an eCommerce platform for a big US-based retail company, serving millions of omnichannel customers each week.Solutions are delivered by several Product Teams focused on different domains - Customer, Loyalty, Search and Browse, Data Integration, Cart.Current overriding priorities are new brands onboarding, re-architecture, database migrations, migration of microservices to a unified cloud-native solution without any disruption to business.Responsibilities:We are looking for an experienced Java Developer who can help to perform migration of client platform:- Quickly onboard to Customer's processes- Develop new features in Java and Kotlin for Spring Boot Microservices, as well as maintain existing ones- Improve Personalized Search- Modernize Data Ingestion for faster searching and indexing- Ensure Cloud Readiness and integration of Azure APIM and Gateway- Collaborate with other teams and client to find the best solutionsMandatory Skills Description:- Readiness to work until 8.00 pm CET- At least 5 years' work experience including front-end and back-end experience- Strong knowledge of Java/Kotlin language- Strong knowledge of Spring/SpringBoot- Strong in JavaScript, 3+ years of experience- Experience in Vue.js- Familiarity with databases (SQL/PostgreSQL), serving static web assets, and U/UX design- Deep understanding of enterprise application architecture patterns- Experience with distributed systems- Familiar with microservice architecture patterns- Familiar with Containers and Orchestration Systems (Kubernetes/PKS/OpenShift)- Adoption of Agile and DevOps culture- Strong written and verbal communication skillsNice-to-Have Skills Description:- Experience of work in distributed teams, with US customers- Experience in React.js- Experience in working with Kafka/Rabbit and caching (Hazelcast/Redis)- Experience in a hybrid cloud environment or willing to learn new techniques and approachesLanguages:English: B2 Upper IntermediateWhat do we offer our employees?💰 Tax-Deductible Costs on a contract of employment for all development roles👩‍⚕️ LuxMed health & dental care, life insurance🏋🏽‍♀️ MyBenefit program (sports card, well-being program etc.)🏠 Remote work (or hybrid)🖋 Stable employment based on an employment contract (or B2B)🏦 Special offer of banking services💻 Equipment such as a laptop and monitor🌎 Support for relocated employees🎯 Full coverage relocation package for Senior positions🎓 LuxTalent platform (webinars, training, courses with certificates)...and even more!"
+    },
+    {
+        "job_id": 411,
+        "overview": {
+            "title": "Senior Software Engineer",
+            "area": "in EUROPEAN UNION",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47845-senior-software-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "flask",
+                "fastapi",
+                "aws",
+                "terraform",
+                "cloud"
+            ],
+            "industries": [
+                "staffing and recruiting"
+            ]
+        },
+        "compare": {
+            "compare_name": "amicus",
+            "compare_url": "https://jaabz.com/companies/2674-amicus"
+        },
+        "details": "Senior Software Engineer - FinTech - Remote EU - £80,000 - £100,000I am currently working with an exciting London based FinTech scaleup who are looking for a Senior Software Engineer to join their scaling team.Having initially launched 2 years ago with a small tech team they have begun to scale their internal team currently consisting of a CTO / Senior Frontend / Backend Engineer.RoleAs a Senior Software Engineer you will be working on the core platform, building out back-end architecture and implementing Automation / Data pipelines at scale.With the business solving the complex issues around sales in the US building web application or data systems at scale is a real focus for these new hires.Requirements:Degree in Computer Science or STEM related subject4-5+ years commercial experienceExceptional Python Skills (Flask or FastAPI)Experience integrating with 3rd Party API'sExperience with Cloud & Infrastructure (AWS / Terraform)BenefitsOn offer is a salary between €60,000 - €80,000, fully remote in Europe.For this role you will be paid on a B2B basis.If you would like to know more about this role, please apply or send your CV to molly.thomson@amicusjobs.co.uk"
+    },
+    {
+        "job_id": 412,
+        "overview": {
+            "title": "Javascript Developer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/47846-javascript-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "css",
+                "react",
+                "restful apis",
+                "responsive design",
+                "responsive",
+                "ui",
+                "ux",
+                "git"
+            ],
+            "industries": [
+                "software development",
+                "retail",
+                "and it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Sanderson",
+            "compare_url": "https://jaabz.com/companies/3151-sanderson"
+        },
+        "details": "React.Js DeveloperRate: £500 - £550 p/d Via UmbrellaLocation: Fully RemoteEmployment Type: Contract – Inside IR35Term: 6 Months Initial with ExtensionsKey Responsibilities:Develop new user-facing features using React.js.Build reusable components and front-end libraries.Collaborate with cross-functional teams to define, design, and ship new features.Ensure the technical feasibility of UI/UX designs.Optimize components for maximum performance across devices and browsers.Write clean, maintainable, and efficient code.Requirements:Strong proficiency in JavaScript, including DOM manipulation and the JavaScript object model.Thorough understanding of React.js and its core principles.Experience with popular React.js workflows (such as Redux or Context API).Familiarity with RESTful APIs and modern front-end build pipelines and tools.Knowledge of HTML, CSS, and responsive design principles.Experience with version control tools like Git.Excellent problem-solving and debugging skills."
+    },
+    {
+        "job_id": 413,
+        "overview": {
+            "title": "Junior Front End Engineer - Part Time",
+            "area": "in PHILIPPINES",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/47847-junior-front-end-engineer-part-time"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "angular",
+                "react",
+                "vue",
+                "ai",
+                "html5",
+                "responsive",
+                "ui",
+                "ux",
+                "git",
+                "excel",
+                "seo"
+            ],
+            "industries": [
+                "internet publishing"
+            ]
+        },
+        "compare": {
+            "compare_name": "CoreBridge Solutions",
+            "compare_url": "https://jaabz.com/companies/2525-corebridge-solutions"
+        },
+        "details": "Work Location: Fully Remote (Open to applicants based in Asia only)Work Hours: Part-Time, Monday to Friday: 8:00 PM - 12:00 MN (UTC+08:00)About CoreBridge SolutionsCoreBridge Solutions is an innovative leader in the business services industry, known for integrating advanced technology to deliver precise and efficient solutions. We excel in various sectors including legal, financial, medical, and marketing, bringing cutting-edge solutions to complex business challenges. At CoreBridge, we harness the power of AI and other advanced technologies to set new industry standards, ensuring our clients receive unparalleled service and outcomes.Job OverviewAre you a driven Junior Front End Engineer ready to make a significant impact with your work? At CoreBridge Solutions, we offer a dynamic environment where innovation and career growth are fostered. We are seeking a talented individual passionate about crafting seamless, dynamic user experiences using top-tier technologies. This role is ideal for someone looking to push the boundaries of web development and work on projects that influence global markets.Key ResponsibilitiesDevelop, test, and implement front-end web applications focusing on user experience, performance, and maintainabilityWork closely with UX/UI designers and back-end engineers to translate design concepts into functional tech solutions, enhancing the usability and aesthetic of our applicationsUtilize HTML5, CSS3, and modern JavaScript frameworks to build responsive, mobile-first web designsOptimize web pages for maximum speed and scalabilityParticipate in code reviews and maintain high standards for coding practices and documentationQualificationsBachelor’s Degree in Computer Science or a related field is preferredProficient with front-end languages such as HTML5, CSS3, JavaScript. Hands-on experience with React, Angular, or Vue.js is advantageousA solid understanding of SEO principles and web accessibility standardsStrong analytical and problem-solving skills with a detail-oriented mindsetExcellent communication skills and ability to work effectively within a team environmentPreferred SkillsExperience in responsive and adaptive design is highly preferredFamiliarity with version control systems like GitExposure to Agile development methodologiesWhy Join CoreBridge Solutions?At CoreBridge, you’ll be part of a company that values innovation and efficiency, with a track record of transforming industry standards and leading technology advancements. Our team is made up of passionate individuals who strive to provide solutions that not only meet but exceed our customers' expectations. Join us and contribute to our mission to redefine the digital landscape, one project at a time.BenefitsRemote work flexibility with the opportunity to work from anywhere in AsiaPerformance-related bonuses celebrating significant milestonesA focus on professional development within the spheres of leadership and software developmentA genuine commitment to a 20-hour workweek, maintaining a healthy work-life balanceWork Environment NoticeCoreBridge Solutions is dedicated to maintaining a productive, safe, and efficient work environment for all team members. To support this commitment, we use a live monitoring system during working hours. By applying for this position, you acknowledge and accept this monitoring process as part of your role. This system helps us ensure a supportive and effective work environment for everyone.How To ApplyReady to make an impact? Please fill out the application form. We look forward to learning more about you and how you can contribute to our team.Powered by JazzHRvZEsbQex8O"
+    },
+    {
+        "job_id": 414,
+        "overview": {
+            "title": "Python Software Developer – Fully Remote - £60k",
+            "area": "in UNITED KINGDOM",
+            "experience": "Associate",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47848-python-software-developer-fully-remote-ps60k"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "django",
+                "cyber security"
+            ],
+            "industries": [
+                "information services and technology",
+                "information and media"
+            ]
+        },
+        "compare": {
+            "compare_name": "james chase",
+            "compare_url": "https://jaabz.com/companies/11729-james-chase"
+        },
+        "details": "Python Software Developer – Fully Remote - £60kJames Chase Solutions is currently looking for an experienced Python Software Developer for my fantastic Cyber Security client based in the UK and US. You will be developing and maintaining web applications using Python 3.9, Django, and Django REST Framework.Main duties –Participate in the full software development lifecycle, including planning, development, testing, deployment, and maintenance.Conduct code reviews and contribute to improving the security aspects of applications.Assist in the development of automated tests to ensure application reliability and security.You will have good experience in Python, Django and Django Rest Framework.Fully remote.Please note – I am not in the office and working from home on my mobile, so will get in touch ASAP if your application is successful.Should you possess the correct skills and experience for this position, we will be in touch with you within 7 days of the receipt of your CV. Should you not hear from us within this time frame, you have not been successful on this occasion. We wish you every success in your search for suitable employment."
+    },
+    {
+        "job_id": 415,
+        "overview": {
+            "title": "Frontend developer",
+            "area": "in CANADA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/47869-frontend-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "angular",
+                "css",
+                "react",
+                "vue",
+                "design patterns"
+            ],
+            "industries": [
+                "banking"
+            ]
+        },
+        "compare": {
+            "compare_name": "Akkodis",
+            "compare_url": "https://jaabz.com/companies/2088-akkodis"
+        },
+        "details": "Akkodis is seeking a Lead Front-End Developer for a contract position with a client in Toronto, ON (Hybrid). Ideally looking for experience with Vue.js, Javascript/HTML/CSS, 1+ years experience as a Team Lead, preference would be someone with the required skills and experience, particularly in large organizations.Title: Lead Front-End Developer-Montreal, QC(Remote)Location: Montreal, QC(100% Remote) looking local to MontrealNote: Looking for local Montreal candidates only (100% Remote)Role SummaryYou‘ll be joining a Web Development team. Design and development - Perform and coordinate complicated application programming activities. Align with the team's technical infrastructure using specific programming languages, utilities, build processes, and testing approaches. Contribute to the design and development of cost-effective and robust solutions.Leadership skills - Be an authentic leader who is passionate about developing and coaching to bring out the best in people. Direct and organize your team's efforts and help your team be productive by clearing obstacles and unblocking them. RequirementsYou demonstrate 5+ years experience as a Front End Developer.You have 1+ years experience as a Team Lead.Good understanding of SPA architecture and commonly used Front End design patterns and fundamentals.Knowledge of the following languages - Javascript/HTML/CSSKnowledge of a Front End framework - Ideally Vue and/or Ember, but React JS/Angular or other frameworks are fine as well.Ideally you have experience with enterprise application development and agile principlesYou embrace and advocate change. You'll continuously evolve your thinking and the way you work in order to deliver your best.Your influence makes a difference. You know that relationships and networks are essential to success. You inspire outcomes by sharing your expertise.You’re digitally savvy. You seek out innovative solutions and embrace evolving technologies. You can easily adapt to new tools and technologies.You're motivated by collective success. You know that teamwork can transform a good idea into a great one. You know that an inclusive team that enjoys working together can bring a vision to life."
+    },
+    {
+        "job_id": 416,
+        "overview": {
+            "title": "Full-stack (MEAN Angular-oriented) developer",
+            "area": "in UKRAINE",
+            "experience": "Entry level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47890-full-stack-mean-angular-oriented-developer"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "angular",
+                "react",
+                "typescript",
+                "node.js",
+                "firebase",
+                "serverless",
+                "s3",
+                "aws",
+                "devops",
+                "microservices",
+                "cloud",
+                "salesforce",
+                "react native"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "techmagic",
+            "compare_url": "https://jaabz.com/companies/550-techmagic"
+        },
+        "details": "We are looking for a talented Full-stack (MEAN Angular-oriented) developer with 2+ years of commercial experience to join our successful and stable project from the UK.Must haveAt least 2 years of experience in web developmentExperience with Javascript/TypescriptExperience with Angular 16+Experience with Node.js (Express or alternative framework)At least an Intermediate level of EnglishWill be a plusExperience with MongoDBExperience with AWS Cloud (S3, EC2, Lambda)Experience with Akita and/or StorybookExperience with High Load systems, distributed systems, microservicesAbout ProjectOur client is a Software company from the UKProductOur solution enables to see your business operations clearly, helping you pinpoint areas for enhancement to boost your organization's effectiveness. We develop tools for visualizing business workflows both for B2B and B2C clients.StageActive phase of developmentProject team57 people: Delivery Manager, PM, JavaScript developers, QA (Automation and Manual), SalesForce developers, DevOps, Security expertsProject technologiesJavaScript (ES6), Typescript, Node.js (Express), MongoDB, Mongoose, Angular 16, Angular material, AWS (API Gateway, CloudFront, EC2, S3), Serverless (AWS Lambda, etc.), Firebase, RedisWork ScheduleFull-time working day, the full remote is availableInterview Stages1-st stage — call with Recruiter2-nd stage — interview with our Senior Engineer and RecruiterOur BenefitsProjects with modern JS stack (React.js, React Native, Angular, Node.js)Strong JavaScript community at the companyWork from anywhere (fully remotely or in our office) Paid vacations and sick-leaves, additional days-off, relocation bonusWellness: Medical insurance/ sport compensation/ health check-up+flu vaccination at your choiceEducation: regular tech-talks, educational courses, paid certifications, English classesFun: own football team, budget for team-lunches, branded giftsOne of the best IT employers in Lviv based on DOU ratingRecruiter Anastasiya Matveyeva"
+    },
+    {
+        "job_id": 417,
+        "overview": {
+            "title": "Senior & Mid-Level .NET Software Developer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47870-senior-mid-level-net-software-developer"
+        },
+        "require": {
+            "skills": [
+                "typescript",
+                "c#",
+                "c"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "Uneek Global",
+            "compare_url": "https://jaabz.com/companies/2885-uneek-global"
+        },
+        "details": "Senior & Mid-Level Software Developer - Permanent - Fully Remote – .NET, C# & TypeScript - Up to £60k & £55k (DOE)Uneek has partnered with a leading specialist care provider based in the UK to support them to hire a Senior & Mid-Level Software Developer to their growing technology team. The position is permanent and is fully remote/work from home. This project is to support the development of an internal web portal and requires a developer with strong .NET Core, C#, and TypeScript experience.Essential Experience:.NET, C# and TypeScript.Passionate about Software Development and Best Practices.Ability to work independently and as part of a team.What's on offer:Senior Software Developer - up to £60k (DOE).Mid-Level Software Developer - up to £55k (DOE).Fully remote working.Please get in touch for further details and a discussion about this opportunity. Uneek is a professional organisation, and we gladly welcome applications from persons of any age and background and do not intend to discriminate with advert text and terminology."
+    },
+    {
+        "job_id": 418,
+        "overview": {
+            "title": "Embedded Software Engineer",
+            "area": "in EINDHOVEN AREA",
+            "experience": "Associate",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47892-embedded-software-engineer"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "embedded systems",
+                "fpga",
+                "rtos",
+                "freertos",
+                "c++",
+                "embedded",
+                "c",
+                "spi",
+                "pic",
+                "prototypes",
+                "git"
+            ],
+            "industries": [
+                "it services and it consulting"
+            ]
+        },
+        "compare": {
+            "compare_name": "alten nederland",
+            "compare_url": "https://jaabz.com/companies/11732-alten-nederland"
+        },
+        "details": "Job Vacancy: Embedded Software EngineerLocation: Alten NetherlandsType: Full-timeIndustry: Engineering & TechnologyAbout AltenAt Alten Netherlands, we specialize in delivering advanced technological solutions for clients across industries like automotive, healthcare, telecommunications, and more. Our mission is to empower innovation by connecting talented engineers with challenging, impactful projects.Join our dynamic team of professionals, where your skills and creativity will drive the development of cutting-edge technologies.Job DescriptionAs an Embedded Software Engineer, you will play a key role in designing, developing, and optimizing embedded systems that integrate seamlessly with hardware. You will work on diverse projects, from developing firmware for IoT devices to designing complex control systems for automotive or industrial applications.Key ResponsibilitiesCollaborate with cross-functional teams to define requirements and system architecture.Develop, test, and debug embedded software for various platforms (e.g., ARM, PIC, x86).Optimize system performance for speed, memory, and reliability.Create and maintain technical documentation, including design specifications and test plans.Integrate software with hardware prototypes and production systems.Stay updated on the latest industry trends and technologies.QualificationsRequired:Bachelor’s or Master’s degree in Computer Science, Electrical Engineering, or a related field.Proficiency in C/C++ programming for embedded systems.Experience with microcontroller programming and RTOS (e.g., FreeRTOS, VxWorks).Strong debugging skills using tools like JTAG, oscilloscopes, and logic analyzers.Familiarity with communication protocols (e.g., I2C, SPI, UART, CAN).Knowledge of version control systems (e.g., Git).Preferred:Experience in Agile development methodologies.Familiarity with Python or other scripting languages.Exposure to FPGA development or hardware design.Understanding of safety-critical systems (e.g., ISO 26262, IEC 61508).What We OfferCompetitive salary with performance-based bonuses.Professional development opportunities, including training and certifications.A collaborative and innovative work environment.Access to cutting-edge technology projects in diverse industries.Relocation assistance for international candidates.Flexible working hours and hybrid working options."
+    },
+    {
+        "job_id": 419,
+        "overview": {
+            "title": "Embedded Software Developer",
+            "area": "in UNITED KINGDOM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/47871-embedded-software-developer"
+        },
+        "require": {
+            "skills": [
+                "c++",
+                "embedded",
+                "ios",
+                "c",
+                "android",
+                "ui",
+                "ux"
+            ],
+            "industries": [
+                "appliances",
+                "electrical",
+                "and electronics manufacturing and environmental services"
+            ]
+        },
+        "compare": {
+            "compare_name": "premier group recruitment",
+            "compare_url": "https://jaabz.com/companies/306-premier-group-recruitment"
+        },
+        "details": "Job Title: Embedded Software Developer Location: Worcestershire Job Type: ContractDaily Rate: £500 per dayContract Duration: 6 monthsOUTSIDE IR35Fully Remote Company Overview & Job Title:An excellent & established engineering company located in Worcestershire who’re leaders within the Instrumentation Industry have a new URGENT role to hire Contract Embedded Software Developer to work on an exciting 6 month project for C++ & Windows Development that will be OUTSIDE IR35. This contract freelance role will Fully Remote.Pay Rate & Remote Working:The pay rate for the successful Contract Embedded Software Developer £500 per day. This role is Fully Remote. Contract Embedded Software Developer Key Skills:Understanding & experience of C++ programmingProven experience developing cross-platform applications for Windows, iOS, and Android.Windows developmentStrong experience integrating USB devices with software.Experience working with real-time data and sensor data processing.Familiarity with data export mechanisms (local file export, email) and real-time visualization tools (graphs, charts).UI/UX integration experience.Strong debugging and problem-solving skills.Experience in handling Bluetooth Low Energy (BLE) connections for mobile apps.Nice to have skills:Experience with environmental monitoring systems or sensor-driven applications.Familiarity with sensor calibration processes.Experience in designing apps that work offline-first, focusing on local data management and export.Experience with Qt.Experience with Multi-Threaded programming.If you’re interested in the Contract Embedded Software Developer role then please apply now with your updated CV or call Frank Kanjanda at Premier Group at 01212955246 and fkanjanda@pg-rec.com for further information about the role and company."
+    },
+    {
+        "job_id": 420,
+        "overview": {
+            "title": "Customer Success Engineer – Embedded Voice AI",
+            "area": "in FRANCE",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47893-customer-success-engineer-embedded-voice-ai"
+        },
+        "require": {
+            "skills": [
+                "java",
+                "ai",
+                "embedded systems",
+                "c++",
+                "embedded",
+                "c",
+                "android",
+                "technical expertise"
+            ],
+            "industries": [
+                "embedded software products"
+            ]
+        },
+        "compare": {
+            "compare_name": "vivoka",
+            "compare_url": "https://jaabz.com/companies/3813-vivoka"
+        },
+        "details": "Metz, FranceFull-TimeApply nowCustomer Success Engineer – Embedded Voice AIAbout UsAt Vivoka, we provide intuitive technologies that enable seamless, offline voice interactions across industries like Logistics, Field Services, and MedTech. We envision a world where voice AI empowers professionals, making their work more efficient and intuitive, even in the most challenging environments, by seamlessly integrating into their daily operations.The Job In a NutshellAs a Customer Success Engineer, you will ensure that our clients effectively and successfully use our solutions to enhance their operations. You will provide expert guidance on product integration, assist customers in optimising deployments, and ensure continuous alignment between their needs and our technology. You’ll also play an instrumental role in educating internal teams and customers, troubleshooting issues, and managing product deployments. This position requires a hands-on approach, with an ability to engage in light coding, primarily in Java, to assist clients with Android-based solutions. Your mindset will be that of a “hacker,” eager to dive into technical challenges and find creative solutions for our customersYour missionYou will bridge pre-sales and post-sales activities to ensure successful project implementations and customer satisfaction. Your responsibilities will cover client support, technical guidance, and product management to ensure a seamless user experience. In this role, you will report directly to the Chief Product Officer (CPO) and collaborate closely with the Product, Technical, and Sales teams, as well as the Chief Revenue Officer (CRO), to ensure customer needs are integrated into the product roadmap and projects are delivered on time.Job’s responsibilitiesPre-SalesConduct remote or in-person meetings with prospective clients.Engage in technical discussions with prospective clients to understand their needs, position our AI voice solutions as the perfect fit and help shape the technical solution.Lead demonstrations of our voice AI solutions, focusing on how the technology will enhance client operations and help meet their business objectives.Provide technical expertise to the sales team, assisting in the creation of custom solutions that directly address the client’s challenges through our AI platformPost-Sales (Customer Success)Ensure customers realize the full potential of our Voice AI solutions by guiding them through effective product onboarding, training, and sharing best practices tailored to their business needs.Build and maintain strong relationships with customers, becoming their trusted advisor and helping them leverage Voice AI to exceed their business objectives.Identify new opportunities for customers to create ongoing value from our solutions, fostering deeper engagement and ensuring the continuous alignment of our technology with their evolving needs.Proactively resolve any technical or product-related challenges, ensuring a seamless experience and minimizing disruptions.Empower internal teams by providing insights and guidance on product updates, ensuring everyone is equipped to support customer success.Conduct high-impact product demonstrations for stakeholders, illustrating how our solutions can drive tangible results and contribute to long-term business goals.Facilitate communication and conflict resolution between internal teams and customers, ensuring challenges are swiftly addressed and mutual understanding is achieved.Project Management And Professional ServicesEnsure that all project deliverables are clearly defined and delivered within the agreed scope, timeline, and budget, fully aligning with client expectations.Collaborate with Product Management and Engineering teams to ensure that client-specific features are seamlessly integrated into our product roadmap and delivered according to plan.Maintain clear communication and alignment with both the internal team and customers, ensuring that all stakeholders are on the same page regarding project progress and next steps.Customer DeliveryContinuously improve the customer delivery process by identifying areas for automation and technical enhancements, enabling customers to unlock the full value of Voice AI faster.Create comprehensive technical documentation, sample code, and use cases to streamline future deployments and accelerate onboarding processes.Provide feedback to the Product management based on customer insights, ensuring that future developments increase customer success and enhance the value of our solutions.SkillsRequired Skills:Previous experience in a customer-facing role within the tech industry, ideally combining pre-sales and post-sales support.Strong project management skills, especially in custom development projects, ensuring timely and budget-friendly delivery.Proficiency in troubleshooting, debugging, and technical problem-solving, with a solid understanding of embedded systems.Hands-on coding capability in Java (basic/intermediate) to assist clients with Android-focused solutions, alongside C++ proficiency for internal technical challenges.Excellent communication and presentation skills, with the ability to simplify complex technical concepts for a non-technical audience.Ability to balance the needs of Product, Technical, and Sales teams, while always prioritizing the customer experience.Fluent in both French and English (written and spoken).Desired SkillsExperience with embedded systems and knowledge of the hardware-software interaction.An innovative “hacker” mentality, with a strong drive to experiment, learn, and build quick solutions.Passion for customer success, ensuring customers realize the full potential of their investment in our solutions through your dedicated support and guidance.Job’s benefitsWhat We OfferImpactful Role: Be at the heart of integrating AI into real-world applications, driving measurable success for customers across industries.Autonomy: Take ownership of projects, solve complex technical challenges, and influence the product roadmap based on client needs.Cutting-Edge Technologies: Work on groundbreaking solutions in logistics, field service, and medtech, shaping the future of voice interaction.Flexible Work Environment: Hybrid working model with 2–3 days remote per week, along with in-office collaboration at our Metz office.Relocation Support: We offer assistance for those moving to Metz to ensure a smooth transition.Competitive Compensation: A salary package that reflects your expertise, designed to attract top talent. Ready to Drive Customer Success and Revolutionize Voice Technology?Apply now and be part of transforming how professionals enhance their work through AI-powered voice solutions, driving greater efficiency and success in their daily operations. Send your CV to hr@vivoka.com."
+    },
+    {
+        "job_id": 421,
+        "overview": {
+            "title": "Senior Python/Go Developer (Remote)",
+            "area": "in CYPRUS",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47852-senior-pythongo-developer-remote"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "artificial intelligence",
+                "golang",
+                "rpm",
+                "server",
+                "jenkins",
+                "ansible",
+                "linux",
+                "nginx",
+                "network security"
+            ],
+            "industries": [
+                "non-profit organizations and primary and secondary education"
+            ]
+        },
+        "compare": {
+            "compare_name": "SELIUK LTD",
+            "compare_url": "https://jaabz.com/companies/7348-seliuk-ltd"
+        },
+        "details": "About the company and the project:An international company, which revolutionize the security landscape for Linux web servers with the power of Artificial Intelligence, is in search of a highly skilled and experienced Senior Python/Go Developer to be a part of its team.Imunify Security, an innovative security solution, boasts a comprehensive six-layer approach, ensuring foolproof protection for shared and VPS/Dedicated servers.The organization has been on the market since 2009. The company's products are used by thousands of companies around the world. You will be working on the fastest-growing product.It is a fully remote company, with flexible hours, where you can plan your day and work from anywhere in the world.Your tasks on the position:Be involved in the development of products using PythonBe involved in the porting of Python code to GolangCover your code with unit tests and/or functional testsReview of code written by your colleagues using GerritArchitecture development and writing technical documentation for new featuresInvestigating issues reported by our clients, partners, or support teamRequirements:5+ years of Python programming experienceExperience in GoLang or willing to learn itProven experience working with LinuxExperience in system programming: sockets, filesystem, process managementExperience with Ansible and JenkinsEnglish B2+Will be an advantage:Experience with Linux server administrationExperience with network securityNGINX, WAF, ClickHouse, GoExperience with automated testing and CI/CD systemsKnowledge about rpm/deb package managementExperience as a feature lead or in technical ownership (focus on technical responsibility, not people management)Benefits:Paid 24 days of vacation per year, 10 days of national holidays, and unlimited sick leavesCompensation for private medical insuranceCo-working and gym/sports reimbursementBudget for educationThe opportunity to receive a reward for the most innovative idea that the company can patent"
+    },
+    {
+        "job_id": 422,
+        "overview": {
+            "title": "Software Engineer (all genders) Golang for Retail Operations",
+            "area": "in GERMANY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47867-software-engineer-all-genders-golang-for-retail-operations"
+        },
+        "require": {
+            "skills": [
+                "react",
+                "golang",
+                "kubernetes",
+                "aws",
+                "microservices",
+                "cloud",
+                "sql"
+            ],
+            "industries": [
+                "transportation",
+                "logistics",
+                "supply chain and storage"
+            ]
+        },
+        "compare": {
+            "compare_name": "ZEOS",
+            "compare_url": "https://jaabz.com/companies/7635-zeos"
+        },
+        "details": "THE ROLE & THE TEAMZalando Stores is a retail business unit within Zalando universe. We operate 15 (and counting) physical outlet stores across Germany. As a Software Engineer you will join an autonomous, cross-functional team, lay and transform the technical foundation needed as we continue our growth. You will design, architect, and build mission-critical applications that improve and automate processes for different groups of stakeholders (Stores Management, Zalando Engineering Community, Outlets customers). Through collaboration with them, you will develop highly resilient software components in a microservice-based and event-driven system tailored for retail.WHY YOU SHOULD BE INTERESTED…Work with modern software tech stack and paradigms - highly observable, event-driven cloud-based microservices written in GoPlay a multidimensional role - application design, architecture, data analytics, stakeholder managementJoin an autonomous Business Unit, but still enjoy all advantages of Global Zalando Engineering communityHave an opportunity to develop soft/hard skills: stakeholders management, mentoring, complex systems integrationShape the engineering culture within the teamWHAT WE’D LOVE YOU TO DO (AND LOVE DOING)Create scalable solutions and own the entire development cycle - from architecture design to implementation, testing and maintenance.Own your code and decide on the technologies and tools to deliver as well as operate large-scale applications, based on a microservices architecture.Take an active role in understanding business requirements and translating them into technical solutions.Play a leading part in evolving and scaling our systems as per our business demands.Own service operational duties, including monitoring and keeping them up and running and healthy WE’D LOVE TO MEET YOU IF…You have a track record in software development as an individual contributor in designing and building backend microservices in GoYou would like to work with our tech stack (Go, SQL, AWS, Kubernetes, TS, NodeJS) You have understanding of microservice application design, cloud, observability, monitoring and alerting principles and techniquesYou follow engineering principles such as SOLID, DRY, KISSYou have good verbal and written communication skills in EnglishExperience in at least one front-end technology (JS/TS, NodeJS, React) is a plus.OUR OFFERZalando provides a range of benefits, here’s an overview of what you can expect. Ask your Talent Acquisition Partner to learn more about what we offer.Employee shares program40% off fashion and beauty products sold and shipped by Zalando, 30% off Zalando Lounge, discounts from external partners2 paid volunteering days a yearHybrid working model with 60% (or more) remote per week, actual practice is up to each team to best support their collaborationWork from abroad for up to 30 working days a year27 days of vacation a year (for Zalando SE)Relocation assistance available (subject to prior agreement)Family services, including counseling and supportHealth and wellbeing options (including Gympass)Mental health support and coaching availableAbout ZalandoIt’s the perfect time to join Zalando’s journey, from being a pioneer in the world of e-commerce, to becoming the Starting Point for Fashion in Europe. We connect customers, brands, and partners across 25 markets.Help us drive digital and sustainable solutions for fashion, logistics, advertising and research, bringing head-to-toe fashion to more than 49 million active customers.Our values: https://jobs.zalando.com/en/our-founding-mindsetdo.More - our sustainability strategy: https://corporate.zalando.com/en/our-impact/domore-our-sustainability-strategyFollow us on Instagram: instagram.com/insidezalandoPlease note that all applications must be completed using the online form - we do not accept applications via email."
+    },
+    {
+        "job_id": 423,
+        "overview": {
+            "title": "CMS Developer III",
+            "area": "in LATIN AMERICA",
+            "experience": "Mid-Senior level",
+            "flexibility": "Remote",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47853-cms-developer-iii"
+        },
+        "require": {
+            "skills": [
+                "javascript",
+                "angular",
+                "react",
+                "restful apis",
+                "vue",
+                "html5",
+                "wordpress",
+                "drupal",
+                "ui",
+                "ux",
+                "git",
+                "jira",
+                "trello",
+                "hubspot",
+                "excel",
+                "seo"
+            ],
+            "industries": [
+                "software development"
+            ]
+        },
+        "compare": {
+            "compare_name": "Outliant",
+            "compare_url": "https://jaabz.com/companies/2322-outliant"
+        },
+        "details": "About us:Outliant is a fully-remote, US-based, digital product development and startup consulting company, with a team of culturally diverse creators whose exceptional skills and talents help conceive seamless digital products. Our teams exhibit work-play energy that supports individual growth, as well as encourages the freedom of creativity and “thinking outside the box.”Our Core Values:Pursuit of Excellence: We are extremely competitive, ambitious, and driven to be exceptional – as individuals, teams, and as an organization. There is no standard high enough and we will never settle. We aspire to attract, retain, and empower the very best people. Startup Mentality: Outliant began with 5 startup founders, and startup culture is deep in our DNA. It’s a critical advantage that allows us to move faster, be more resourceful, and empower our team at all levels. We are in the early chapters of our journey. World-Class Remote Collaboration: Outliant is (and always has been) a 100% remote company – we have no offices and our teams are distributed around the world. Given the freedom and autonomy this provides, we require that our people excel in this remote structure. About the role:We're building a network of talented candidates for future full-time CMS Developer III roles. In this position, you'll leverage your in-depth knowledge of content management systems to tackle intricate challenges and craft innovative solutions. You'll independently apply a broad range of specialized skills and best practices to complex projects, ensuring the work you produce adheres to the highest quality standards.While this role isn't actively open right now, we're always eager to connect with skilled individuals for future opportunities as we expand our team and projects.Seniority Level: Senior LevelResponsibilities:CMS-based Website Development: Develop, customize, and maintain complex websites and web applications using a specific CMS platform. Custom Theme and Plugin Implementation: Design and implement custom themes, templates, modules, and plugins to extend CMS functionalities and achieve unique user experiences. Collaboration for Requirements Translation: Collaborate with designers, content creators, and stakeholders to understand website objectives and translate them into technical requirements. Website Optimization: Optimize website performance for speed, accessibility, and search engine ranking (SEO). Best Practices Implementation: Implement best practices for code quality, security, and maintainability. Issue Troubleshooting: Troubleshoot and resolve technical issues related to the CMS and website functionality. Staying Current with CMS Trends: Stay up-to-date on the latest CMS developments, trends, and best practices. Documentation: Document technical specifications and processes for future reference. Internal Tools and Workflows: May contribute to the development and maintenance of internal tools and workflows. Requirements:Minimum of 5+ years of experience as a CMS developer with in-depth knowledge of a specific CMS platform such as WordPress, Drupal, or HubSpot. Proficiency in front-end development languages including HTML5, CSS3, and JavaScript. Experience with templating languages and frameworks relevant to the chosen CMS platform. Proficiency in performance optimization techniques for speed, accessibility, and SEO best practices to enhance website visibility and user experience. Expertise in developing custom plugins and themes for CMS platforms. Strong understanding of web design principles and best practices for user experience (UX) and user interface (UI) design. Familiarity with version control systems such as Git. Knowledge of back-end development and database management is a plus. Experience with modern JavaScript frameworks (e.g., React, Vue.js, Angular) is a plus. Understanding of headless CMS architecture and RESTful APIs is a plus. Excellent problem-solving and analytical skills to troubleshoot complex issues and implement effective solutionsAbility to anticipate potential problems and proactively address them. Ability to work independently and manage multiple projects simultaneously, ensuring timely and successful delivery. Experience with project management tools (e.g., Jira, Trello) is a plus. Strong communication and collaboration skills to work effectively with cross-functional teams. What’s in it for you?As a full-time member of our team, you’ll enjoy:Unlimited PTO. Non-working holidays per country of residence. Medical/ Dental / Vision insurance (US-W2)Salary increases and performance-based bonuses. Referral bonuses. Continuous learning support. Mental health and well-being programs. Fun and casual work environment. Employee engagement activities and virtual gatherings. We are a diverse, global team! 🌍Important NoticeTo ensure the legitimacy of job opportunities, we strongly recommend that you solely rely on positions posted here on our official website: outliant.com/careers.All our current job openings require video interviews conducted in either or both synchronous (via Google Meet) and asynchronous (via Willo) formats. Kindly refrain from accepting offers that appear suspicious. For any inquiries or concerns, feel free to reach out to us via email at recruitment@outliant.com.Please be assured that we are fully committed to maintaining integrity in our hiring process."
+    },
+    {
+        "job_id": 424,
+        "overview": {
+            "title": "Learning and Talent Manager",
+            "area": "in HUNGARY",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Contract",
+            "job_url": "https://jaabz.com/jobs/47827-learning-and-talent-manager"
+        },
+        "require": {
+            "skills": [
+                "c",
+                "instructional design"
+            ],
+            "industries": [
+                "airlines and aviation"
+            ]
+        },
+        "compare": {
+            "compare_name": "wizz air",
+            "compare_url": "https://jaabz.com/companies/1736-wizz-air"
+        },
+        "details": "WELCOME TO THE WORLD OF OPPORTUNITY! Wizz Air is a leading European low-cost airline. Our mission is to provide affordable and reliable air travel to everyone, everywhere, while minimizing our environmental impact. We are proud to foster a diverse and inclusive team of over 8,000 employees from more than 100 nationalities, who share our values of inclusivity, positivity, dedication, integrity, and sustainability.As a rapidly expanding airline, we offer exciting career opportunities across a range of functions, from flight operations to engineering, customer experience, finance, and more. We provide extensive training and development opportunities to help our employees grow and succeed in their roles. Joining Wizz Air means joining a team that is passionate about aviation, dedicated to excellence, and committed to making air travel accessible and sustainable for all. If you are looking for a challenging and rewarding career in the aviation industry, we welcome you to explore our job opportunities and become a part of our success story. Learning and Talent Manager Based in Budapest Purpose of the position: The Learning & Talent Manager plays a pivotal role in shaping the organization’s talent development and learning initiatives. This role involves collaborating with key stakeholders to create a culture of continuous learning, identifying high-potential employees, and driving career development. The expertise brought to this role contributes to building a skilled and engaged workforce aligned with the organization’s strategic goals. What we offer:  Base salary and employee bonus scheme  Unlimited number of significantly discounted and confirmed seating tickets, giving access to a continuously growing network of destinations  Relocation package (if applicable) – expense budget, Temporary accommodation, Administration support  Life insurance  AYCM sport pass contracting possibility  Instant impact, from any level of the organisation, exposure to C-suite management  Fast career progression, internal mobility and talent management supported by training opportunities (Wizz Academy and bespoke trainings)  True international and multi-cultural work environment, passionate, driven and diverse teams  Responsibilities:  Strategically gather insights and identify training needs across the organization, aligning learning solutions to support those needs and drive business performance.  Actively shape the company’s talent culture by driving key traineeship and talent initiatives, including the Management Trainee Program.  Design, coordinate, and enhance Leadership Development Programs for current and emerging leaders of all levels.  Support and update of the competency framework and development of the competency matrices for roles.  Develop and continuously improve the training and learning portfolio, ensuring it meets evolving business requirements.  Translate and align learning materials to the business strategy and needs, ensuring relevance and impact.  Support performance evaluation cycle and propose talent development initiatives deriving from the performance cycle results.  Monitor and analyze learning and development metrics, providing regular reports and recommendations for continuous improvement.  Support other Learning & Talent and Organizational Development Teams projects.  Requirements:  Min. 5 years of HR experience preferably in Talent Management or Learning & Development, including international projects.  Proficient in Microsoft Office suite.  Instructional design.  Bachelor's degree.  Fluent in English (C1 and above).  Innovative and proactive mindset, with the ability to think outside the box.  Strong problem-solving skills, capable of efficiently addressing and resolving issues.  Exceptional communication skills, both written and verbal.  Positive, can-do attitude, with a focus on solutions and opportunities.  Adaptability to fast-paced environments, thriving under pressure and managing multiple priorities effectively.  Strategic thinking, aligning learning and talent initiatives with long-term business goals.  Analytical skills, using data to drive decisions and measure program impact.  Collaboration and teamwork, working effectively with cross-functional teams and senior leadership.  Ability to handle sensitive and confidential information with discretion. When applying, please only provide valid information regarding your educational background and certificates, as the original documents will be requested during the hiring process.We look forward to meeting you and learning more about your skills and experience. Join the Wizz Air team and discover the world of opportunities."
+    },
+    {
+        "job_id": 425,
+        "overview": {
+            "title": "Senior Embedded Linux engineer (hybrid in Belgium)",
+            "area": "in BELGIUM",
+            "experience": "Mid-Senior level",
+            "flexibility": "Visa sponsorship & Relocation",
+            "release_time": "Invalid input format.",
+            "job_type": "Full-time",
+            "job_url": "https://jaabz.com/jobs/47831-senior-embedded-linux-engineer-hybrid-in-belgium"
+        },
+        "require": {
+            "skills": [
+                "python",
+                "rust",
+                "embedded systems",
+                "rtos",
+                "freertos",
+                "threadx",
+                "c++",
+                "embedded",
+                "c",
+                "yocto",
+                "android",
+                "wireless",
+                "openwrt",
+                "linux"
+            ],
+            "industries": [
+                "software development",
+                "airlines and aviation",
+                "and telecommunications"
+            ]
+        },
+        "compare": {
+            "compare_name": "mind software consultancy",
+            "compare_url": "https://jaabz.com/companies/1288-mind-software-consultancy"
+        },
+        "details": "We are Mind.be, an embedded Linux consultancy from Leuven, Belgium. We provide services in the field of Linux, Android and other Open Source software for Embedded Systems.We are actively looking for Embedded C Engineers with over 5 years of experience to join our super-nice and international team of 40+ people, based in Belgium.Who we are and what we do:- We are one of the most experienced Embedded Linux team in Belgium- Our clients are in telecom, aerospace, smart home and transport sectors in Europe, Asia and the US- We are among the main players in Europe specialized in training and consultancy in:low-level software development (board bring-up, BSPs, Linux kernel, device drivers, boot loaders, etc)networking (TCP/IP, Bluetooth, Wi-Fi, etc)multimedia (audio/video streaming, GStreamer, VLC, etc)security (authentication, PKI management, encryption, etc)build systems / distros (Yocto, Buildroot, OpenWRT, Debian, etc)bare metal programming and RTOSLocation:Belgium: you live in Belgium and can work onsite with the customer 1-2 days per week. Some projects are fully remote though. Occasional attendance at our office in Leuven is required as well.Relocation: we are happy to support your relocation to Belgium (we provide working visa for non EU citizens - more information below).General skills:Strong skills in C / C++ software developmentStrong background in embedded systemsSoftware development and scripting on LinuxCapacity to quickly learn new thingsFluency in EnglishAdditional programming languages are a big plus, especially Rust and PythonNice-to-haves (if you have 1-2 of below skills, it will be a big plus):Debugging complex real-time issuesLinux kernel, compilation and debugging techniquesDevice drivers, networking stacks or multimedia frameworksWireless, WiFI, bluetooth low energy (BLE)Boot loaders for embedded systems (U-Boot)Bare metal and RTOS (Android, Zephyr, ThreadX, FreeRTOS, RTEMS etc)OpenWRT, Buildroot or Yocto knowledgePCB developmentExperience in high-level (non-embedded) software designOther important elements next to pure technical experience are a passion for Open Source Software, willingness to learn, “can do” attitude, be open and flexible, be a team player and be service minded to our customers.Projects: You will be a part of a team working with our customers for designing, implementing and debugging software for embedded systems.Projects typically include some of the following:Porting Linux to new platforms based on typical embedded processors (ARM, PowerPC, RISC-V, x86, etc).Setting up the base system: filesystem partitioning, upgrades, remote access, etc.Configuring networking protocol stacks, optimizing data throughput, securing access, etcSetting-up multimedia frameworks, optimizing audio/video performance, etcDebugging complex real-time issues, Wi-Fi problems, camera interface, etcMaking system level architecture studies (SW architecture definition, choice of OS, HW/SW trade-offs, etc).Projects are performed either at the customers throughout Belgium, at Mind’s premises or fully remotely.What we offer in return:Fun: interesting projects, focus on Linux and Open Source, regular game nights and outings, memes, fruits and drinks in the officeEnglish speaking international environment (both customers and colleagues)Learning: you will work and exchange expertise with other experienced Embedded Linux developers. We partner with Bootlin and others for various technical trainings. Also you will have the opportunity to participate in open source focused international conferences.Open source contribution: we take the time to improve the upstream projects with patches, documentation, and other community involvement, check out some articles here: https://mind.be/blog-mind-on-oss-community-contributions/Contract type: permanent contract (salary aligned with the market, healthcare plan for you and your family, laptop, pension plan, extra holidays, home office and meal allowance, etc). Freelance contract is to be discussed.Relocation to Belgium: we issue a job permit for people from non-EU countries and offer a relocation package.We are an equal opportunities employer and welcome applications from all candidates with relevant skills.Whether you have any questions or you would like to follow up on your application - feel free to contact our in-house recruiter Katia Panyts at jobs@essensium.com"
+    }
+]
