@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h1>早上好</h1>
+    <script>
+        // 无限触发 debugger
+        (function f() {
+            (function () {
+            })['constructor']('debugger')();
+            setInterval(f, 100);
+        })();
+    </script>
+    <h1>晚上好</h1>
+</body>
+</html>
