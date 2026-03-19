@@ -1,0 +1,6 @@
+*_logs
+test.*
+.idea
+__pycache__
+github_trend_data
+github_config.ini
